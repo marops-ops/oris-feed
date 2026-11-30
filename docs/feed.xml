@@ -6,26 +6,26 @@
     <description>Automatisk oppdatert feed med ledige tannlegetimer hos Oris Dental</description>
     <ttl>60</ttl>
     <item>
-      <g:expiration_date>2026-12-07T10:00:00+00:00</g:expiration_date>
-      <g:id>oris-aker-brygge-1076</g:id>
-      <g:title>Ledig time – Oris Dental Aker Brygge – 7. desember kl. 10:00</g:title>
-      <g:description>Book time hos Stian Kanestrøm (Tannlege) ved Oris Dental Aker Brygge. Første ledige time: 7. desember kl. 10:00. Varighet: 50 min.</g:description>
+      <g:expiration_date>2026-12-02T19:00:00+00:00</g:expiration_date>
+      <g:id>oris-aker-brygge-1146</g:id>
+      <g:title>Ledig time – Oris Dental Aker Brygge – 2. desember kl. 19:00</g:title>
+      <g:description>Book time hos Kristian Lunde (Tannlege) ved Oris Dental Aker Brygge. Første ledige time: 2. desember kl. 19:00. Varighet: 50 min.</g:description>
       <g:link>https://orisdental.no/klinikker/aker-brygge</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Stian-Kanestrom-dentist.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Kristian-Lunde-dentist.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>7. desember</appointment_date>
-      <appointment_time>10:00</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 7. desember</appointment_weekday_date>
+      <appointment_date>2. desember</appointment_date>
+      <appointment_time>19:00</appointment_time>
+      <appointment_weekday>Onsdag</appointment_weekday>
+      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
       <appointment_duration_minutes>50</appointment_duration_minutes>
-      <time_from_iso>2026-12-07T09:00:00Z</time_from_iso>
-      <clinician_name>Stian Kanestrøm</clinician_name>
+      <time_from_iso>2026-12-02T18:00:00Z</time_from_iso>
+      <clinician_name>Kristian Lunde</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>1076</clinician_id>
+      <clinician_id>1146</clinician_id>
       <clinic_name>Oris Dental Aker Brygge</clinic_name>
       <clinic_address>Grundingen 6</clinic_address>
       <clinic_city>Oslo</clinic_city>
@@ -41,13 +41,13 @@
       <g:custom_label_0>Oslo</g:custom_label_0>
       <g:custom_label_1>Oslo</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T09:45:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-02T13:30:00+00:00</g:expiration_date>
       <g:id>oris-arendal-spesialistklinikk-14245</g:id>
-      <g:title>Ledig time – Oris Dental Arendal Spesialistklinikk – 30. november kl. 09:45</g:title>
-      <g:description>Book time hos Arielka Patricia Håland (Tannlege) ved Oris Dental Arendal Spesialistklinikk. Første ledige time: 30. november kl. 09:45. Varighet: 45 min.</g:description>
+      <g:title>Ledig time – Oris Dental Arendal Spesialistklinikk – 2. desember kl. 13:30</g:title>
+      <g:description>Book time hos Arielka Patricia Håland (Tannlege) ved Oris Dental Arendal Spesialistklinikk. Første ledige time: 2. desember kl. 13:30. Varighet: 45 min.</g:description>
       <g:link>https://orisdental.no/klinikker/arendal</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/187-Arendal-Arielka-Patricia-Haland-1.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -55,12 +55,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>09:45</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>2. desember</appointment_date>
+      <appointment_time>13:30</appointment_time>
+      <appointment_weekday>Onsdag</appointment_weekday>
+      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
       <appointment_duration_minutes>45</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T08:45:00Z</time_from_iso>
+      <time_from_iso>2026-12-02T12:30:00Z</time_from_iso>
       <clinician_name>Arielka Patricia Håland</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>14245</clinician_id>
@@ -80,29 +80,29 @@
       <g:custom_label_1>Agder</g:custom_label_1>
       <g:custom_label_4/>
       <g:daily_budget>89 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T12:30:00+00:00</g:expiration_date>
-      <g:id>oris-arken-asane-79637</g:id>
-      <g:title>Ledig time – Oris Dental Arken Åsane – 30. november kl. 12:30</g:title>
-      <g:description>Book time hos Tyra Osdal (Tannlege) ved Oris Dental Arken Åsane. Første ledige time: 30. november kl. 12:30. Varighet: 30 min.</g:description>
+      <g:expiration_date>2026-12-01T08:15:00+00:00</g:expiration_date>
+      <g:id>oris-arken-asane-87376</g:id>
+      <g:title>Ledig time – Oris Dental Arken Åsane – 1. desember kl. 08:15</g:title>
+      <g:description>Book time hos Bashar Alshiekh (Tannlege) ved Oris Dental Arken Åsane. Første ledige time: 1. desember kl. 08:15. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/arken-asane</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Tyra-Osdal-tannlege.jpg</g:image_link>
+      <g:image_link>https://marops-ops.github.io/oris-feed/fallback.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>12:30</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>08:15</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T11:30:00Z</time_from_iso>
-      <clinician_name>Tyra Osdal</clinician_name>
+      <time_from_iso>2026-12-01T07:15:00Z</time_from_iso>
+      <clinician_name>Bashar Alshiekh</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>79637</clinician_id>
+      <clinician_id>87376</clinician_id>
       <clinic_name>Oris Dental Arken Åsane</clinic_name>
       <clinic_address>Åsane Senter 37</clinic_address>
       <clinic_city>UIset</clinic_city>
@@ -118,29 +118,29 @@
       <g:custom_label_0>UIset</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T09:00:00+00:00</g:expiration_date>
-      <g:id>oris-askoy-11970</g:id>
-      <g:title>Ledig time – Oris Dental Askøy – 30. november kl. 09:00</g:title>
-      <g:description>Book time hos Berit Solemdal (Tannlege) ved Oris Dental Askøy. Første ledige time: 30. november kl. 09:00. Varighet: 45 min.</g:description>
+      <g:expiration_date>2026-12-01T18:45:00+00:00</g:expiration_date>
+      <g:id>oris-askoy-13289</g:id>
+      <g:title>Ledig time – Oris Dental Askøy – 1. desember kl. 18:45</g:title>
+      <g:description>Book time hos Hassan Ali (Tannlege) ved Oris Dental Askøy. Første ledige time: 1. desember kl. 18:45. Varighet: 45 min.</g:description>
       <g:link>https://orisdental.no/klinikker/askoy</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Berit-11_-dentist_-1.jpg</g:image_link>
+      <g:image_link>https://marops-ops.github.io/oris-feed/fallback.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>09:00</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>18:45</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>45</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T08:00:00Z</time_from_iso>
-      <clinician_name>Berit Solemdal</clinician_name>
+      <time_from_iso>2026-12-01T17:45:00Z</time_from_iso>
+      <clinician_name>Hassan Ali</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>11970</clinician_id>
+      <clinician_id>13289</clinician_id>
       <clinic_name>Oris Dental Askøy</clinic_name>
       <clinic_address>Juvikflaten 14a</clinic_address>
       <clinic_city>Kleppestø</clinic_city>
@@ -156,29 +156,29 @@
       <g:custom_label_0>Kleppestø</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T09:30:00+00:00</g:expiration_date>
-      <g:id>oris-bodo-46415</g:id>
-      <g:title>Ledig time – Oris Dental Bodø – 30. november kl. 09:30</g:title>
-      <g:description>Book time hos Camilla Hagen Heiene (Tannlege) ved Oris Dental Bodø. Første ledige time: 30. november kl. 09:30. Varighet: 45 min.</g:description>
+      <g:expiration_date>2026-12-01T08:15:00+00:00</g:expiration_date>
+      <g:id>oris-bodo-13718</g:id>
+      <g:title>Ledig time – Oris Dental Bodø – 1. desember kl. 08:15</g:title>
+      <g:description>Book time hos Hanne Brobakk (Tannlege) ved Oris Dental Bodø. Første ledige time: 1. desember kl. 08:15. Varighet: 45 min.</g:description>
       <g:link>https://orisdental.no/klinikker/bodo</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Camilla-Hagen-Heiene_Tannlege.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Hanne-tannlege-kopi.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>09:30</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>08:15</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>45</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T08:30:00Z</time_from_iso>
-      <clinician_name>Camilla Hagen Heiene</clinician_name>
+      <time_from_iso>2026-12-01T07:15:00Z</time_from_iso>
+      <clinician_name>Hanne Brobakk</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>46415</clinician_id>
+      <clinician_id>13718</clinician_id>
       <clinic_name>Oris Dental Bodø</clinic_name>
       <clinic_address>Dronningensgate 102</clinic_address>
       <clinic_city>Bodø</clinic_city>
@@ -194,29 +194,29 @@
       <g:custom_label_0>Bodø</g:custom_label_0>
       <g:custom_label_1>Nordland</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T11:00:00+00:00</g:expiration_date>
-      <g:id>oris-broegelmannhuset-29877</g:id>
-      <g:title>Ledig time – Oris Dental Broegelmannhuset – 30. november kl. 11:00</g:title>
-      <g:description>Book time hos Ragna Iden (Tannlege) ved Oris Dental Broegelmannhuset. Første ledige time: 30. november kl. 11:00. Varighet: 30 min.</g:description>
+      <g:expiration_date>2026-12-02T14:15:00+00:00</g:expiration_date>
+      <g:id>oris-broegelmannhuset-15296</g:id>
+      <g:title>Ledig time – Oris Dental Broegelmannhuset – 2. desember kl. 14:15</g:title>
+      <g:description>Book time hos Hege Haavik (Tannlege) ved Oris Dental Broegelmannhuset. Første ledige time: 2. desember kl. 14:15. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/broegelmannhuset</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Ragna-Iden-ragna.iden%40orisdental.no-%E2%80%93-Tannlege-3.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/AAA-Hege-Haavik-hege.haavik%40orisdental.no-%E2%80%93-Tannlege.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>11:00</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>2. desember</appointment_date>
+      <appointment_time>14:15</appointment_time>
+      <appointment_weekday>Onsdag</appointment_weekday>
+      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T10:00:00Z</time_from_iso>
-      <clinician_name>Ragna Iden</clinician_name>
+      <time_from_iso>2026-12-02T13:15:00Z</time_from_iso>
+      <clinician_name>Hege Haavik</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>29877</clinician_id>
+      <clinician_id>15296</clinician_id>
       <clinic_name>Oris Dental Broegelmannhuset</clinic_name>
       <clinic_address>Strandgaten 5</clinic_address>
       <clinic_city>Bergen</clinic_city>
@@ -232,13 +232,13 @@
       <g:custom_label_0>Bergen</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-03T12:00:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-01T10:00:00+00:00</g:expiration_date>
       <g:id>oris-brosundet-19384</g:id>
-      <g:title>Ledig time – Oris Dental Brosundet – 3. desember kl. 12:00</g:title>
-      <g:description>Book time hos Lars Steinstad (Tannlege) ved Oris Dental Brosundet. Første ledige time: 3. desember kl. 12:00. Varighet: 45 min.</g:description>
+      <g:title>Ledig time – Oris Dental Brosundet – 1. desember kl. 10:00</g:title>
+      <g:description>Book time hos Lars Steinstad (Tannlege) ved Oris Dental Brosundet. Første ledige time: 1. desember kl. 10:00. Varighet: 45 min.</g:description>
       <g:link>https://orisdental.no/klinikker/brosundet</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Lars-Steinstad-dentist-brosundet.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -246,12 +246,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>3. desember</appointment_date>
-      <appointment_time>12:00</appointment_time>
-      <appointment_weekday>Torsdag</appointment_weekday>
-      <appointment_weekday_date>Torsdag 3. desember</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>10:00</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>45</appointment_duration_minutes>
-      <time_from_iso>2026-12-03T11:00:00Z</time_from_iso>
+      <time_from_iso>2026-12-01T09:00:00Z</time_from_iso>
       <clinician_name>Lars Steinstad</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>19384</clinician_id>
@@ -270,29 +270,29 @@
       <g:custom_label_0>Ålesund</g:custom_label_0>
       <g:custom_label_1>Alesund</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T10:00:00+00:00</g:expiration_date>
-      <g:id>oris-bryn-15528</g:id>
-      <g:title>Ledig time – Oris Dental Bryn – 30. november kl. 10:00</g:title>
-      <g:description>Book time hos Tom Henrik Sipos (Tannlege) ved Oris Dental Bryn. Første ledige time: 30. november kl. 10:00. Varighet: 30 min.</g:description>
+      <g:expiration_date>2026-12-01T09:00:00+00:00</g:expiration_date>
+      <g:id>oris-bryn-29393</g:id>
+      <g:title>Ledig time – Oris Dental Bryn – 1. desember kl. 09:00</g:title>
+      <g:description>Book time hos Sebastian Gran Jakobsen (Tannlege) ved Oris Dental Bryn. Første ledige time: 1. desember kl. 09:00. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/bryn</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Tom-Henrik-Sipos-tannlege-10.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Sebastian-Gran-Jokobsen-tannlege-12.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>10:00</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>09:00</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T09:00:00Z</time_from_iso>
-      <clinician_name>Tom Henrik Sipos</clinician_name>
+      <time_from_iso>2026-12-01T08:00:00Z</time_from_iso>
+      <clinician_name>Sebastian Gran Jakobsen</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>15528</clinician_id>
+      <clinician_id>29393</clinician_id>
       <clinic_name>Oris Dental Bryn</clinic_name>
       <clinic_address>Østensjøveien 79</clinic_address>
       <clinic_city>Oslo</clinic_city>
@@ -308,13 +308,14 @@
       <g:custom_label_0>Oslo</g:custom_label_0>
       <g:custom_label_1>Oslo</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <g:daily_budget>158 kr</g:daily_budget>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T10:50:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-01T10:00:00+00:00</g:expiration_date>
       <g:id>oris-bryne-14334</g:id>
-      <g:title>Ledig time – Oris Dental Bryne – 30. november kl. 10:50</g:title>
-      <g:description>Book time hos Maria Steinarson (Tannlege) ved Oris Dental Bryne. Første ledige time: 30. november kl. 10:50. Varighet: 30 min.</g:description>
+      <g:title>Ledig time – Oris Dental Bryne – 1. desember kl. 10:00</g:title>
+      <g:description>Book time hos Maria Steinarson (Tannlege) ved Oris Dental Bryne. Første ledige time: 1. desember kl. 10:00. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/bryne</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Maria-Steinarson-bilde-til-nettside.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -322,12 +323,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>10:50</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>10:00</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T09:50:00Z</time_from_iso>
+      <time_from_iso>2026-12-01T09:00:00Z</time_from_iso>
       <clinician_name>Maria Steinarson</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>14334</clinician_id>
@@ -346,13 +347,13 @@
       <g:custom_label_0>Bryne</g:custom_label_0>
       <g:custom_label_1>Bryne</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-01T09:45:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-01T10:45:00+00:00</g:expiration_date>
       <g:id>oris-drammen-14968</g:id>
-      <g:title>Ledig time – Oris Dental Drammen – 1. desember kl. 09:45</g:title>
-      <g:description>Book time hos Hallgeir Ulsaker (Tannlege) ved Oris Dental Drammen. Første ledige time: 1. desember kl. 09:45. Varighet: 45 min.</g:description>
+      <g:title>Ledig time – Oris Dental Drammen – 1. desember kl. 10:45</g:title>
+      <g:description>Book time hos Hallgeir Ulsaker (Tannlege) ved Oris Dental Drammen. Første ledige time: 1. desember kl. 10:45. Varighet: 45 min.</g:description>
       <g:link>https://orisdental.no/klinikker/drammen</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Hallgeir-Ulsaker-Allmenntannlege-Fagansvarlig-hallgeir.ulsaker%40orisdental.no-13.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -361,11 +362,11 @@
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
       <appointment_date>1. desember</appointment_date>
-      <appointment_time>09:45</appointment_time>
+      <appointment_time>10:45</appointment_time>
       <appointment_weekday>Tirsdag</appointment_weekday>
       <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>45</appointment_duration_minutes>
-      <time_from_iso>2026-12-01T08:45:00Z</time_from_iso>
+      <time_from_iso>2026-12-01T09:45:00Z</time_from_iso>
       <clinician_name>Hallgeir Ulsaker</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>14968</clinician_id>
@@ -384,29 +385,29 @@
       <g:custom_label_0>Drammen</g:custom_label_0>
       <g:custom_label_1>Buskerud</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-08T10:00:00+00:00</g:expiration_date>
-      <g:id>oris-drammen-avd-landfalloya-10198</g:id>
-      <g:title>Ledig time – Oris Dental Drammen avd. Landfalløya – 8. desember kl. 10:00</g:title>
-      <g:description>Book time hos Linn Christine Nygaard (Tannlege) ved Oris Dental Drammen avd. Landfalløya. Første ledige time: 8. desember kl. 10:00. Varighet: 40 min.</g:description>
+      <g:expiration_date>2026-12-02T13:00:00+00:00</g:expiration_date>
+      <g:id>oris-drammen-avd-landfalloya-2</g:id>
+      <g:title>Ledig time – Oris Dental Drammen avd. Landfalløya – 2. desember kl. 13:00</g:title>
+      <g:description>Book time hos Jens Fredrik Nygaard (Tannlege) ved Oris Dental Drammen avd. Landfalløya. Første ledige time: 2. desember kl. 13:00. Varighet: 40 min.</g:description>
       <g:link>https://orisdental.no/klinikker/drammen-avd-landfalloya</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Linn-Christine-Nygaard-Tannlege-linnchristine%40msn-5.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Jens-Fredrik-Nygaard-TannlegeLead-Dentist-jens-fredrik.nygaard%40orisdental-1.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>8. desember</appointment_date>
-      <appointment_time>10:00</appointment_time>
-      <appointment_weekday>Tirsdag</appointment_weekday>
-      <appointment_weekday_date>Tirsdag 8. desember</appointment_weekday_date>
+      <appointment_date>2. desember</appointment_date>
+      <appointment_time>13:00</appointment_time>
+      <appointment_weekday>Onsdag</appointment_weekday>
+      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
       <appointment_duration_minutes>40</appointment_duration_minutes>
-      <time_from_iso>2026-12-08T09:00:00Z</time_from_iso>
-      <clinician_name>Linn Christine Nygaard</clinician_name>
+      <time_from_iso>2026-12-02T12:00:00Z</time_from_iso>
+      <clinician_name>Jens Fredrik Nygaard</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>10198</clinician_id>
+      <clinician_id>2</clinician_id>
       <clinic_name>Oris Dental Drammen avd. Landfalløya</clinic_name>
       <clinic_address>Landfalløya 105</clinic_address>
       <clinic_city>Drammen</clinic_city>
@@ -422,52 +423,13 @@
       <g:custom_label_0>Drammen</g:custom_label_0>
       <g:custom_label_1>Buskerud</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <g:daily_budget>138 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-10T09:15:00+00:00</g:expiration_date>
-      <g:id>oris-egersund-11936</g:id>
-      <g:title>Ledig time – Oris Dental Egersund – 10. desember kl. 09:15</g:title>
-      <g:description>Book time hos Benedikte Hetland (Tannlege) ved Oris Dental Egersund. Første ledige time: 10. desember kl. 09:15. Varighet: 45 min.</g:description>
-      <g:link>https://orisdental.no/klinikker/egersund</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Benedicte-dentist-egerdun.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Oris Dental</g:brand>
-      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
-      <g:price>1423.00 NOK</g:price>
-      <appointment_date>10. desember</appointment_date>
-      <appointment_time>09:15</appointment_time>
-      <appointment_weekday>Torsdag</appointment_weekday>
-      <appointment_weekday_date>Torsdag 10. desember</appointment_weekday_date>
-      <appointment_duration_minutes>45</appointment_duration_minutes>
-      <time_from_iso>2026-12-10T08:15:00Z</time_from_iso>
-      <clinician_name>Benedikte Hetland</clinician_name>
-      <clinician_title>Tannlege</clinician_title>
-      <clinician_id>11936</clinician_id>
-      <clinic_name>Oris Dental Egersund</clinic_name>
-      <clinic_address>Johan Feyers gate 12</clinic_address>
-      <clinic_city>Egersund</clinic_city>
-      <clinic_zip>4370</clinic_zip>
-      <clinic_phone>51 49 15 55</clinic_phone>
-      <clinic_region>Egersund</clinic_region>
-      <latitude>58.4526</latitude>
-      <longitude>6.0028</longitude>
-      <geo_radius_value>30000</geo_radius_value>
-      <geo_radius_unit>km</geo_radius_unit>
-      <geo_coordinates>58.4526,6.0028</geo_coordinates>
-      <product_category>Generell tannlegebehandling, Tannundersøkelse, Hull i tennene (karies), Min tannhelsestatus, Tannpleie, Tannfylling, Rotfylling, Trekke tann, Bedøvelse hos tannlegen, Tannlegeskrekk (Odontofobi), Tannrens, Estetisk og funksjonell behandling, Tannrens med Airflow, Tannbleking hos tannlege, Tannkrone, Tannbro, Skallfasetter, Kompleks behandling, Oralkirurgi, Tannkjøttbetennelse: periodontitt og gingivitt, Tannimplantat, Tilbaketrukket tannkjøtt (retraksjonskirurgi), Gebiss (tannprotese), Søvnapné, Snorking og snorkeskinne, Bittskinne – hjelp ved tanngnissing, tannpressing og kjeveplager, Tannbehandling i narkose eller sedasjon</product_category>
-      <g:custom_label_0>Egersund</g:custom_label_0>
-      <g:custom_label_1>Egersund</g:custom_label_1>
-      <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
-    </item>
-    <item>
-      <g:expiration_date>2026-11-30T09:30:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-02T11:00:00+00:00</g:expiration_date>
       <g:id>oris-eikas-7786</g:id>
-      <g:title>Ledig time – Oris Dental Eikås – 30. november kl. 09:30</g:title>
-      <g:description>Book time hos Nina Hope Eikås (Tannlege) ved Oris Dental Eikås. Første ledige time: 30. november kl. 09:30. Varighet: 40 min.</g:description>
+      <g:title>Ledig time – Oris Dental Eikås – 2. desember kl. 11:00</g:title>
+      <g:description>Book time hos Nina Hope Eikås (Tannlege) ved Oris Dental Eikås. Første ledige time: 2. desember kl. 11:00. Varighet: 40 min.</g:description>
       <g:link>https://orisdental.no/klinikker/eikas</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Nina_-dentist_-nordjoreid_-kopi.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -475,12 +437,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>09:30</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>2. desember</appointment_date>
+      <appointment_time>11:00</appointment_time>
+      <appointment_weekday>Onsdag</appointment_weekday>
+      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
       <appointment_duration_minutes>40</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T08:30:00Z</time_from_iso>
+      <time_from_iso>2026-12-02T10:00:00Z</time_from_iso>
       <clinician_name>Nina Hope Eikås</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>7786</clinician_id>
@@ -499,7 +461,7 @@
       <g:custom_label_0>Nordfjordeid</g:custom_label_0>
       <g:custom_label_1>Nord Vest</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-01T08:40:00+00:00</g:expiration_date>
@@ -538,13 +500,13 @@
       <g:custom_label_1>Ostfold</g:custom_label_1>
       <g:custom_label_4/>
       <g:daily_budget>119 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T08:15:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-01T08:15:00+00:00</g:expiration_date>
       <g:id>oris-galleri-oslo-66466</g:id>
-      <g:title>Ledig time – Oris Dental Galleri Oslo – 30. november kl. 08:15</g:title>
-      <g:description>Book time hos Jolanta Nazaretian (Tannlege) ved Oris Dental Galleri Oslo. Første ledige time: 30. november kl. 08:15. Varighet: 45 min.</g:description>
+      <g:title>Ledig time – Oris Dental Galleri Oslo – 1. desember kl. 08:15</g:title>
+      <g:description>Book time hos Jolanta Nazaretian (Tannlege) ved Oris Dental Galleri Oslo. Første ledige time: 1. desember kl. 08:15. Varighet: 45 min.</g:description>
       <g:link>https://orisdental.no/klinikker/galleri-oslo</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Jolanta-Nazaretian-tannlege%C2%A8.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -552,12 +514,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
+      <appointment_date>1. desember</appointment_date>
       <appointment_time>08:15</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>45</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T07:15:00Z</time_from_iso>
+      <time_from_iso>2026-12-01T07:15:00Z</time_from_iso>
       <clinician_name>Jolanta Nazaretian</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>66466</clinician_id>
@@ -576,13 +538,13 @@
       <g:custom_label_0>Oslo</g:custom_label_0>
       <g:custom_label_1>Oslo</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T08:00:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-01T08:00:00+00:00</g:expiration_date>
       <g:id>oris-gressvik-889</g:id>
-      <g:title>Ledig time – Oris Dental Gressvik – 30. november kl. 08:00</g:title>
-      <g:description>Book time hos Tien Thao Nguyen (Tannlege) ved Oris Dental Gressvik. Første ledige time: 30. november kl. 08:00. Varighet: 45 min.</g:description>
+      <g:title>Ledig time – Oris Dental Gressvik – 1. desember kl. 08:00</g:title>
+      <g:description>Book time hos Tien Thao Nguyen (Tannlege) ved Oris Dental Gressvik. Første ledige time: 1. desember kl. 08:00. Varighet: 45 min.</g:description>
       <g:link>https://orisdental.no/klinikker/gressvik</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Tien-helbilde.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -590,12 +552,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
+      <appointment_date>1. desember</appointment_date>
       <appointment_time>08:00</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>45</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T07:00:00Z</time_from_iso>
+      <time_from_iso>2026-12-01T07:00:00Z</time_from_iso>
       <clinician_name>Tien Thao Nguyen</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>889</clinician_id>
@@ -615,7 +577,7 @@
       <g:custom_label_1>Ostfold</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
       <g:daily_budget>30 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-10T17:40:00+00:00</g:expiration_date>
@@ -652,16 +614,16 @@
       <product_category>Generell tannlegebehandling, Tannundersøkelse, Hull i tennene (karies), Min tannhelsestatus, Tannpleie, Tannfylling, Rotfylling, Trekke tann, Bedøvelse hos tannlegen, Tannrens, Estetisk og funksjonell behandling, Tannrens med Airflow, Tannbleking hos tannlege, Tannkrone, Tannbro, Skallfasetter, Kompleks behandling, Oralkirurgi, Tannkjøttbetennelse: periodontitt og gingivitt, Tannimplantat, Gebiss (tannprotese), Søvnapné, Snorking og snorkeskinne, Bittskinne – hjelp ved tanngnissing, tannpressing og kjeveplager, Bitt og tannstilling, Tannregulering, Usynlig tannregulering</product_category>
       <g:custom_label_0>Tromsø</g:custom_label_0>
       <g:custom_label_1>Troms</g:custom_label_1>
-      <g:custom_label_4>akutt</g:custom_label_4>
+      <g:custom_label_4/>
       <g:daily_budget>148 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-07T12:45:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-07T13:45:00+00:00</g:expiration_date>
       <g:id>oris-hamar-43852</g:id>
-      <g:title>Ledig time – Oris Dental Hamar – 7. desember kl. 12:45</g:title>
+      <g:title>Ledig time – Oris Dental Hamar – 7. desember kl. 13:45</g:title>
       <g:description>Book time hos  Nora Hui
- Andersen (Tannlege) ved Oris Dental Hamar. Første ledige time: 7. desember kl. 12:45. Varighet: 45 min.</g:description>
+ Andersen (Tannlege) ved Oris Dental Hamar. Første ledige time: 7. desember kl. 13:45. Varighet: 45 min.</g:description>
       <g:link>https://orisdental.no/klinikker/hamar</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Nora-Hui-Andersen-dentist.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -670,11 +632,11 @@
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
       <appointment_date>7. desember</appointment_date>
-      <appointment_time>12:45</appointment_time>
+      <appointment_time>13:45</appointment_time>
       <appointment_weekday>Mandag</appointment_weekday>
       <appointment_weekday_date>Mandag 7. desember</appointment_weekday_date>
       <appointment_duration_minutes>45</appointment_duration_minutes>
-      <time_from_iso>2026-12-07T11:45:00Z</time_from_iso>
+      <time_from_iso>2026-12-07T12:45:00Z</time_from_iso>
       <clinician_name> Nora Hui
  Andersen</clinician_name>
       <clinician_title>Tannlege</clinician_title>
@@ -695,29 +657,29 @@
       <g:custom_label_1>Innlandet</g:custom_label_1>
       <g:custom_label_4/>
       <g:daily_budget>63 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-02T10:00:00+00:00</g:expiration_date>
-      <g:id>oris-harstad-torv-15179</g:id>
-      <g:title>Ledig time – Oris Dental Harstad Torv – 2. desember kl. 10:00</g:title>
-      <g:description>Book time hos Isabel Eriksen Bruun (Tannlege) ved Oris Dental Harstad Torv. Første ledige time: 2. desember kl. 10:00. Varighet: 60 min.</g:description>
+      <g:expiration_date>2026-12-01T09:45:00+00:00</g:expiration_date>
+      <g:id>oris-harstad-torv-9094</g:id>
+      <g:title>Ledig time – Oris Dental Harstad Torv – 1. desember kl. 09:45</g:title>
+      <g:description>Book time hos Christel Bruun Eriksen (Tannlege) ved Oris Dental Harstad Torv. Første ledige time: 1. desember kl. 09:45. Varighet: 60 min.</g:description>
       <g:link>https://orisdental.no/klinikker/harstad-torv</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/017-Bruun-Isabel-Eriksen_dentist.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/007-Eriksen-Christel_dentist.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>2. desember</appointment_date>
-      <appointment_time>10:00</appointment_time>
-      <appointment_weekday>Onsdag</appointment_weekday>
-      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>09:45</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>60</appointment_duration_minutes>
-      <time_from_iso>2026-12-02T09:00:00Z</time_from_iso>
-      <clinician_name>Isabel Eriksen Bruun</clinician_name>
+      <time_from_iso>2026-12-01T08:45:00Z</time_from_iso>
+      <clinician_name>Christel Bruun Eriksen</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>15179</clinician_id>
+      <clinician_id>9094</clinician_id>
       <clinic_name>Oris Dental Harstad Torv</clinic_name>
       <clinic_address>Torvet 1B</clinic_address>
       <clinic_city>Harstad</clinic_city>
@@ -733,14 +695,13 @@
       <g:custom_label_0>Harstad</g:custom_label_0>
       <g:custom_label_1>Troms</g:custom_label_1>
       <g:custom_label_4/>
-      <g:daily_budget>47 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-01T12:30:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-02T12:00:00+00:00</g:expiration_date>
       <g:id>oris-haugesund-5224</g:id>
-      <g:title>Ledig time – Oris Dental Haugesund – 1. desember kl. 12:30</g:title>
-      <g:description>Book time hos Jouko Juhani Rytilahti (Tannlege) ved Oris Dental Haugesund. Første ledige time: 1. desember kl. 12:30. Varighet: 30 min.</g:description>
+      <g:title>Ledig time – Oris Dental Haugesund – 2. desember kl. 12:00</g:title>
+      <g:description>Book time hos Jouko Juhani Rytilahti (Tannlege) ved Oris Dental Haugesund. Første ledige time: 2. desember kl. 12:00. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/haugesund</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Jouko-Juhani-Rytilahti_-dentist.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -748,12 +709,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>1. desember</appointment_date>
-      <appointment_time>12:30</appointment_time>
-      <appointment_weekday>Tirsdag</appointment_weekday>
-      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
+      <appointment_date>2. desember</appointment_date>
+      <appointment_time>12:00</appointment_time>
+      <appointment_weekday>Onsdag</appointment_weekday>
+      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-12-01T11:30:00Z</time_from_iso>
+      <time_from_iso>2026-12-02T11:00:00Z</time_from_iso>
       <clinician_name>Jouko Juhani Rytilahti</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>5224</clinician_id>
@@ -773,29 +734,29 @@
       <g:custom_label_1>Haugesund</g:custom_label_1>
       <g:custom_label_4/>
       <g:daily_budget>73 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-01T09:20:00+00:00</g:expiration_date>
-      <g:id>oris-hinna-park-59187</g:id>
-      <g:title>Ledig time – Oris Dental Hinna Park – 1. desember kl. 09:20</g:title>
-      <g:description>Book time hos Irina Alexeeva (Tannlege) ved Oris Dental Hinna Park. Første ledige time: 1. desember kl. 09:20. Varighet: 30 min.</g:description>
+      <g:expiration_date>2026-12-02T10:00:00+00:00</g:expiration_date>
+      <g:id>oris-hinna-park-56129</g:id>
+      <g:title>Ledig time – Oris Dental Hinna Park – 2. desember kl. 10:00</g:title>
+      <g:description>Book time hos Robert Kobiela (Tannlege) ved Oris Dental Hinna Park. Første ledige time: 2. desember kl. 10:00. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/hinna-park</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Irina-Alexeeva-%E2%80%93-Tannlege-Irina%40oris-stavanger.no-6.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Robert-Kobiela-%E2%80%93-Tannlege-robert.kobiela%40orisdental-17.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>1. desember</appointment_date>
-      <appointment_time>09:20</appointment_time>
-      <appointment_weekday>Tirsdag</appointment_weekday>
-      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
+      <appointment_date>2. desember</appointment_date>
+      <appointment_time>10:00</appointment_time>
+      <appointment_weekday>Onsdag</appointment_weekday>
+      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-12-01T08:20:00Z</time_from_iso>
-      <clinician_name>Irina Alexeeva</clinician_name>
+      <time_from_iso>2026-12-02T09:00:00Z</time_from_iso>
+      <clinician_name>Robert Kobiela</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>59187</clinician_id>
+      <clinician_id>56129</clinician_id>
       <clinic_name>Oris Dental Hinna Park</clinic_name>
       <clinic_address>Laberget 28</clinic_address>
       <clinic_city>Stavanger</clinic_city>
@@ -811,29 +772,29 @@
       <g:custom_label_0>Stavanger</g:custom_label_0>
       <g:custom_label_1>Stavanger</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T08:30:00+00:00</g:expiration_date>
-      <g:id>oris-homansbyen-38786</g:id>
-      <g:title>Ledig time – Oris Dental Homansbyen – 30. november kl. 08:30</g:title>
-      <g:description>Book time hos Bjørn-Olav Engebretsen (Tannlege) ved Oris Dental Homansbyen. Første ledige time: 30. november kl. 08:30. Varighet: 30 min.</g:description>
+      <g:expiration_date>2026-12-01T10:30:00+00:00</g:expiration_date>
+      <g:id>oris-homansbyen-21282</g:id>
+      <g:title>Ledig time – Oris Dental Homansbyen – 1. desember kl. 10:30</g:title>
+      <g:description>Book time hos Aleidis Løken (Tannlege) ved Oris Dental Homansbyen. Første ledige time: 1. desember kl. 10:30. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/homansbyen</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Bjorn-Olav-Engebretsen-tannlege.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Aleidis-Loken-tannlege.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>08:30</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>10:30</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T07:30:00Z</time_from_iso>
-      <clinician_name>Bjørn-Olav Engebretsen</clinician_name>
+      <time_from_iso>2026-12-01T09:30:00Z</time_from_iso>
+      <clinician_name>Aleidis Løken</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>38786</clinician_id>
+      <clinician_id>21282</clinician_id>
       <clinic_name>Oris Dental Homansbyen</clinic_name>
       <clinic_address>Oscars gate 20</clinic_address>
       <clinic_city>Oslo</clinic_city>
@@ -849,13 +810,13 @@
       <g:custom_label_0>Oslo</g:custom_label_0>
       <g:custom_label_1>Oslo</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-08T12:50:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-22T08:30:00+00:00</g:expiration_date>
       <g:id>oris-hvalertannlegene-2171</g:id>
-      <g:title>Ledig time – Oris Dental Hvalertannlegene – 8. desember kl. 12:50</g:title>
-      <g:description>Book time hos Andrea Marie Andersen (Tannlege) ved Oris Dental Hvalertannlegene. Første ledige time: 8. desember kl. 12:50. Varighet: 40 min.</g:description>
+      <g:title>Ledig time – Oris Dental Hvalertannlegene – 22. desember kl. 08:30</g:title>
+      <g:description>Book time hos Andrea Marie Andersen (Tannlege) ved Oris Dental Hvalertannlegene. Første ledige time: 22. desember kl. 08:30. Varighet: 40 min.</g:description>
       <g:link>https://orisdental.no/klinikker/hvalertannlegene</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/andrea-marie-andersen_-dentist_-sarpsborg_.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -863,12 +824,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>8. desember</appointment_date>
-      <appointment_time>12:50</appointment_time>
+      <appointment_date>22. desember</appointment_date>
+      <appointment_time>08:30</appointment_time>
       <appointment_weekday>Tirsdag</appointment_weekday>
-      <appointment_weekday_date>Tirsdag 8. desember</appointment_weekday_date>
+      <appointment_weekday_date>Tirsdag 22. desember</appointment_weekday_date>
       <appointment_duration_minutes>40</appointment_duration_minutes>
-      <time_from_iso>2026-12-08T11:50:00Z</time_from_iso>
+      <time_from_iso>2026-12-22T07:30:00Z</time_from_iso>
       <clinician_name>Andrea Marie Andersen</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>2171</clinician_id>
@@ -887,13 +848,13 @@
       <g:custom_label_0>Vesterøy</g:custom_label_0>
       <g:custom_label_1>Ostfold</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-07T14:45:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-08T09:15:00+00:00</g:expiration_date>
       <g:id>oris-indre-arna-15094</g:id>
-      <g:title>Ledig time – Oris Dental Indre Arna – 7. desember kl. 14:45</g:title>
-      <g:description>Book time hos Infanta Antonipillai (Tannlege) ved Oris Dental Indre Arna. Første ledige time: 7. desember kl. 14:45. Varighet: 45 min.</g:description>
+      <g:title>Ledig time – Oris Dental Indre Arna – 8. desember kl. 09:15</g:title>
+      <g:description>Book time hos Infanta Antonipillai (Tannlege) ved Oris Dental Indre Arna. Første ledige time: 8. desember kl. 09:15. Varighet: 45 min.</g:description>
       <g:link>https://orisdental.no/klinikker/indre-arna</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Infanta-antonipillai_tannlege_147Indre-Arna.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -901,12 +862,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>7. desember</appointment_date>
-      <appointment_time>14:45</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 7. desember</appointment_weekday_date>
+      <appointment_date>8. desember</appointment_date>
+      <appointment_time>09:15</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 8. desember</appointment_weekday_date>
       <appointment_duration_minutes>45</appointment_duration_minutes>
-      <time_from_iso>2026-12-07T13:45:00Z</time_from_iso>
+      <time_from_iso>2026-12-08T08:15:00Z</time_from_iso>
       <clinician_name>Infanta Antonipillai</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>15094</clinician_id>
@@ -925,13 +886,13 @@
       <g:custom_label_0>Indre Arna</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T13:15:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-01T09:30:00+00:00</g:expiration_date>
       <g:id>oris-knapstad-2328</g:id>
-      <g:title>Ledig time – Oris Dental Knapstad – 30. november kl. 13:15</g:title>
-      <g:description>Book time hos Dalia Shwan (Tannlege) ved Oris Dental Knapstad. Første ledige time: 30. november kl. 13:15. Varighet: 30 min.</g:description>
+      <g:title>Ledig time – Oris Dental Knapstad – 1. desember kl. 09:30</g:title>
+      <g:description>Book time hos Dalia Shwan (Tannlege) ved Oris Dental Knapstad. Første ledige time: 1. desember kl. 09:30. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/knapstad</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Dalia-Shwan_Tannlege_Knapstad.png</g:image_link>
       <g:availability>in stock</g:availability>
@@ -939,12 +900,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>13:15</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>09:30</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T12:15:00Z</time_from_iso>
+      <time_from_iso>2026-12-01T08:30:00Z</time_from_iso>
       <clinician_name>Dalia Shwan</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>2328</clinician_id>
@@ -964,13 +925,13 @@
       <g:custom_label_1>Ostfold</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
       <g:daily_budget>20 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-01T09:30:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-02T09:00:00+00:00</g:expiration_date>
       <g:id>oris-kolsas-470</g:id>
-      <g:title>Ledig time – Oris Dental Kolsås – 1. desember kl. 09:30</g:title>
-      <g:description>Book time hos Sylvei Angard Mjelde (Tannlege) ved Oris Dental Kolsås. Første ledige time: 1. desember kl. 09:30. Varighet: 45 min.</g:description>
+      <g:title>Ledig time – Oris Dental Kolsås – 2. desember kl. 09:00</g:title>
+      <g:description>Book time hos Sylvei Angard Mjelde (Tannlege) ved Oris Dental Kolsås. Første ledige time: 2. desember kl. 09:00. Varighet: 45 min.</g:description>
       <g:link>https://orisdental.no/klinikker/kolsas</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Kolsas-sylvei-Mjelde-dentist.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -978,12 +939,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>1. desember</appointment_date>
-      <appointment_time>09:30</appointment_time>
-      <appointment_weekday>Tirsdag</appointment_weekday>
-      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
+      <appointment_date>2. desember</appointment_date>
+      <appointment_time>09:00</appointment_time>
+      <appointment_weekday>Onsdag</appointment_weekday>
+      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
       <appointment_duration_minutes>45</appointment_duration_minutes>
-      <time_from_iso>2026-12-01T08:30:00Z</time_from_iso>
+      <time_from_iso>2026-12-02T08:00:00Z</time_from_iso>
       <clinician_name>Sylvei Angard Mjelde</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>470</clinician_id>
@@ -1003,29 +964,29 @@
       <g:custom_label_1>Akershus</g:custom_label_1>
       <g:custom_label_4/>
       <g:daily_budget>69 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T14:00:00+00:00</g:expiration_date>
-      <g:id>oris-kristiansand-37786</g:id>
-      <g:title>Ledig time – Oris Dental Kristiansand – 30. november kl. 14:00</g:title>
-      <g:description>Book time hos Thea M. Håbesland (Tannlege) ved Oris Dental Kristiansand. Første ledige time: 30. november kl. 14:00. Varighet: 40 min.</g:description>
+      <g:expiration_date>2026-12-01T09:50:00+00:00</g:expiration_date>
+      <g:id>oris-kristiansand-11558</g:id>
+      <g:title>Ledig time – Oris Dental Kristiansand – 1. desember kl. 09:50</g:title>
+      <g:description>Book time hos Elisabeth Kårigstad (Tannlege) ved Oris Dental Kristiansand. Første ledige time: 1. desember kl. 09:50. Varighet: 40 min.</g:description>
       <g:link>https://orisdental.no/klinikker/kristiansand</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Thea-Matilde-Moe-Habesland-Tannlege-avd.png</g:image_link>
+      <g:image_link>https://marops-ops.github.io/oris-feed/fallback.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>14:00</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>09:50</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>40</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T13:00:00Z</time_from_iso>
-      <clinician_name>Thea M. Håbesland</clinician_name>
+      <time_from_iso>2026-12-01T08:50:00Z</time_from_iso>
+      <clinician_name>Elisabeth Kårigstad</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>37786</clinician_id>
+      <clinician_id>11558</clinician_id>
       <clinic_name>Oris Dental Kristiansand</clinic_name>
       <clinic_address>Markensgate 17</clinic_address>
       <clinic_city>Kristiansand S</clinic_city>
@@ -1041,13 +1002,13 @@
       <g:custom_label_0>Kristiansand S</g:custom_label_0>
       <g:custom_label_1>Agder</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-01T11:30:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-01T15:15:00+00:00</g:expiration_date>
       <g:id>oris-leutenhaven-136312</g:id>
-      <g:title>Ledig time – Oris Dental Leutenhaven – 1. desember kl. 11:30</g:title>
-      <g:description>Book time hos Farok Mazumder (Tannlege) ved Oris Dental Leutenhaven. Første ledige time: 1. desember kl. 11:30. Varighet: 30 min.</g:description>
+      <g:title>Ledig time – Oris Dental Leutenhaven – 1. desember kl. 15:15</g:title>
+      <g:description>Book time hos Farok Mazumder (Tannlege) ved Oris Dental Leutenhaven. Første ledige time: 1. desember kl. 15:15. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/leutenhaven</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Farok-Mazumder-dentist.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -1056,11 +1017,11 @@
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
       <appointment_date>1. desember</appointment_date>
-      <appointment_time>11:30</appointment_time>
+      <appointment_time>15:15</appointment_time>
       <appointment_weekday>Tirsdag</appointment_weekday>
       <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-12-01T10:30:00Z</time_from_iso>
+      <time_from_iso>2026-12-01T14:15:00Z</time_from_iso>
       <clinician_name>Farok Mazumder</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>136312</clinician_id>
@@ -1079,29 +1040,29 @@
       <g:custom_label_0>Trondheim</g:custom_label_0>
       <g:custom_label_1>Trondelag</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-02T10:00:00+00:00</g:expiration_date>
-      <g:id>oris-lokketangen-12590</g:id>
-      <g:title>Ledig time – Oris Dental Løkketangen – 2. desember kl. 10:00</g:title>
-      <g:description>Book time hos Anemone Elisabeth Ossum (Tannlege) ved Oris Dental Løkketangen. Første ledige time: 2. desember kl. 10:00. Varighet: 40 min.</g:description>
+      <g:expiration_date>2026-12-01T14:50:00+00:00</g:expiration_date>
+      <g:id>oris-lokketangen-19538</g:id>
+      <g:title>Ledig time – Oris Dental Løkketangen – 1. desember kl. 14:50</g:title>
+      <g:description>Book time hos Henriette Næss Liisberg (Tannlege) ved Oris Dental Løkketangen. Første ledige time: 1. desember kl. 14:50. Varighet: 40 min.</g:description>
       <g:link>https://orisdental.no/klinikker/lokketangen</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Anemone-Elisabeth-Ossum-tannlege.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Henriette-Naess-Liisberg-tannlege.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>2. desember</appointment_date>
-      <appointment_time>10:00</appointment_time>
-      <appointment_weekday>Onsdag</appointment_weekday>
-      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>14:50</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>40</appointment_duration_minutes>
-      <time_from_iso>2026-12-02T09:00:00Z</time_from_iso>
-      <clinician_name>Anemone Elisabeth Ossum</clinician_name>
+      <time_from_iso>2026-12-01T13:50:00Z</time_from_iso>
+      <clinician_name>Henriette Næss Liisberg</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>12590</clinician_id>
+      <clinician_id>19538</clinician_id>
       <clinic_name>Oris Dental Løkketangen</clinic_name>
       <clinic_address>Løkketangen 12a</clinic_address>
       <clinic_city>Sandvika</clinic_city>
@@ -1117,29 +1078,30 @@
       <g:custom_label_0>Sandvika</g:custom_label_0>
       <g:custom_label_1>Akershus</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <g:daily_budget>89 kr</g:daily_budget>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-01T09:40:00+00:00</g:expiration_date>
-      <g:id>oris-lokkeveien-79043</g:id>
-      <g:title>Ledig time – Oris Dental Løkkeveien – 1. desember kl. 09:40</g:title>
-      <g:description>Book time hos Ivan Yanchev (Tannlege) ved Oris Dental Løkkeveien. Første ledige time: 1. desember kl. 09:40. Varighet: 30 min.</g:description>
+      <g:expiration_date>2026-12-02T09:30:00+00:00</g:expiration_date>
+      <g:id>oris-lokkeveien-116316</g:id>
+      <g:title>Ledig time – Oris Dental Løkkeveien – 2. desember kl. 09:30</g:title>
+      <g:description>Book time hos William Yu (Tannlege) ved Oris Dental Løkkeveien. Første ledige time: 2. desember kl. 09:30. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/lokkeveien</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Ivan-Yanchev-tannlege_size_down.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/William-Yu-tannlege_size_down.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>1. desember</appointment_date>
-      <appointment_time>09:40</appointment_time>
-      <appointment_weekday>Tirsdag</appointment_weekday>
-      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
+      <appointment_date>2. desember</appointment_date>
+      <appointment_time>09:30</appointment_time>
+      <appointment_weekday>Onsdag</appointment_weekday>
+      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-12-01T08:40:00Z</time_from_iso>
-      <clinician_name>Ivan Yanchev</clinician_name>
+      <time_from_iso>2026-12-02T08:30:00Z</time_from_iso>
+      <clinician_name>William Yu</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>79043</clinician_id>
+      <clinician_id>116316</clinician_id>
       <clinic_name>Oris Dental Løkkeveien</clinic_name>
       <clinic_address>Løkkeveien 56</clinic_address>
       <clinic_city>Stavanger</clinic_city>
@@ -1155,29 +1117,30 @@
       <g:custom_label_0>Stavanger</g:custom_label_0>
       <g:custom_label_1>Sor Vest</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <g:daily_budget>138 kr</g:daily_budget>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T09:30:00+00:00</g:expiration_date>
-      <g:id>oris-lykkegarden-tidligere-trondheim-torg-25379</g:id>
-      <g:title>Ledig time – Oris Dental Lykkegården (Tidligere Trondheim Torg) – 30. november kl. 09:30</g:title>
-      <g:description>Book time hos Tore Andrè Ohm (Tannlege) ved Oris Dental Lykkegården (Tidligere Trondheim Torg). Første ledige time: 30. november kl. 09:30. Varighet: 30 min.</g:description>
+      <g:expiration_date>2026-12-01T08:10:00+00:00</g:expiration_date>
+      <g:id>oris-lykkegarden-tidligere-trondheim-torg-35156</g:id>
+      <g:title>Ledig time – Oris Dental Lykkegården (Tidligere Trondheim Torg) – 1. desember kl. 08:10</g:title>
+      <g:description>Book time hos Anette Svenson (Tannlege) ved Oris Dental Lykkegården (Tidligere Trondheim Torg). Første ledige time: 1. desember kl. 08:10. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/lykkegaarden</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Tore-Andre-Ohm-dentist.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Anette-Svenson-tannlege_size_down.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>09:30</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>08:10</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T08:30:00Z</time_from_iso>
-      <clinician_name>Tore Andrè Ohm</clinician_name>
+      <time_from_iso>2026-12-01T07:10:00Z</time_from_iso>
+      <clinician_name>Anette Svenson</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>25379</clinician_id>
+      <clinician_id>35156</clinician_id>
       <clinic_name>Oris Dental Lykkegården (Tidligere Trondheim Torg)</clinic_name>
       <clinic_address>Munkegata 48</clinic_address>
       <clinic_city>Trondheim</clinic_city>
@@ -1193,13 +1156,13 @@
       <g:custom_label_0>Trondheim</g:custom_label_0>
       <g:custom_label_1>Trondelag</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-01T10:00:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-01T10:10:00+00:00</g:expiration_date>
       <g:id>oris-lysaker-469</g:id>
-      <g:title>Ledig time – Oris Dental Lysaker – 1. desember kl. 10:00</g:title>
-      <g:description>Book time hos Arild Aarnseth (Tannlege) ved Oris Dental Lysaker. Første ledige time: 1. desember kl. 10:00. Varighet: 50 min.</g:description>
+      <g:title>Ledig time – Oris Dental Lysaker – 1. desember kl. 10:10</g:title>
+      <g:description>Book time hos Arild Aarnseth (Tannlege) ved Oris Dental Lysaker. Første ledige time: 1. desember kl. 10:10. Varighet: 50 min.</g:description>
       <g:link>https://orisdental.no/klinikker/lysaker</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Tannlege-Arild-Aarnseth-arild.aarnseth%40orisdental-1.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -1208,11 +1171,11 @@
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
       <appointment_date>1. desember</appointment_date>
-      <appointment_time>10:00</appointment_time>
+      <appointment_time>10:10</appointment_time>
       <appointment_weekday>Tirsdag</appointment_weekday>
       <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>50</appointment_duration_minutes>
-      <time_from_iso>2026-12-01T09:00:00Z</time_from_iso>
+      <time_from_iso>2026-12-01T09:10:00Z</time_from_iso>
       <clinician_name>Arild Aarnseth</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>469</clinician_id>
@@ -1231,29 +1194,29 @@
       <g:custom_label_0>Lysaker</g:custom_label_0>
       <g:custom_label_1>Akershus</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-01T08:20:00+00:00</g:expiration_date>
-      <g:id>oris-madla-145530</g:id>
-      <g:title>Ledig time – Oris Dental Madla – 1. desember kl. 08:20</g:title>
-      <g:description>Book time hos Victoria Read-Vänskä (Tannlege) ved Oris Dental Madla. Første ledige time: 1. desember kl. 08:20. Varighet: 30 min.</g:description>
+      <g:expiration_date>2026-12-03T09:30:00+00:00</g:expiration_date>
+      <g:id>oris-madla-135377</g:id>
+      <g:title>Ledig time – Oris Dental Madla – 3. desember kl. 09:30</g:title>
+      <g:description>Book time hos Poyan Miralimohammadi (Tannlege) ved Oris Dental Madla. Første ledige time: 3. desember kl. 09:30. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/madla</g:link>
-      <g:image_link>https://marops-ops.github.io/oris-feed/fallback.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/AAA-Poyan-Mirahimhammodi-tannlege.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>1. desember</appointment_date>
-      <appointment_time>08:20</appointment_time>
-      <appointment_weekday>Tirsdag</appointment_weekday>
-      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
+      <appointment_date>3. desember</appointment_date>
+      <appointment_time>09:30</appointment_time>
+      <appointment_weekday>Torsdag</appointment_weekday>
+      <appointment_weekday_date>Torsdag 3. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-12-01T07:20:00Z</time_from_iso>
-      <clinician_name>Victoria Read-Vänskä</clinician_name>
+      <time_from_iso>2026-12-03T08:30:00Z</time_from_iso>
+      <clinician_name>Poyan Miralimohammadi</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>145530</clinician_id>
+      <clinician_id>135377</clinician_id>
       <clinic_name>Oris Dental Madla</clinic_name>
       <clinic_address>Madlagården, Madlamarkveien 2A</clinic_address>
       <clinic_city>Hafrsfjord</clinic_city>
@@ -1269,68 +1232,29 @@
       <g:custom_label_0>Hafrsfjord</g:custom_label_0>
       <g:custom_label_1>Sor Vest</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <g:daily_budget>59 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-03T09:00:00+00:00</g:expiration_date>
-      <g:id>oris-maloy-3309</g:id>
-      <g:title>Ledig time – Oris Dental Måløy – 3. desember kl. 09:00</g:title>
-      <g:description>Book time hos Jon-Reidar  Eikås (Tannlege) ved Oris Dental Måløy. Første ledige time: 3. desember kl. 09:00. Varighet: 45 min.</g:description>
-      <g:link>https://orisdental.no/klinikker/maaloy</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/DSC05783-kopi2.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Oris Dental</g:brand>
-      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
-      <g:price>1423.00 NOK</g:price>
-      <appointment_date>3. desember</appointment_date>
-      <appointment_time>09:00</appointment_time>
-      <appointment_weekday>Torsdag</appointment_weekday>
-      <appointment_weekday_date>Torsdag 3. desember</appointment_weekday_date>
-      <appointment_duration_minutes>45</appointment_duration_minutes>
-      <time_from_iso>2026-12-03T08:00:00Z</time_from_iso>
-      <clinician_name>Jon-Reidar  Eikås</clinician_name>
-      <clinician_title>Tannlege</clinician_title>
-      <clinician_id>3309</clinician_id>
-      <clinic_name>Oris Dental Måløy</clinic_name>
-      <clinic_address>Gate 1 nr. 107</clinic_address>
-      <clinic_city>Måløy</clinic_city>
-      <clinic_zip>6700</clinic_zip>
-      <clinic_phone>57 85 18 77</clinic_phone>
-      <clinic_region>Nord Vest</clinic_region>
-      <latitude>61.9347</latitude>
-      <longitude>5.1141</longitude>
-      <geo_radius_value>40000</geo_radius_value>
-      <geo_radius_unit>km</geo_radius_unit>
-      <geo_coordinates>61.9347,5.1141</geo_coordinates>
-      <product_category>Generell tannlegebehandling, Tannundersøkelse, Hull i tennene (karies), Min tannhelsestatus, Tannpleie, Tannfylling, Rotfylling, Trekke tann, Bedøvelse hos tannlegen, Tannrens, Estetisk og funksjonell behandling, Tannkrone, Tannbro, Kompleks behandling, Tannkjøttbetennelse: periodontitt og gingivitt, Gebiss (tannprotese)</product_category>
-      <g:custom_label_0>Måløy</g:custom_label_0>
-      <g:custom_label_1>Nord Vest</g:custom_label_1>
-      <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
-    </item>
-    <item>
-      <g:expiration_date>2026-11-30T08:30:00+00:00</g:expiration_date>
-      <g:id>oris-mo-i-rana-18649</g:id>
-      <g:title>Ledig time – Oris Dental Mo i Rana – 30. november kl. 08:30</g:title>
-      <g:description>Book time hos Trym Paulsen (Tannlege) ved Oris Dental Mo i Rana. Første ledige time: 30. november kl. 08:30. Varighet: 40 min.</g:description>
+      <g:expiration_date>2026-12-02T09:40:00+00:00</g:expiration_date>
+      <g:id>oris-mo-i-rana-14575</g:id>
+      <g:title>Ledig time – Oris Dental Mo i Rana – 2. desember kl. 09:40</g:title>
+      <g:description>Book time hos Maren Sæterstad Kulseng (Tannlege) ved Oris Dental Mo i Rana. Første ledige time: 2. desember kl. 09:40. Varighet: 40 min.</g:description>
       <g:link>https://orisdental.no/klinikker/mo-i-rana</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Trym-Paulsen-_-dentist_.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Maren-Saeterstad-Kulstad-tannlege-msaeterstad%40gmail.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>08:30</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>2. desember</appointment_date>
+      <appointment_time>09:40</appointment_time>
+      <appointment_weekday>Onsdag</appointment_weekday>
+      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
       <appointment_duration_minutes>40</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T07:30:00Z</time_from_iso>
-      <clinician_name>Trym Paulsen</clinician_name>
+      <time_from_iso>2026-12-02T08:40:00Z</time_from_iso>
+      <clinician_name>Maren Sæterstad Kulseng</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>18649</clinician_id>
+      <clinician_id>14575</clinician_id>
       <clinic_name>Oris Dental Mo i Rana</clinic_name>
       <clinic_address>Nordahl Griegs gate 6</clinic_address>
       <clinic_city>Mo i Rana</clinic_city>
@@ -1346,13 +1270,13 @@
       <g:custom_label_0>Mo i Rana</g:custom_label_0>
       <g:custom_label_1>Nordland</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T10:00:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-01T08:20:00+00:00</g:expiration_date>
       <g:id>oris-moa-469</g:id>
-      <g:title>Ledig time – Oris Dental Moa – 30. november kl. 10:00</g:title>
-      <g:description>Book time hos Fredrik Skodje (Tannlege) ved Oris Dental Moa. Første ledige time: 30. november kl. 10:00. Varighet: 30 min.</g:description>
+      <g:title>Ledig time – Oris Dental Moa – 1. desember kl. 08:20</g:title>
+      <g:description>Book time hos Fredrik Skodje (Tannlege) ved Oris Dental Moa. Første ledige time: 1. desember kl. 08:20. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/moa</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/AAA-fREDRIK-sKODJE_-specialist-5__.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -1360,12 +1284,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>10:00</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>08:20</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T09:00:00Z</time_from_iso>
+      <time_from_iso>2026-12-01T07:20:00Z</time_from_iso>
       <clinician_name>Fredrik Skodje</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>469</clinician_id>
@@ -1385,13 +1309,13 @@
       <g:custom_label_1>Alesund</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
       <g:daily_budget>99 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-01T08:30:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-09T12:30:00+00:00</g:expiration_date>
       <g:id>oris-moss-spesialistklinikk-28759</g:id>
-      <g:title>Ledig time – Oris Dental Moss Spesialistklinikk – 1. desember kl. 08:30</g:title>
-      <g:description>Book time hos Anette Moen Barnholt (Tannlege) ved Oris Dental Moss Spesialistklinikk. Første ledige time: 1. desember kl. 08:30. Varighet: 45 min.</g:description>
+      <g:title>Ledig time – Oris Dental Moss Spesialistklinikk – 9. desember kl. 12:30</g:title>
+      <g:description>Book time hos Anette Moen Barnholt (Tannlege) ved Oris Dental Moss Spesialistklinikk. Første ledige time: 9. desember kl. 12:30. Varighet: 45 min.</g:description>
       <g:link>https://orisdental.no/klinikker/moss-spesialistklinikk</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Anette-Moen-Barnholt-dentist.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -1399,12 +1323,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>1. desember</appointment_date>
-      <appointment_time>08:30</appointment_time>
-      <appointment_weekday>Tirsdag</appointment_weekday>
-      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
+      <appointment_date>9. desember</appointment_date>
+      <appointment_time>12:30</appointment_time>
+      <appointment_weekday>Onsdag</appointment_weekday>
+      <appointment_weekday_date>Onsdag 9. desember</appointment_weekday_date>
       <appointment_duration_minutes>45</appointment_duration_minutes>
-      <time_from_iso>2026-12-01T07:30:00Z</time_from_iso>
+      <time_from_iso>2026-12-09T11:30:00Z</time_from_iso>
       <clinician_name>Anette Moen Barnholt</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>28759</clinician_id>
@@ -1424,13 +1348,13 @@
       <g:custom_label_1>Ostfold</g:custom_label_1>
       <g:custom_label_4/>
       <g:daily_budget>69 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-02T08:30:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-14T08:00:00+00:00</g:expiration_date>
       <g:id>oris-narvik-13771</g:id>
-      <g:title>Ledig time – Oris Dental Narvik – 2. desember kl. 08:30</g:title>
-      <g:description>Book time hos Mathias Gyllan Hanssen (Tannlege) ved Oris Dental Narvik. Første ledige time: 2. desember kl. 08:30. Varighet: 45 min.</g:description>
+      <g:title>Ledig time – Oris Dental Narvik – 14. desember kl. 08:00</g:title>
+      <g:description>Book time hos Mathias Gyllan Hanssen (Tannlege) ved Oris Dental Narvik. Første ledige time: 14. desember kl. 08:00. Varighet: 45 min.</g:description>
       <g:link>https://orisdental.no/klinikker/narvik</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Mathias-Gylland-Dentist-Tannlege-20250117-R5__0023_.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -1438,12 +1362,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>2. desember</appointment_date>
-      <appointment_time>08:30</appointment_time>
-      <appointment_weekday>Onsdag</appointment_weekday>
-      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
+      <appointment_date>14. desember</appointment_date>
+      <appointment_time>08:00</appointment_time>
+      <appointment_weekday>Mandag</appointment_weekday>
+      <appointment_weekday_date>Mandag 14. desember</appointment_weekday_date>
       <appointment_duration_minutes>45</appointment_duration_minutes>
-      <time_from_iso>2026-12-02T07:30:00Z</time_from_iso>
+      <time_from_iso>2026-12-14T07:00:00Z</time_from_iso>
       <clinician_name>Mathias Gyllan Hanssen</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>13771</clinician_id>
@@ -1463,29 +1387,29 @@
       <g:custom_label_1>Nordland</g:custom_label_1>
       <g:custom_label_4/>
       <g:daily_budget>42 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-01T08:45:00+00:00</g:expiration_date>
-      <g:id>oris-nesttun-16967</g:id>
-      <g:title>Ledig time – Oris Dental Nesttun – 1. desember kl. 08:45</g:title>
-      <g:description>Book time hos Helene Meyer (Tannlege) ved Oris Dental Nesttun. Første ledige time: 1. desember kl. 08:45. Varighet: 30 min.</g:description>
+      <g:expiration_date>2026-12-02T08:30:00+00:00</g:expiration_date>
+      <g:id>oris-nesttun-16966</g:id>
+      <g:title>Ledig time – Oris Dental Nesttun – 2. desember kl. 08:30</g:title>
+      <g:description>Book time hos Bjarte Løvfall (Tannlege) ved Oris Dental Nesttun. Første ledige time: 2. desember kl. 08:30. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/nesttun</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Helene-Meyer-Tannlege-helene.meyer%40orisdental-15.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Bjarte-Lovfall-Tannlege-bjarte.lovfall%40orisdental-5.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>1. desember</appointment_date>
-      <appointment_time>08:45</appointment_time>
-      <appointment_weekday>Tirsdag</appointment_weekday>
-      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
+      <appointment_date>2. desember</appointment_date>
+      <appointment_time>08:30</appointment_time>
+      <appointment_weekday>Onsdag</appointment_weekday>
+      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-12-01T07:45:00Z</time_from_iso>
-      <clinician_name>Helene Meyer</clinician_name>
+      <time_from_iso>2026-12-02T07:30:00Z</time_from_iso>
+      <clinician_name>Bjarte Løvfall</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>16967</clinician_id>
+      <clinician_id>16966</clinician_id>
       <clinic_name>Oris Dental Nesttun</clinic_name>
       <clinic_address>Østre Nesttunvegen 2</clinic_address>
       <clinic_city>Nesttun</clinic_city>
@@ -1501,13 +1425,13 @@
       <g:custom_label_0>Nesttun</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-02T12:45:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-02T12:00:00+00:00</g:expiration_date>
       <g:id>oris-nittedal-11494</g:id>
-      <g:title>Ledig time – Oris Dental Nittedal – 2. desember kl. 12:45</g:title>
-      <g:description>Book time hos Emily Briksdal (Tannlege) ved Oris Dental Nittedal. Første ledige time: 2. desember kl. 12:45. Varighet: 60 min.</g:description>
+      <g:title>Ledig time – Oris Dental Nittedal – 2. desember kl. 12:00</g:title>
+      <g:description>Book time hos Emily Briksdal (Tannlege) ved Oris Dental Nittedal. Første ledige time: 2. desember kl. 12:00. Varighet: 60 min.</g:description>
       <g:link>https://orisdental.no/klinikker/nittedal</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Navn-Emily-Briksdal_-dentist_-vaeyenenga_.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -1516,11 +1440,11 @@
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
       <appointment_date>2. desember</appointment_date>
-      <appointment_time>12:45</appointment_time>
+      <appointment_time>12:00</appointment_time>
       <appointment_weekday>Onsdag</appointment_weekday>
       <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
       <appointment_duration_minutes>60</appointment_duration_minutes>
-      <time_from_iso>2026-12-02T11:45:00Z</time_from_iso>
+      <time_from_iso>2026-12-02T11:00:00Z</time_from_iso>
       <clinician_name>Emily Briksdal</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>11494</clinician_id>
@@ -1539,29 +1463,29 @@
       <g:custom_label_0>Hagan</g:custom_label_0>
       <g:custom_label_1>Akershus</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-03T08:10:00+00:00</g:expiration_date>
-      <g:id>oris-orkanger-5499</g:id>
-      <g:title>Ledig time – Oris Dental Orkanger – 3. desember kl. 08:10</g:title>
-      <g:description>Book time hos Kenneth Brænd (Tannlege) ved Oris Dental Orkanger. Første ledige time: 3. desember kl. 08:10. Varighet: 45 min.</g:description>
+      <g:expiration_date>2026-12-02T13:00:00+00:00</g:expiration_date>
+      <g:id>oris-orkanger-14454</g:id>
+      <g:title>Ledig time – Oris Dental Orkanger – 2. desember kl. 13:00</g:title>
+      <g:description>Book time hos Nourhanim Fadul (Tannlege) ved Oris Dental Orkanger. Første ledige time: 2. desember kl. 13:00. Varighet: 45 min.</g:description>
       <g:link>https://orisdental.no/klinikker/orkanger</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Kenneth-Braend-tannlege_size_down.jpg</g:image_link>
+      <g:image_link>https://marops-ops.github.io/oris-feed/fallback.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>3. desember</appointment_date>
-      <appointment_time>08:10</appointment_time>
-      <appointment_weekday>Torsdag</appointment_weekday>
-      <appointment_weekday_date>Torsdag 3. desember</appointment_weekday_date>
+      <appointment_date>2. desember</appointment_date>
+      <appointment_time>13:00</appointment_time>
+      <appointment_weekday>Onsdag</appointment_weekday>
+      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
       <appointment_duration_minutes>45</appointment_duration_minutes>
-      <time_from_iso>2026-12-03T07:10:00Z</time_from_iso>
-      <clinician_name>Kenneth Brænd</clinician_name>
+      <time_from_iso>2026-12-02T12:00:00Z</time_from_iso>
+      <clinician_name>Nourhanim Fadul</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>5499</clinician_id>
+      <clinician_id>14454</clinician_id>
       <clinic_name>Oris Dental Orkanger</clinic_name>
       <clinic_address>Orkdalsveien 113</clinic_address>
       <clinic_city>Orkanger</clinic_city>
@@ -1577,7 +1501,8 @@
       <g:custom_label_0>Orkanger</g:custom_label_0>
       <g:custom_label_1>Trondelag</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <g:daily_budget>24 kr</g:daily_budget>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-15T08:30:00+00:00</g:expiration_date>
@@ -1615,13 +1540,13 @@
       <g:custom_label_0>Indre Arna</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-02T08:00:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-08T08:30:00+00:00</g:expiration_date>
       <g:id>oris-raufoss-17141</g:id>
-      <g:title>Ledig time – Oris Dental Raufoss – 2. desember kl. 08:00</g:title>
-      <g:description>Book time hos Kari S. Eide (Tannlege) ved Oris Dental Raufoss. Første ledige time: 2. desember kl. 08:00. Varighet: 30 min.</g:description>
+      <g:title>Ledig time – Oris Dental Raufoss – 8. desember kl. 08:30</g:title>
+      <g:description>Book time hos Kari S. Eide (Tannlege) ved Oris Dental Raufoss. Første ledige time: 8. desember kl. 08:30. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/raufoss</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Kari-Eide-%E2%80%93-tannlege.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -1629,12 +1554,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>2. desember</appointment_date>
-      <appointment_time>08:00</appointment_time>
-      <appointment_weekday>Onsdag</appointment_weekday>
-      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
+      <appointment_date>8. desember</appointment_date>
+      <appointment_time>08:30</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 8. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-12-02T07:00:00Z</time_from_iso>
+      <time_from_iso>2026-12-08T07:30:00Z</time_from_iso>
       <clinician_name>Kari S. Eide</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>17141</clinician_id>
@@ -1654,13 +1579,13 @@
       <g:custom_label_1>Innlandet</g:custom_label_1>
       <g:custom_label_4/>
       <g:daily_budget>28 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T10:00:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-01T09:00:00+00:00</g:expiration_date>
       <g:id>oris-rommen-7015</g:id>
-      <g:title>Ledig time – Oris Dental Rommen – 30. november kl. 10:00</g:title>
-      <g:description>Book time hos Sarwat Malik (Tannlege) ved Oris Dental Rommen. Første ledige time: 30. november kl. 10:00. Varighet: 40 min.</g:description>
+      <g:title>Ledig time – Oris Dental Rommen – 1. desember kl. 09:00</g:title>
+      <g:description>Book time hos Sarwat Malik (Tannlege) ved Oris Dental Rommen. Første ledige time: 1. desember kl. 09:00. Varighet: 40 min.</g:description>
       <g:link>https://orisdental.no/klinikker/rommen</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Sarwat-Malik-dentist.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -1668,12 +1593,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>10:00</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>09:00</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>40</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T09:00:00Z</time_from_iso>
+      <time_from_iso>2026-12-01T08:00:00Z</time_from_iso>
       <clinician_name>Sarwat Malik</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>7015</clinician_id>
@@ -1692,13 +1617,13 @@
       <g:custom_label_0>Oslo</g:custom_label_0>
       <g:custom_label_1>Oslo</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T12:00:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-01T08:30:00+00:00</g:expiration_date>
       <g:id>oris-ryen-469</g:id>
-      <g:title>Ledig time – Oris Dental Ryen – 30. november kl. 12:00</g:title>
-      <g:description>Book time hos Ole Kristian Aas (Tannlege) ved Oris Dental Ryen. Første ledige time: 30. november kl. 12:00. Varighet: 40 min.</g:description>
+      <g:title>Ledig time – Oris Dental Ryen – 1. desember kl. 08:30</g:title>
+      <g:description>Book time hos Ole Kristian Aas (Tannlege) ved Oris Dental Ryen. Første ledige time: 1. desember kl. 08:30. Varighet: 40 min.</g:description>
       <g:link>https://orisdental.no/klinikker/ryen</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Ole-Kristian-Aas-Tannlege-Ryen%40orisdental-4.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -1706,12 +1631,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>12:00</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>08:30</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>40</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T11:00:00Z</time_from_iso>
+      <time_from_iso>2026-12-01T07:30:00Z</time_from_iso>
       <clinician_name>Ole Kristian Aas</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>469</clinician_id>
@@ -1730,13 +1655,13 @@
       <g:custom_label_0>Oslo</g:custom_label_0>
       <g:custom_label_1>Oslo</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T10:20:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-01T09:30:00+00:00</g:expiration_date>
       <g:id>oris-sanden-24404</g:id>
-      <g:title>Ledig time – Oris Dental Sanden – 30. november kl. 10:20</g:title>
-      <g:description>Book time hos Daniel Hafzi (Tannlege) ved Oris Dental Sanden. Første ledige time: 30. november kl. 10:20. Varighet: 30 min.</g:description>
+      <g:title>Ledig time – Oris Dental Sanden – 1. desember kl. 09:30</g:title>
+      <g:description>Book time hos Daniel Hafzi (Tannlege) ved Oris Dental Sanden. Første ledige time: 1. desember kl. 09:30. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/sanden</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Daniel-Hafzi_Tannlege_Sanden.png</g:image_link>
       <g:availability>in stock</g:availability>
@@ -1744,12 +1669,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>10:20</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>09:30</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T09:20:00Z</time_from_iso>
+      <time_from_iso>2026-12-01T08:30:00Z</time_from_iso>
       <clinician_name>Daniel Hafzi</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>24404</clinician_id>
@@ -1768,29 +1693,29 @@
       <g:custom_label_0>Trondheim</g:custom_label_0>
       <g:custom_label_1>Trondelag</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T08:40:00+00:00</g:expiration_date>
-      <g:id>oris-sandnes-39929</g:id>
-      <g:title>Ledig time – Oris Dental Sandnes – 30. november kl. 08:40</g:title>
-      <g:description>Book time hos Richard Cornelius Roth (Tannlege) ved Oris Dental Sandnes. Første ledige time: 30. november kl. 08:40. Varighet: 30 min.</g:description>
+      <g:expiration_date>2026-12-01T12:00:00+00:00</g:expiration_date>
+      <g:id>oris-sandnes-10123</g:id>
+      <g:title>Ledig time – Oris Dental Sandnes – 1. desember kl. 12:00</g:title>
+      <g:description>Book time hos Christine Skumsnes Helbæk (Tannlege) ved Oris Dental Sandnes. Første ledige time: 1. desember kl. 12:00. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/sandnes</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/RS6944_Richard-Cornelius-Roth_Tannlege_143-Sandnes_web.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Christine-Skumsnes-Helbaek-Tannlege-Sandnes-11.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>08:40</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>12:00</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T07:40:00Z</time_from_iso>
-      <clinician_name>Richard Cornelius Roth</clinician_name>
+      <time_from_iso>2026-12-01T11:00:00Z</time_from_iso>
+      <clinician_name>Christine Skumsnes Helbæk</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>39929</clinician_id>
+      <clinician_id>10123</clinician_id>
       <clinic_name>Oris Dental Sandnes</clinic_name>
       <clinic_address>Langgata 3</clinic_address>
       <clinic_city>Sandnes</clinic_city>
@@ -1806,13 +1731,13 @@
       <g:custom_label_0>Sandnes</g:custom_label_0>
       <g:custom_label_1>Sor Vest</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T08:15:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-01T14:45:00+00:00</g:expiration_date>
       <g:id>oris-sandvika-storsenter-7435</g:id>
-      <g:title>Ledig time – Oris Dental Sandvika Storsenter – 30. november kl. 08:15</g:title>
-      <g:description>Book time hos Ingvild Drabløs (Tannlege) ved Oris Dental Sandvika Storsenter. Første ledige time: 30. november kl. 08:15. Varighet: 30 min.</g:description>
+      <g:title>Ledig time – Oris Dental Sandvika Storsenter – 1. desember kl. 14:45</g:title>
+      <g:description>Book time hos Ingvild Drabløs (Tannlege) ved Oris Dental Sandvika Storsenter. Første ledige time: 1. desember kl. 14:45. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/sandvika-storsenter</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Ingvild-Drablos-dentist-Vitalia-1.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -1820,12 +1745,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>08:15</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>14:45</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T07:15:00Z</time_from_iso>
+      <time_from_iso>2026-12-01T13:45:00Z</time_from_iso>
       <clinician_name>Ingvild Drabløs</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>7435</clinician_id>
@@ -1844,29 +1769,29 @@
       <g:custom_label_0>Sandvika</g:custom_label_0>
       <g:custom_label_1>Akershus</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T14:30:00+00:00</g:expiration_date>
-      <g:id>oris-sarpsborg-7314</g:id>
-      <g:title>Ledig time – Oris Dental Sarpsborg – 30. november kl. 14:30</g:title>
-      <g:description>Book time hos Tore Indrevær (Tannlege) ved Oris Dental Sarpsborg. Første ledige time: 30. november kl. 14:30. Varighet: 30 min.</g:description>
+      <g:expiration_date>2026-12-01T08:30:00+00:00</g:expiration_date>
+      <g:id>oris-sarpsborg-7315</g:id>
+      <g:title>Ledig time – Oris Dental Sarpsborg – 1. desember kl. 08:30</g:title>
+      <g:description>Book time hos Anne-Sophie Indrevær (Tannlege) ved Oris Dental Sarpsborg. Første ledige time: 1. desember kl. 08:30. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/sarpsborg</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Tore-Indrevaer-tannlege-5.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/AAA-Anne-Sophie-Indrevaer-%E2%80%93-tannlege-6.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>14:30</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>08:30</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T13:30:00Z</time_from_iso>
-      <clinician_name>Tore Indrevær</clinician_name>
+      <time_from_iso>2026-12-01T07:30:00Z</time_from_iso>
+      <clinician_name>Anne-Sophie Indrevær</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>7314</clinician_id>
+      <clinician_id>7315</clinician_id>
       <clinic_name>Oris Dental Sarpsborg</clinic_name>
       <clinic_address>Kirkegata 63</clinic_address>
       <clinic_city>Sarpsborg</clinic_city>
@@ -1882,13 +1807,13 @@
       <g:custom_label_0>Sarpsborg</g:custom_label_0>
       <g:custom_label_1>Ostfold</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T12:30:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-01T08:15:00+00:00</g:expiration_date>
       <g:id>oris-sirkus-shopping-17579</g:id>
-      <g:title>Ledig time – Oris Dental Sirkus Shopping – 30. november kl. 12:30</g:title>
-      <g:description>Book time hos Janne Angen Indergård (Tannlege) ved Oris Dental Sirkus Shopping. Første ledige time: 30. november kl. 12:30. Varighet: 30 min.</g:description>
+      <g:title>Ledig time – Oris Dental Sirkus Shopping – 1. desember kl. 08:15</g:title>
+      <g:description>Book time hos Janne Angen Indergård (Tannlege) ved Oris Dental Sirkus Shopping. Første ledige time: 1. desember kl. 08:15. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/sirkus-shopping</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Janne-angen-Indergard-Tannlege.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -1896,12 +1821,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>12:30</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>08:15</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T11:30:00Z</time_from_iso>
+      <time_from_iso>2026-12-01T07:15:00Z</time_from_iso>
       <clinician_name>Janne Angen Indergård</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>17579</clinician_id>
@@ -1920,13 +1845,13 @@
       <g:custom_label_0>Trondheim</g:custom_label_0>
       <g:custom_label_1>Trondelag</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-02T18:40:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-02T17:40:00+00:00</g:expiration_date>
       <g:id>oris-skoyen-21696</g:id>
-      <g:title>Ledig time – Oris Dental Skøyen – 2. desember kl. 18:40</g:title>
-      <g:description>Book time hos Dalia Shwan (Tannlege) ved Oris Dental Skøyen. Første ledige time: 2. desember kl. 18:40. Varighet: 40 min.</g:description>
+      <g:title>Ledig time – Oris Dental Skøyen – 2. desember kl. 17:40</g:title>
+      <g:description>Book time hos Dalia Shwan (Tannlege) ved Oris Dental Skøyen. Første ledige time: 2. desember kl. 17:40. Varighet: 40 min.</g:description>
       <g:link>https://orisdental.no/klinikker/skoyen</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Dalia-Shwan_Tannlege_Knapstad.png</g:image_link>
       <g:availability>in stock</g:availability>
@@ -1935,11 +1860,11 @@
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
       <appointment_date>2. desember</appointment_date>
-      <appointment_time>18:40</appointment_time>
+      <appointment_time>17:40</appointment_time>
       <appointment_weekday>Onsdag</appointment_weekday>
       <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
       <appointment_duration_minutes>40</appointment_duration_minutes>
-      <time_from_iso>2026-12-02T17:40:00Z</time_from_iso>
+      <time_from_iso>2026-12-02T16:40:00Z</time_from_iso>
       <clinician_name>Dalia Shwan</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>21696</clinician_id>
@@ -1958,13 +1883,13 @@
       <g:custom_label_0>Oslo</g:custom_label_0>
       <g:custom_label_1>Oslo</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-02T10:45:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-01T12:30:00+00:00</g:expiration_date>
       <g:id>oris-slemmestad-8316</g:id>
-      <g:title>Ledig time – Oris Dental Slemmestad – 2. desember kl. 10:45</g:title>
-      <g:description>Book time hos Benedikte Aune (Tannlege) ved Oris Dental Slemmestad. Første ledige time: 2. desember kl. 10:45. Varighet: 40 min.</g:description>
+      <g:title>Ledig time – Oris Dental Slemmestad – 1. desember kl. 12:30</g:title>
+      <g:description>Book time hos Benedikte Aune (Tannlege) ved Oris Dental Slemmestad. Første ledige time: 1. desember kl. 12:30. Varighet: 40 min.</g:description>
       <g:link>https://orisdental.no/klinikker/slemmestad</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Benedikte-Aune_Tannlege_Slemmestad.png</g:image_link>
       <g:availability>in stock</g:availability>
@@ -1972,12 +1897,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>2. desember</appointment_date>
-      <appointment_time>10:45</appointment_time>
-      <appointment_weekday>Onsdag</appointment_weekday>
-      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>12:30</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>40</appointment_duration_minutes>
-      <time_from_iso>2026-12-02T09:45:00Z</time_from_iso>
+      <time_from_iso>2026-12-01T11:30:00Z</time_from_iso>
       <clinician_name>Benedikte Aune</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>8316</clinician_id>
@@ -1996,29 +1921,29 @@
       <g:custom_label_0>Slemmestad</g:custom_label_0>
       <g:custom_label_1>Akershus</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-01T08:45:00+00:00</g:expiration_date>
-      <g:id>oris-sogne-18136</g:id>
-      <g:title>Ledig time – Oris Dental Søgne – 1. desember kl. 08:45</g:title>
-      <g:description>Book time hos Daniell Kaarbø (Tannlege) ved Oris Dental Søgne. Første ledige time: 1. desember kl. 08:45. Varighet: 45 min.</g:description>
+      <g:expiration_date>2026-12-02T12:30:00+00:00</g:expiration_date>
+      <g:id>oris-sogne-17916</g:id>
+      <g:title>Ledig time – Oris Dental Søgne – 2. desember kl. 12:30</g:title>
+      <g:description>Book time hos Nelcy Olsen Barreth (Tannlege) ved Oris Dental Søgne. Første ledige time: 2. desember kl. 12:30. Varighet: 45 min.</g:description>
       <g:link>https://orisdental.no/klinikker/sogne</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Tannlege-Daniell-Kaarbo-daniell.kaarbo%40icloud.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Nelcy-Olsen-Bareth-tannlege.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>1. desember</appointment_date>
-      <appointment_time>08:45</appointment_time>
-      <appointment_weekday>Tirsdag</appointment_weekday>
-      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
+      <appointment_date>2. desember</appointment_date>
+      <appointment_time>12:30</appointment_time>
+      <appointment_weekday>Onsdag</appointment_weekday>
+      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
       <appointment_duration_minutes>45</appointment_duration_minutes>
-      <time_from_iso>2026-12-01T07:45:00Z</time_from_iso>
-      <clinician_name>Daniell Kaarbø</clinician_name>
+      <time_from_iso>2026-12-02T11:30:00Z</time_from_iso>
+      <clinician_name>Nelcy Olsen Barreth</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>18136</clinician_id>
+      <clinician_id>17916</clinician_id>
       <clinic_name>Oris Dental Søgne</clinic_name>
       <clinic_address>Rådhusveien 37</clinic_address>
       <clinic_city>Søgne</clinic_city>
@@ -2034,29 +1959,29 @@
       <g:custom_label_0>Søgne</g:custom_label_0>
       <g:custom_label_1>Agder</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-01T08:30:00+00:00</g:expiration_date>
-      <g:id>oris-stoa-i-arendal-6641</g:id>
-      <g:title>Ledig time – Oris Dental Stoa i Arendal – 1. desember kl. 08:30</g:title>
-      <g:description>Book time hos Hilde Kjempekjenn (Tannlege) ved Oris Dental Stoa i Arendal. Første ledige time: 1. desember kl. 08:30. Varighet: 30 min.</g:description>
+      <g:expiration_date>2026-12-01T14:00:00+00:00</g:expiration_date>
+      <g:id>oris-stoa-i-arendal-479</g:id>
+      <g:title>Ledig time – Oris Dental Stoa i Arendal – 1. desember kl. 14:00</g:title>
+      <g:description>Book time hos Bente Treldal Berg (Tannlege) ved Oris Dental Stoa i Arendal. Første ledige time: 1. desember kl. 14:00. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/stoa</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Hilde-Randbo-Kjempekjenn-tannlege-hilde.kjempekjenn%40orisdental-15.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Bente-Treldal-Berg-tannlege-bente.berg%40orisdental.no-20.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
       <appointment_date>1. desember</appointment_date>
-      <appointment_time>08:30</appointment_time>
+      <appointment_time>14:00</appointment_time>
       <appointment_weekday>Tirsdag</appointment_weekday>
       <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-12-01T07:30:00Z</time_from_iso>
-      <clinician_name>Hilde Kjempekjenn</clinician_name>
+      <time_from_iso>2026-12-01T13:00:00Z</time_from_iso>
+      <clinician_name>Bente Treldal Berg</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>6641</clinician_id>
+      <clinician_id>479</clinician_id>
       <clinic_name>Oris Dental Stoa i Arendal</clinic_name>
       <clinic_address>Stoaveien 45</clinic_address>
       <clinic_city>Arendal</clinic_city>
@@ -2072,29 +1997,29 @@
       <g:custom_label_0>Arendal</g:custom_label_0>
       <g:custom_label_1>Agder</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T10:30:00+00:00</g:expiration_date>
-      <g:id>oris-stord-heiane-22808</g:id>
-      <g:title>Ledig time – Oris Dental Stord Heiane – 30. november kl. 10:30</g:title>
-      <g:description>Book time hos Malene Vaage Olsen (Tannlege) ved Oris Dental Stord Heiane. Første ledige time: 30. november kl. 10:30. Varighet: 30 min.</g:description>
+      <g:expiration_date>2026-12-03T07:10:00+00:00</g:expiration_date>
+      <g:id>oris-stord-heiane-22812</g:id>
+      <g:title>Ledig time – Oris Dental Stord Heiane – 3. desember kl. 07:10</g:title>
+      <g:description>Book time hos Kathleen Ulrich (Tannlege) ved Oris Dental Stord Heiane. Første ledige time: 3. desember kl. 07:10. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/stord-heiane</g:link>
-      <g:image_link>https://marops-ops.github.io/oris-feed/fallback.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Kathleen-Ulrich-dentist-bla.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>10:30</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>3. desember</appointment_date>
+      <appointment_time>07:10</appointment_time>
+      <appointment_weekday>Torsdag</appointment_weekday>
+      <appointment_weekday_date>Torsdag 3. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T09:30:00Z</time_from_iso>
-      <clinician_name>Malene Vaage Olsen</clinician_name>
+      <time_from_iso>2026-12-03T06:10:00Z</time_from_iso>
+      <clinician_name>Kathleen Ulrich</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>22808</clinician_id>
+      <clinician_id>22812</clinician_id>
       <clinic_name>Oris Dental Stord Heiane</clinic_name>
       <clinic_address>Heiane 31</clinic_address>
       <clinic_city>Stord</clinic_city>
@@ -2110,7 +2035,7 @@
       <g:custom_label_0>Stord</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-02T11:20:00+00:00</g:expiration_date>
@@ -2148,29 +2073,29 @@
       <g:custom_label_0>Stord</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T12:30:00+00:00</g:expiration_date>
-      <g:id>oris-strandgaten-23013</g:id>
-      <g:title>Ledig time – Oris Dental Strandgaten – 30. november kl. 12:30</g:title>
-      <g:description>Book time hos Hassan Ali (Tannlege) ved Oris Dental Strandgaten. Første ledige time: 30. november kl. 12:30. Varighet: 30 min.</g:description>
+      <g:expiration_date>2026-12-02T08:45:00+00:00</g:expiration_date>
+      <g:id>oris-strandgaten-23078</g:id>
+      <g:title>Ledig time – Oris Dental Strandgaten – 2. desember kl. 08:45</g:title>
+      <g:description>Book time hos Navalan Murugasimman (Tannlege) ved Oris Dental Strandgaten. Første ledige time: 2. desember kl. 08:45. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/tannlege-i-bergen-sentrum</g:link>
-      <g:image_link>https://marops-ops.github.io/oris-feed/fallback.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Navalan-Murugasimman_Image-1.png</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>12:30</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>2. desember</appointment_date>
+      <appointment_time>08:45</appointment_time>
+      <appointment_weekday>Onsdag</appointment_weekday>
+      <appointment_weekday_date>Onsdag 2. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T11:30:00Z</time_from_iso>
-      <clinician_name>Hassan Ali</clinician_name>
+      <time_from_iso>2026-12-02T07:45:00Z</time_from_iso>
+      <clinician_name>Navalan Murugasimman</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>23013</clinician_id>
+      <clinician_id>23078</clinician_id>
       <clinic_name>Oris Dental Strandgaten</clinic_name>
       <clinic_address>Strandgaten 5</clinic_address>
       <clinic_city>Bergen</clinic_city>
@@ -2186,13 +2111,13 @@
       <g:custom_label_0>Bergen</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-01T09:00:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-14T08:30:00+00:00</g:expiration_date>
       <g:id>oris-tannteam-spesialistklinikk-9728</g:id>
-      <g:title>Ledig time – Oris Dental Tannteam Spesialistklinikk – 1. desember kl. 09:00</g:title>
-      <g:description>Book time hos Anna Valanova (Tannlege) ved Oris Dental Tannteam Spesialistklinikk. Første ledige time: 1. desember kl. 09:00. Varighet: 30 min.</g:description>
+      <g:title>Ledig time – Oris Dental Tannteam Spesialistklinikk – 14. desember kl. 08:30</g:title>
+      <g:description>Book time hos Anna Valanova (Tannlege) ved Oris Dental Tannteam Spesialistklinikk. Første ledige time: 14. desember kl. 08:30. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/tannteam-spesialistklinikk</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/AVD206-ANNA-VALANOVA-1.png</g:image_link>
       <g:availability>in stock</g:availability>
@@ -2200,12 +2125,12 @@
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>1. desember</appointment_date>
-      <appointment_time>09:00</appointment_time>
-      <appointment_weekday>Tirsdag</appointment_weekday>
-      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
+      <appointment_date>14. desember</appointment_date>
+      <appointment_time>08:30</appointment_time>
+      <appointment_weekday>Mandag</appointment_weekday>
+      <appointment_weekday_date>Mandag 14. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-12-01T08:00:00Z</time_from_iso>
+      <time_from_iso>2026-12-14T07:30:00Z</time_from_iso>
       <clinician_name>Anna Valanova</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>9728</clinician_id>
@@ -2225,29 +2150,29 @@
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4/>
       <g:daily_budget>59 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T11:00:00+00:00</g:expiration_date>
-      <g:id>oris-tarnplassen-3685</g:id>
-      <g:title>Ledig time – Oris Dental Tårnplassen – 30. november kl. 11:00</g:title>
-      <g:description>Book time hos Ørjan Mellingen (Tannlege) ved Oris Dental Tårnplassen. Første ledige time: 30. november kl. 11:00. Varighet: 30 min.</g:description>
+      <g:expiration_date>2026-12-03T10:30:00+00:00</g:expiration_date>
+      <g:id>oris-tarnplassen-7488</g:id>
+      <g:title>Ledig time – Oris Dental Tårnplassen – 3. desember kl. 10:30</g:title>
+      <g:description>Book time hos Vibeke Nøst Henriksen (Tannlege) ved Oris Dental Tårnplassen. Første ledige time: 3. desember kl. 10:30. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/tarnplassen</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Orjan-Mellingen-tannlege-orjan.mellingen%40orisdental-14.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Vibeke-Nost-Henriksen-tannlege-vibekenh%40yahoo.no-11.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>11:00</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>3. desember</appointment_date>
+      <appointment_time>10:30</appointment_time>
+      <appointment_weekday>Torsdag</appointment_weekday>
+      <appointment_weekday_date>Torsdag 3. desember</appointment_weekday_date>
       <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T10:00:00Z</time_from_iso>
-      <clinician_name>Ørjan Mellingen</clinician_name>
+      <time_from_iso>2026-12-03T09:30:00Z</time_from_iso>
+      <clinician_name>Vibeke Nøst Henriksen</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>3685</clinician_id>
+      <clinician_id>7488</clinician_id>
       <clinic_name>Oris Dental Tårnplassen</clinic_name>
       <clinic_address>Valkendorfsgaten 5</clinic_address>
       <clinic_city>Bergen</clinic_city>
@@ -2263,30 +2188,29 @@
       <g:custom_label_0>Bergen</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4/>
-      <g:daily_budget>109 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-11-30T10:40:00+00:00</g:expiration_date>
-      <g:id>oris-tonsberg-27116</g:id>
-      <g:title>Ledig time – Oris Dental Tønsberg – 30. november kl. 10:40</g:title>
-      <g:description>Book time hos Terje Unneberg (Tannlege) ved Oris Dental Tønsberg. Første ledige time: 30. november kl. 10:40. Varighet: 40 min.</g:description>
+      <g:expiration_date>2026-12-01T08:50:00+00:00</g:expiration_date>
+      <g:id>oris-tonsberg-38122</g:id>
+      <g:title>Ledig time – Oris Dental Tønsberg – 1. desember kl. 08:50</g:title>
+      <g:description>Book time hos Vilde Bjørkli Stabell (Tannlege) ved Oris Dental Tønsberg. Første ledige time: 1. desember kl. 08:50. Varighet: 40 min.</g:description>
       <g:link>https://orisdental.no/klinikker/tonsberg</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Terje-Unneberg-tannlege-post%40tannlegeunneberg-10.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/dentist.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>10:40</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>08:50</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>40</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T09:40:00Z</time_from_iso>
-      <clinician_name>Terje Unneberg</clinician_name>
+      <time_from_iso>2026-12-01T07:50:00Z</time_from_iso>
+      <clinician_name>Vilde Bjørkli Stabell</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>27116</clinician_id>
+      <clinician_id>38122</clinician_id>
       <clinic_name>Oris Dental Tønsberg</clinic_name>
       <clinic_address>Øvre Langgate 50</clinic_address>
       <clinic_city>Tønsberg</clinic_city>
@@ -2302,13 +2226,13 @@
       <g:custom_label_0>Tønsberg</g:custom_label_0>
       <g:custom_label_1>Vestfold</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-01T08:30:00+00:00</g:expiration_date>
+      <g:expiration_date>2026-12-01T09:30:00+00:00</g:expiration_date>
       <g:id>oris-vagsbygd-7003</g:id>
-      <g:title>Ledig time – Oris Dental Vågsbygd – 1. desember kl. 08:30</g:title>
-      <g:description>Book time hos Henriette Eide (Tannlege) ved Oris Dental Vågsbygd. Første ledige time: 1. desember kl. 08:30. Varighet: 40 min.</g:description>
+      <g:title>Ledig time – Oris Dental Vågsbygd – 1. desember kl. 09:30</g:title>
+      <g:description>Book time hos Henriette Eide (Tannlege) ved Oris Dental Vågsbygd. Første ledige time: 1. desember kl. 09:30. Varighet: 40 min.</g:description>
       <g:link>https://orisdental.no/klinikker/vagsbygd</g:link>
       <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Tannlege-Henriette-Eide-Vagsbygd-tannklinikk2-1.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -2317,11 +2241,11 @@
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
       <appointment_date>1. desember</appointment_date>
-      <appointment_time>08:30</appointment_time>
+      <appointment_time>09:30</appointment_time>
       <appointment_weekday>Tirsdag</appointment_weekday>
       <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>40</appointment_duration_minutes>
-      <time_from_iso>2026-12-01T07:30:00Z</time_from_iso>
+      <time_from_iso>2026-12-01T08:30:00Z</time_from_iso>
       <clinician_name>Henriette Eide</clinician_name>
       <clinician_title>Tannlege</clinician_title>
       <clinician_id>7003</clinician_id>
@@ -2340,67 +2264,29 @@
       <g:custom_label_0>Kristiansand</g:custom_label_0>
       <g:custom_label_1>Agder</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-15T11:00:00+00:00</g:expiration_date>
-      <g:id>oris-vestkanten-5</g:id>
-      <g:title>Ledig time – Oris Dental Vestkanten – 15. desember kl. 11:00</g:title>
-      <g:description>Book time hos Line Omland (Tannlege) ved Oris Dental Vestkanten. Første ledige time: 15. desember kl. 11:00. Varighet: 30 min.</g:description>
-      <g:link>https://orisdental.no/klinikker/vestkanten</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Line-Omland-tannlege-line_omland%40hotmail-3.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Oris Dental</g:brand>
-      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
-      <g:price>1423.00 NOK</g:price>
-      <appointment_date>15. desember</appointment_date>
-      <appointment_time>11:00</appointment_time>
-      <appointment_weekday>Tirsdag</appointment_weekday>
-      <appointment_weekday_date>Tirsdag 15. desember</appointment_weekday_date>
-      <appointment_duration_minutes>30</appointment_duration_minutes>
-      <time_from_iso>2026-12-15T10:00:00Z</time_from_iso>
-      <clinician_name>Line Omland</clinician_name>
-      <clinician_title>Tannlege</clinician_title>
-      <clinician_id>5</clinician_id>
-      <clinic_name>Oris Dental Vestkanten</clinic_name>
-      <clinic_address>Lyderhornsveien 353</clinic_address>
-      <clinic_city>Loddefjord</clinic_city>
-      <clinic_zip>5171</clinic_zip>
-      <clinic_phone>55 50 10 00</clinic_phone>
-      <clinic_region>Vestland</clinic_region>
-      <latitude>60.38</latitude>
-      <longitude>5.23</longitude>
-      <geo_radius_value>5000</geo_radius_value>
-      <geo_radius_unit>km</geo_radius_unit>
-      <geo_coordinates>60.38,5.23</geo_coordinates>
-      <product_category>Generell tannlegebehandling, Tannundersøkelse, Hull i tennene (karies), Min tannhelsestatus, Tannpleie, Tannfylling, Rotfylling, Trekke tann, Bedøvelse hos tannlegen, Tannrens, Estetisk og funksjonell behandling, Tannrens med Airflow, Tannbleking hos tannlege, Tannkrone, Tannbro, Skallfasetter, Kompleks behandling, Tannkjøttbetennelse: periodontitt og gingivitt, Gebiss (tannprotese), Snorking og snorkeskinne, Bittskinne – hjelp ved tanngnissing, tannpressing og kjeveplager</product_category>
-      <g:custom_label_0>Loddefjord</g:custom_label_0>
-      <g:custom_label_1>Vestland</g:custom_label_1>
-      <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
-    </item>
-    <item>
-      <g:expiration_date>2026-11-30T16:00:00+00:00</g:expiration_date>
-      <g:id>oris-voyenenga-7398</g:id>
-      <g:title>Ledig time – Oris Dental Vøyenenga – 30. november kl. 16:00</g:title>
-      <g:description>Book time hos Victoria Holberg Wasler (Tannlege) ved Oris Dental Vøyenenga. Første ledige time: 30. november kl. 16:00. Varighet: 60 min.</g:description>
+      <g:expiration_date>2026-12-01T14:30:00+00:00</g:expiration_date>
+      <g:id>oris-voyenenga-9962</g:id>
+      <g:title>Ledig time – Oris Dental Vøyenenga – 1. desember kl. 14:30</g:title>
+      <g:description>Book time hos Emily Briksdal (Tannlege) ved Oris Dental Vøyenenga. Første ledige time: 1. desember kl. 14:30. Varighet: 60 min.</g:description>
       <g:link>https://orisdental.no/klinikker/voyenenga</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Victoria-Holberg-Wasler_Tannlege_Voyenenga.png</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Navn-Emily-Briksdal_-dentist_-vaeyenenga_.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1423.00 NOK</g:price>
-      <appointment_date>30. november</appointment_date>
-      <appointment_time>16:00</appointment_time>
-      <appointment_weekday>Mandag</appointment_weekday>
-      <appointment_weekday_date>Mandag 30. november</appointment_weekday_date>
+      <appointment_date>1. desember</appointment_date>
+      <appointment_time>14:30</appointment_time>
+      <appointment_weekday>Tirsdag</appointment_weekday>
+      <appointment_weekday_date>Tirsdag 1. desember</appointment_weekday_date>
       <appointment_duration_minutes>60</appointment_duration_minutes>
-      <time_from_iso>2026-11-30T15:00:00Z</time_from_iso>
-      <clinician_name>Victoria Holberg Wasler</clinician_name>
+      <time_from_iso>2026-12-01T13:30:00Z</time_from_iso>
+      <clinician_name>Emily Briksdal</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>7398</clinician_id>
+      <clinician_id>9962</clinician_id>
       <clinic_name>Oris Dental Vøyenenga</clinic_name>
       <clinic_address>Vøyenengtunet 4</clinic_address>
       <clinic_city>​1339Vøyenenga</clinic_city>
@@ -2416,8 +2302,7 @@
       <g:custom_label_0>​1339Vøyenenga</g:custom_label_0>
       <g:custom_label_1>Akershus</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <g:daily_budget>49 kr</g:daily_budget>
-      <feed_generated_at>2026-11-29T23:05:21+0100</feed_generated_at>
+      <feed_generated_at>2026-11-30T18:39:50+0100</feed_generated_at>
     </item>
   </channel>
 </rss>
