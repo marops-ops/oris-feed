@@ -1,0 +1,16 @@
+name: Test nytt bookingsystem
+
+on:
+  workflow_dispatch:   # Kun manuell kjøring. Rører ikke feeden.
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Kjør test
+        run: python probe_new_booking.py
