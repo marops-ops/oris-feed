@@ -1,0 +1,30 @@
+name: Hent data fra nytt bookingsystem (test)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "hourly (undersøkelse, 14 dager) eller daily (alt, 28 dager)"
+        default: "hourly"
+        type: choice
+        options: [hourly, daily]
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Hent data
+        env:
+          MODE: ${{ inputs.mode }}
+        run: python collect.py
+      - name: Lagre datakilden som nedlastbar fil
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-${{ inputs.mode }}
+          path: data/source.json
