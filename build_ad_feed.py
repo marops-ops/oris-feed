@@ -80,6 +80,33 @@ def main():
 
     cutoff = datetime.now(timezone.utc) + timedelta(minutes=LEAD_MIN)
     budget = load_budget()
+    # Forvarm bildecache: les alle klinikksider på orisdental.no, slik at en behandler
+    # får bilde selv om hen bare står på en annen klinikks side enn der timen ligger.
+    PAGES = {}
+    if not SKIP_PAGES:
+        import time as _time
+        try:
+            idx = requests.get(
+                "https://orisdental.no/klinikker",
+                headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"},
+                timeout=20,
+            )
+            all_slugs = sorted(set(re.findall(r"/klinikker/([a-z0-9\-]+)", idx.text)))
+        except Exception as e:  # noqa: BLE001
+            print(f"Kunne ikke hente klinikkliste fra orisdental.no: {e}", flush=True)
+            all_slugs = []
+        for sl in all_slugs:
+            try:
+                pg = old.scrape_clinic_page(sl)
+                PAGES[sl] = pg
+                for n, u in pg["photos"].items():
+                    if u and "Avatar" not in u:
+                        old.PHOTO_CACHE.setdefault(n, u)
+            except Exception as e:  # noqa: BLE001
+                print(f"Bildeside {sl} feilet: {e}", flush=True)
+            _time.sleep(0.3)
+        print(f"Bildecache: {len(old.PHOTO_CACHE)} navn fra {len(PAGES)} klinikksider", flush=True)
+
     items, rep = [], {"unmatched": [], "no_slot": [], "no_geo": [], "no_photo": [], "price_fallback": 0, "no_emp": 0}
 
     for c in src["clinics"]:
@@ -114,7 +141,7 @@ def main():
         page = {"photos": {}, "treatments": [], "is_akutt": False, "city": "", "canonical_url": ""}
         if not SKIP_PAGES:
             ov = old.SLUG_OVERRIDES.get(slug, "").replace("https://orisdental.no/klinikker/", "")
-            page = old.scrape_clinic_page(ov or slug)
+            page = PAGES.get(ov or slug) or old.scrape_clinic_page(ov or slug)
             for n, u in page["photos"].items():
                 old.PHOTO_CACHE.setdefault(n, u)
 
