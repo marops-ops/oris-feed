@@ -86,7 +86,8 @@ def parse_clinics(html):
         if m.group(1) in seen:
             continue
         seen.add(m.group(1))
-        if " ".join(m.group(2).split()).lower() in EXCLUDE_NAMES:
+        nm = " ".join(m.group(2).split()).lower()
+        if nm in EXCLUDE_NAMES or re.search(r"(^|\s)test", nm):
             continue
         end = starts[i + 1][0] if i + 1 < len(starts) else pos + 1500
         chunk = h[pos:min(end, pos + 1500)]

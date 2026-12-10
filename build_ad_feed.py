@@ -22,7 +22,16 @@ BUDGET_URL = os.environ.get("GOOGLE_SHEET_CSV_URL") or (
     "https://docs.google.com/spreadsheets/d/e/2PACX-1vQLUA19wFC-k8Gg-cyn7DcwuA9xFopbUmSrEAh8tXWJ7LX010dnJtStAAHjtyKJovHJRM8n97m8sssF/pub?output=csv")
 AD_CODES = ("undersokelsenye", "undersokelsefaste")
 # Ny slug eller nytt navn -> gammel slug (brukes til id, radius og klinikkside)
-ALIASES = {"arendal": "arendal-spesialistklinikk", "5-3-strandgaten": "strandgaten"}
+ALIASES = {
+    "arendal": "arendal-spesialistklinikk",
+    "5-3-strandgaten": "strandgaten",
+    "gronnegata": "gronnegata-tannlegesenter",
+    "lykkegarden": "lykkegarden-tidligere-trondheim-torg",
+    "stoa-tannlegesenter": "stoa-i-arendal",
+    "tannteam": "tannteam-spesialistklinikk",
+    "ski-asenveien-2-etasje": "ski",
+    "ski-asenveien-3-etasje": "ski",
+}
 
 
 def slugify(name):
@@ -74,7 +83,7 @@ def main():
     items, rep = [], {"unmatched": [], "no_slot": [], "no_geo": [], "no_photo": [], "price_fallback": 0, "no_emp": 0}
 
     for c in src["clinics"]:
-        if c.get("external_booking"):
+        if c.get("external_booking") or re.search(r"(^|\s)test", c["name"].lower()):
             continue
         slug, matched = resolve_slug(c)
         if not matched:
