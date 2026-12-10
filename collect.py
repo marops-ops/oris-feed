@@ -14,13 +14,14 @@ from zoneinfo import ZoneInfo
 
 import requests
 
-BASE = os.environ.get("BOOKING_BASE_URL", "https://sw.orisdental.no").rstrip("/")
+BASE = os.environ.get("BOOKING_BASE_URL", "https://booking.orisdental.no").rstrip("/")
 MODE = os.environ.get("MODE", "hourly")
 PAUSE = float(os.environ.get("PAUSE", "1.0"))
 CHUNK_DAYS = int(os.environ.get("CHUNK_DAYS", "14"))
-MAX_SECONDS = int(os.environ.get("MAX_SECONDS", "3000"))
+MAX_SECONDS = int(os.environ.get("MAX_SECONDS", "5100"))
 OUT = os.environ.get("OUT_FILE", "data/source.json")
 AD_CODES = {"undersokelsenye", "undersokelsefaste"}
+EXCLUDE_NAMES = {"test"}
 DAYS = 14 if MODE == "hourly" else 28
 OSLO = ZoneInfo("Europe/Oslo")
 UUID = r"[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}"
@@ -31,7 +32,7 @@ S.headers.update({
     "Accept": "application/json, text/html;q=0.9, */*;q=0.8",
     "Accept-Language": "nb-NO,nb;q=0.9,en;q=0.8",
 })
-STATS = {"calls": 0, "retries": 0, "errors": 0, "status": defaultdict(int)}
+STATS = {"calls": 0, "retries": 0, "errors": 0, "status": defaultdict(int), "failed": []}
 T0 = time.time()
 
 
@@ -57,6 +58,7 @@ def get(path, params=None):
         time.sleep(PAUSE)
         return r
     STATS["errors"] += 1
+    STATS["failed"].append(path + " " + json.dumps(params or {}, ensure_ascii=False))
     time.sleep(PAUSE)
     return None
 
@@ -84,6 +86,8 @@ def parse_clinics(html):
         if m.group(1) in seen:
             continue
         seen.add(m.group(1))
+        if " ".join(m.group(2).split()).lower() in EXCLUDE_NAMES:
+            continue
         end = starts[i + 1][0] if i + 1 < len(starts) else pos + 1500
         chunk = h[pos:min(end, pos + 1500)]
         s = lambda k: (re.search(r'"%s":"([^"]*)"' % k, chunk) or [None, None])[1]
@@ -92,6 +96,7 @@ def parse_clinics(html):
             "lat": num(r'"(?:lat|latitude)":(-?\d+\.?\d*)', chunk),
             "lng": num(r'"(?:lng|lon|longitude)":(-?\d+\.?\d*)', chunk),
             "address": s("address"), "phone": s("phone"), "email": s("email"),
+            "city": s("city"), "region": s("location"),
             "external_booking": bool(re.search(r'"hasExternalBooking":true', chunk)),
         })
     return clinics
@@ -148,30 +153,74 @@ def fetch_slots(clinic_id, treatment_id, start, end):
     return slots, True
 
 
+def slot_price(text):
+    """'fra 1560,-' -> 1560"""
+    m = re.search(r"(\d[\d\s]*)", str(text or ""))
+    try:
+        return int(re.sub(r"\s", "", m.group(1))) if m else None
+    except ValueError:
+        return None
+
+
 def summarize(slots, today):
+    now = datetime.now(timezone.utc)
     seen, rows, pract = set(), [], {}
     for sl in slots:
         if not isinstance(sl, dict) or sl.get("id") in seen:
             continue
         seen.add(sl.get("id"))
         st, en = parse_dt(sl.get("start")), parse_dt(sl.get("end"))
-        if not st:
+        if not st or st <= now:
             continue
+        emp = re.search(r"-E(\d+)-", str(sl.get("id") or ""))
         p = sl.get("practitioner") or {}
         pname = " ".join((p.get("name") or "").split())
         prof = p.get("profession") or ""
         if p.get("id"):
-            pract[p["id"]] = {"name": pname, "profession": prof}
+            pract[p["id"]] = {"name": pname, "profession": prof,
+                              "employee_no": emp.group(1) if emp else None}
         rows.append({"start": st.isoformat(), "end": en.isoformat() if en else None,
-                     "practitioner_id": p.get("id"), "price": sl.get("price"), "_d": st.date()})
+                     "practitioner_id": p.get("id"), "employee_no": emp.group(1) if emp else None,
+                     "profession": prof, "practitioner": pname,
+                     "price": sl.get("price"), "price_num": slot_price(sl.get("price")),
+                     "_d": st.date()})
     rows.sort(key=lambda r: r["start"])
     free = lambda n: sum(1 for r in rows if (r["_d"] - today).days < n)
     f7, f14 = free(7), free(14)
     for r in rows:
         del r["_d"]
+    prices = [r["price_num"] for r in rows if r["price_num"]]
     return {"first_slot": rows[0]["start"] if rows else None,
+            "price": min(prices) if prices else None,
             "free_7": f7, "free_14": f14,
             "free_28": len(rows), "slots": rows}, pract
+
+
+def apply_fra_prices(clinics):
+    """Pris per behandling: 1) klinikkens egen pris, 2) prices_override.json, 3) laveste pris for
+    samme behandling i andre klinikker (fra-pris). Ingen pris funnet: None."""
+    override = {}
+    if os.path.exists("prices_override.json"):
+        try:
+            with open("prices_override.json", encoding="utf-8") as f:
+                override = {k: float(v) for k, v in json.load(f).items() if not k.startswith("_")}
+        except (ValueError, OSError) as e:
+            print(f"Kunne ikke lese prices_override.json: {e}", flush=True)
+    lows = {}
+    for c in clinics:
+        for t in c["treatments"]:
+            if t["price"]:
+                lows[t["code"]] = min(lows.get(t["code"], t["price"]), t["price"])
+    for c in clinics:
+        for t in c["treatments"]:
+            if t["price"]:
+                t["price_effective"], t["price_source"] = t["price"], "clinic"
+            elif t["code"] in override:
+                t["price_effective"], t["price_source"] = override[t["code"]], "override"
+            elif t["code"] in lows:
+                t["price_effective"], t["price_source"] = lows[t["code"]], "fra_min"
+            else:
+                t["price_effective"], t["price_source"] = None, None
 
 
 def main():
@@ -211,10 +260,11 @@ def main():
         print(f"[{n}/{len(clinics)}] {c['name']}: {len(wanted)} behandlinger, "
               f"{sum(a['free_28'] for a in c['availability'].values())} timer", flush=True)
 
+    apply_fra_prices(clinics)
     out = {"generated_at": datetime.now(timezone.utc).isoformat(), "mode": MODE,
            "window_days": DAYS, "partial": partial, "source": BASE, "clinics": clinics,
            "stats": {"calls": STATS["calls"], "retries": STATS["retries"], "errors": STATS["errors"],
-                     "status": dict(STATS["status"]), "seconds": int(time.time() - T0)}}
+                     "status": dict(STATS["status"]), "failed_calls": STATS["failed"], "seconds": int(time.time() - T0)}}
     os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
     tmp = OUT + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
@@ -226,12 +276,18 @@ def main():
 def report(out):
     cl = out["clinics"]
     no_geo = [c["name"] for c in cl if c["lat"] is None or c["lng"] is None]
-    no_price = sum(1 for c in cl for t in c["treatments"] if not t["price"])
+    src = defaultdict(int)
+    for c in cl:
+        for t in c["treatments"]:
+            src[t["price_source"] or "ingen"] += 1
+    no_price_codes = sorted({t["code"] for c in cl for t in c["treatments"] if t["price_source"] is None})
     no_slots = sum(1 for c in cl for a in c["availability"].values() if not a["free_28"])
     lines = ["## Datakilde fra nytt bookingsystem",
              f"- Modus: {out['mode']}, vindu {out['window_days']} dager" + (" (ufullstendig, tidsgrense)" if out["partial"] else ""),
-             f"- Klinikker: {len(cl)}, uten koordinater: {len(no_geo)}",
-             f"- Behandlinger uten pris: {no_price}",
+             f"- Klinikker: {len(cl)}, uten koordinater: {len(no_geo)} {no_geo[:10]}",
+             f"- Priskilde per behandling: {dict(src)}",
+             f"- Behandlinger uten noen pris (trenger override): {no_price_codes}",
+             f"- Mislykkede kall: {out['stats']['failed_calls'][:10]}",
              f"- Klinikk/behandling-kombinasjoner uten ledige timer: {no_slots}",
              f"- Kall: {out['stats']['calls']}, nye forsøk: {out['stats']['retries']}, feil: {out['stats']['errors']}",
              f"- Statuskoder: {out['stats']['status']}",

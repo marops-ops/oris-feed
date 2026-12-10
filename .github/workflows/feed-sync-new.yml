@@ -1,0 +1,51 @@
+name: Oris feed fra nytt bookingsystem
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publiser til docs/feed.xml og feed.json (false = bare test, ingenting endres)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: oris-feed
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - name: Hent data fra bookingsystemet
+        env:
+          MODE: hourly
+        run: python collect.py
+      - name: Bygg feed
+        env:
+          GOOGLE_SHEET_CSV_URL: ${{ secrets.GOOGLE_SHEET_CSV_URL }}
+          OUT_DIR: ${{ inputs.publish && 'docs' || 'out_test' }}
+        run: python build_ad_feed.py
+      - name: Lagre testfeed som nedlastbar fil
+        if: ${{ !inputs.publish }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: testfeed
+          path: out_test/
+      - name: Publiser feed
+        if: ${{ inputs.publish }}
+        run: |
+          git config user.name  "Feed Bot"
+          git config user.email "feedbot@orisdental-feed"
+          git add docs/feed.xml docs/feed.json
+          git diff --staged --quiet || git commit -m "chore: update feed $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase
+          git push
