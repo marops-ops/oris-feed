@@ -1,8 +1,9 @@
 name: Oris Dental – Feed Sync
 
 on:
-  schedule:
-    - cron: "0 6-18 * * *"
+  # Avslått 2026-12-10, erstattet av feed-sync-new.yml
+  # schedule:
+  #   - cron: "0 6-18 * * *"
   workflow_dispatch:
 
 jobs:
