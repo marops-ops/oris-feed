@@ -1,39 +1,59 @@
 name: Oris Dental – Feed Sync
 
 on:
-  # Avslått 2026-12-10, erstattet av feed-sync-new.yml
-  # schedule:
-  #   - cron: "0 6-18 * * *"
+  schedule:
+    - cron: "*/30 5-20 * * *"
   workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publiser til docs/feed.xml og feed.json (false = bare test, ingenting endres)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: oris-feed
+  cancel-in-progress: false
+
+permissions:
+  contents: write
 
 jobs:
-  generate-feed:
+  build:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 40
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Install Python dependencies
-        run: pip install requests playwright beautifulsoup4
-
-      - name: Install Playwright browsers
-        run: playwright install chromium --with-deps
-
-      - name: Run feed generator
+      - run: pip install requests beautifulsoup4
+      - name: Hent data fra bookingsystemet
         env:
-          ORIS_BEARER_TOKEN: ${{ secrets.ORIS_BEARER_TOKEN }}
-        run: python scraper.py
-
-      - name: Commit and push feed
+          MODE: hourly
+        run: python collect.py
+      - name: Bygg feed
+        env:
+          GOOGLE_SHEET_CSV_URL: ${{ secrets.GOOGLE_SHEET_CSV_URL }}
+          OUT_DIR: ${{ (github.event_name == 'schedule' || inputs.publish) && 'docs' || 'out_test' }}
+        run: python build_ad_feed.py
+      - name: Bygg kapasitetsdata
+        continue-on-error: true
+        env:
+          OUT_DIR: ${{ (github.event_name == 'schedule' || inputs.publish) && 'docs' || 'out_test' }}
+        run: python build_capacity.py
+      - name: Lagre testfeed som nedlastbar fil
+        if: ${{ !(github.event_name == 'schedule' || inputs.publish) }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: testfeed
+          path: out_test/
+      - name: Publiser feed
+        if: ${{ (github.event_name == 'schedule' || inputs.publish) }}
         run: |
           git config user.name "Feed Bot"
           git config user.email "feedbot@orisdental-feed"
           git add docs/feed.xml docs/feed.json
+          git add docs/capacity.json || true
           git diff --staged --quiet || git commit -m "chore: update feed $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase
           git push
