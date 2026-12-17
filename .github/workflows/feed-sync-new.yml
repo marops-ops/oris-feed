@@ -1,8 +1,6 @@
 name: Oris feed fra nytt bookingsystem
 
 on:
-  schedule:
-    - cron: "*/30 5-20 * * *"
   workflow_dispatch:
     inputs:
       publish:
@@ -50,10 +48,10 @@ jobs:
       - name: Publiser feed
         if: ${{ (github.event_name == 'schedule' || inputs.publish) }}
         run: |
-          git config user.name  "Feed Bot"
+          git config user.name "Feed Bot"
           git config user.email "feedbot@orisdental-feed"
           git add docs/feed.xml docs/feed.json
           git add docs/capacity.json || true
           git diff --staged --quiet || git commit -m "chore: update feed $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git pull --rebase
+          git pull --rebase -X theirs
           git push
