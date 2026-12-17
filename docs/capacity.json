@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:00:33.134335+01:00",
+ "generated_at": "2026-12-17T19:31:33.933973+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -270,10 +270,10 @@
    "region": "Trøndelag",
    "city": "Orkanger",
    "slug": "orkanger",
-   "free_slots": 145,
-   "free_hours": 72.5,
+   "free_slots": 118,
+   "free_hours": 59.0,
    "signal": "LAVT",
-   "service_used": "Undersøkelse -fast pasient",
+   "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
      "date": "2026-12-17",
@@ -282,8 +282,8 @@
     },
     {
      "date": "2026-12-18",
-     "free_slots": 7,
-     "free_hours": 3.5
+     "free_slots": 3,
+     "free_hours": 1.5
     },
     {
      "date": "2026-12-19",
@@ -299,23 +299,23 @@
     },
     {
      "date": "2026-12-21",
+     "free_slots": 15,
+     "free_hours": 7.5
+    },
+    {
+     "date": "2026-12-22",
      "free_slots": 17,
      "free_hours": 8.5
     },
     {
-     "date": "2026-12-22",
-     "free_slots": 21,
-     "free_hours": 10.5
-    },
-    {
      "date": "2026-12-23",
-     "free_slots": 35,
-     "free_hours": 17.5
+     "free_slots": 28,
+     "free_hours": 14.0
     },
     {
      "date": "2026-12-24",
-     "free_slots": 6,
-     "free_hours": 3.0
+     "free_slots": 4,
+     "free_hours": 2.0
     },
     {
      "date": "2026-12-25",
@@ -336,18 +336,18 @@
     },
     {
      "date": "2026-12-28",
-     "free_slots": 18,
-     "free_hours": 9.0
+     "free_slots": 16,
+     "free_hours": 8.0
     },
     {
      "date": "2026-12-29",
-     "free_slots": 23,
-     "free_hours": 11.5
+     "free_slots": 20,
+     "free_hours": 10.0
     },
     {
      "date": "2026-12-30",
-     "free_slots": 18,
-     "free_hours": 9.0
+     "free_slots": 15,
+     "free_hours": 7.5
     }
    ]
   },
@@ -958,8 +958,8 @@
    "region": "Trøndelag",
    "city": "Trondheim",
    "slug": "leutenhaven",
-   "free_slots": 74,
-   "free_hours": 37.0,
+   "free_slots": 75,
+   "free_hours": 37.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -970,8 +970,8 @@
     },
     {
      "date": "2026-12-18",
-     "free_slots": 5,
-     "free_hours": 2.5
+     "free_slots": 7,
+     "free_hours": 3.5
     },
     {
      "date": "2026-12-19",
@@ -987,8 +987,8 @@
     },
     {
      "date": "2026-12-21",
-     "free_slots": 12,
-     "free_hours": 6.0
+     "free_slots": 11,
+     "free_hours": 5.5
     },
     {
      "date": "2026-12-22",
@@ -2674,92 +2674,6 @@
    ]
   },
   {
-   "name": "Arendal",
-   "region": "Agder",
-   "city": "Arendal",
-   "slug": "arendal-spesialistklinikk",
-   "free_slots": 18,
-   "free_hours": 13.5,
-   "signal": "MIDDELS",
-   "service_used": "Undersøkelse -fast pasient",
-   "daily": [
-    {
-     "date": "2026-12-17",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-18",
-     "free_slots": 2,
-     "free_hours": 1.5
-    },
-    {
-     "date": "2026-12-19",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-20",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-21",
-     "free_slots": 4,
-     "free_hours": 3.0
-    },
-    {
-     "date": "2026-12-22",
-     "free_slots": 7,
-     "free_hours": 5.2
-    },
-    {
-     "date": "2026-12-23",
-     "free_slots": 5,
-     "free_hours": 3.8
-    },
-    {
-     "date": "2026-12-24",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-25",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-27",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-28",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-29",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-30",
-     "free_slots": 0,
-     "free_hours": 0.0
-    }
-   ]
-  },
-  {
    "name": "Lysaker",
    "region": "Akershus",
    "city": "Lysaker",
@@ -2842,6 +2756,92 @@
      "date": "2026-12-30",
      "free_slots": 8,
      "free_hours": 6.0
+    }
+   ]
+  },
+  {
+   "name": "Arendal",
+   "region": "Agder",
+   "city": "Arendal",
+   "slug": "arendal-spesialistklinikk",
+   "free_slots": 17,
+   "free_hours": 12.8,
+   "signal": "MIDDELS",
+   "service_used": "Undersøkelse -fast pasient",
+   "daily": [
+    {
+     "date": "2026-12-17",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-18",
+     "free_slots": 1,
+     "free_hours": 0.8
+    },
+    {
+     "date": "2026-12-19",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-20",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-21",
+     "free_slots": 4,
+     "free_hours": 3.0
+    },
+    {
+     "date": "2026-12-22",
+     "free_slots": 7,
+     "free_hours": 5.2
+    },
+    {
+     "date": "2026-12-23",
+     "free_slots": 5,
+     "free_hours": 3.8
+    },
+    {
+     "date": "2026-12-24",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-27",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-28",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-29",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-30",
+     "free_slots": 0,
+     "free_hours": 0.0
     }
    ]
   },
