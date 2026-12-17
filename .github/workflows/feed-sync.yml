@@ -16,11 +16,12 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -57,3 +58,17 @@ jobs:
           git diff --staged --quiet || git commit -m "chore: update feed $(date -u +'%Y-%m-%d %H:%M UTC')"
           git pull --rebase -X theirs
           git push
+      - name: Planlegg neste kjøring (starter seg selv på nytt)
+        if: ${{ always() && (github.event_name == 'schedule' || inputs.publish) }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          sleep 1200
+          queued=$(gh run list --workflow feed-sync.yml --status queued --json databaseId --jq length)
+          running=$(gh run list --workflow feed-sync.yml --status in_progress --json databaseId --jq length)
+          if [ "$queued" -gt 0 ] || [ "$running" -gt 1 ]; then
+            echo "Annen kjøring er allerede i gang eller i kø, starter ikke ny"
+          else
+            gh workflow run feed-sync.yml -f publish=true
+          fi
