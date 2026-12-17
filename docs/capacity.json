@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:30:47.940420+01:00",
+ "generated_at": "2026-12-17T21:01:07.043373+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -442,8 +442,8 @@
    "region": "Vestland",
    "city": "Kleppestø",
    "slug": "askoy",
-   "free_slots": 66,
-   "free_hours": 49.5,
+   "free_slots": 65,
+   "free_hours": 48.8,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -471,8 +471,8 @@
     },
     {
      "date": "2026-12-21",
-     "free_slots": 8,
-     "free_hours": 6.0
+     "free_slots": 7,
+     "free_hours": 5.2
     },
     {
      "date": "2026-12-22",
@@ -1646,8 +1646,8 @@
    "region": "Østfold",
    "city": "Sarpsborg",
    "slug": "sarpsborg",
-   "free_slots": 51,
-   "free_hours": 25.5,
+   "free_slots": 50,
+   "free_hours": 25.0,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -1658,8 +1658,8 @@
     },
     {
      "date": "2026-12-18",
-     "free_slots": 5,
-     "free_hours": 2.5
+     "free_slots": 4,
+     "free_hours": 2.0
     },
     {
      "date": "2026-12-19",
