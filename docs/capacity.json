@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:15:33.985270+01:00",
+ "generated_at": "2026-12-18T16:45:20.117953+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -13,8 +13,8 @@
    "region": "Vestland",
    "city": "Ulset",
    "slug": "arken-asane",
-   "free_slots": 202,
-   "free_hours": 101.0,
+   "free_slots": 201,
+   "free_hours": 100.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -37,8 +37,8 @@
     },
     {
      "date": "2026-12-21",
-     "free_slots": 22,
-     "free_hours": 11.0
+     "free_slots": 21,
+     "free_hours": 10.5
     },
     {
      "date": "2026-12-22",
@@ -1646,8 +1646,8 @@
    "region": "Rogaland",
    "city": "Stavanger",
    "slug": "hinna-park",
-   "free_slots": 39,
-   "free_hours": 19.5,
+   "free_slots": 38,
+   "free_hours": 19.0,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -1680,8 +1680,8 @@
     },
     {
      "date": "2026-12-23",
-     "free_slots": 1,
-     "free_hours": 0.5
+     "free_slots": 0,
+     "free_hours": 0.0
     },
     {
      "date": "2026-12-24",
