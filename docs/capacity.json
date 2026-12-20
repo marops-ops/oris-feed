@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:39:43.931242+01:00",
+ "generated_at": "2026-12-20T16:09:26.603427+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -786,8 +786,8 @@
    "region": "Rogaland",
    "city": "Bryne",
    "slug": "bryne",
-   "free_slots": 65,
-   "free_hours": 32.5,
+   "free_slots": 64,
+   "free_hours": 32.0,
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -799,8 +799,8 @@
     },
     {
      "date": "2026-12-21",
-     "free_slots": 4,
-     "free_hours": 2.0
+     "free_slots": 3,
+     "free_hours": 1.5
     },
     {
      "date": "2026-12-22",
@@ -3362,92 +3362,6 @@
    ]
   },
   {
-   "name": "Broegelmannhuset",
-   "region": "Vestland",
-   "city": "Bergen",
-   "slug": "broegelmannhuset",
-   "free_slots": 8,
-   "free_hours": 6.0,
-   "signal": "HØYT",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2026-12-20",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-21",
-     "free_slots": 2,
-     "free_hours": 1.5
-    },
-    {
-     "date": "2026-12-22",
-     "free_slots": 4,
-     "free_hours": 3.0
-    },
-    {
-     "date": "2026-12-23",
-     "free_slots": 2,
-     "free_hours": 1.5
-    },
-    {
-     "date": "2026-12-24",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-25",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-27",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-28",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-29",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-30",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-31",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    }
-   ]
-  },
-  {
    "name": "Hamar",
    "region": "Innlandet",
    "city": "Hamar",
@@ -3676,6 +3590,92 @@
      "date": "2026-12-28",
      "free_slots": 3,
      "free_hours": 2.2
+    },
+    {
+     "date": "2026-12-29",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-30",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-31",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    }
+   ]
+  },
+  {
+   "name": "Broegelmannhuset",
+   "region": "Vestland",
+   "city": "Bergen",
+   "slug": "broegelmannhuset",
+   "free_slots": 7,
+   "free_hours": 5.2,
+   "signal": "HØYT",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2026-12-20",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-21",
+     "free_slots": 1,
+     "free_hours": 0.8
+    },
+    {
+     "date": "2026-12-22",
+     "free_slots": 4,
+     "free_hours": 3.0
+    },
+    {
+     "date": "2026-12-23",
+     "free_slots": 2,
+     "free_hours": 1.5
+    },
+    {
+     "date": "2026-12-24",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-27",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-28",
+     "free_slots": 0,
+     "free_hours": 0.0
     },
     {
      "date": "2026-12-29",
@@ -4050,92 +4050,6 @@
    ]
   },
   {
-   "name": "Stord Heiane",
-   "region": "Vestland",
-   "city": "Stord",
-   "slug": "stord-heiane",
-   "free_slots": 8,
-   "free_hours": 4.0,
-   "signal": "HØYT",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2026-12-20",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-21",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-22",
-     "free_slots": 2,
-     "free_hours": 1.0
-    },
-    {
-     "date": "2026-12-23",
-     "free_slots": 3,
-     "free_hours": 1.5
-    },
-    {
-     "date": "2026-12-24",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-25",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-27",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-28",
-     "free_slots": 1,
-     "free_hours": 0.5
-    },
-    {
-     "date": "2026-12-29",
-     "free_slots": 2,
-     "free_hours": 1.0
-    },
-    {
-     "date": "2026-12-30",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-31",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    }
-   ]
-  },
-  {
    "name": "Ski",
    "region": "Akershus",
    "city": "Ski",
@@ -4197,6 +4111,92 @@
      "date": "2026-12-29",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-30",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-31",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    }
+   ]
+  },
+  {
+   "name": "Stord Heiane",
+   "region": "Vestland",
+   "city": "Stord",
+   "slug": "stord-heiane",
+   "free_slots": 7,
+   "free_hours": 3.5,
+   "signal": "HØYT",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2026-12-20",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-21",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-22",
+     "free_slots": 2,
+     "free_hours": 1.0
+    },
+    {
+     "date": "2026-12-23",
+     "free_slots": 3,
+     "free_hours": 1.5
+    },
+    {
+     "date": "2026-12-24",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-27",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-28",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-29",
+     "free_slots": 2,
+     "free_hours": 1.0
     },
     {
      "date": "2026-12-30",
