@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T00:02:19.141374+01:00",
+ "generated_at": "2026-12-21T00:32:46.472825+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
   "lavt_count": 12,
-  "middels_count": 22,
-  "hoyt_count": 41
+  "middels_count": 21,
+  "hoyt_count": 42
  },
  "clinics": [
   {
@@ -1986,92 +1986,6 @@
    ]
   },
   {
-   "name": "Lysaker",
-   "region": "Akershus",
-   "city": "Lysaker",
-   "slug": "lysaker",
-   "free_slots": 22,
-   "free_hours": 16.5,
-   "signal": "MIDDELS",
-   "service_used": "Undersøkelse -fast pasient",
-   "daily": [
-    {
-     "date": "2026-12-21",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-22",
-     "free_slots": 2,
-     "free_hours": 1.5
-    },
-    {
-     "date": "2026-12-23",
-     "free_slots": 5,
-     "free_hours": 3.8
-    },
-    {
-     "date": "2026-12-24",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-25",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-27",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-28",
-     "free_slots": 4,
-     "free_hours": 3.0
-    },
-    {
-     "date": "2026-12-29",
-     "free_slots": 3,
-     "free_hours": 2.2
-    },
-    {
-     "date": "2026-12-30",
-     "free_slots": 8,
-     "free_hours": 6.0
-    },
-    {
-     "date": "2026-12-31",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    }
-   ]
-  },
-  {
    "name": "Sanden",
    "region": "Trøndelag",
    "city": "Trondheim",
@@ -3108,8 +3022,8 @@
    "region": "Vestland",
    "city": "Stord",
    "slug": "stord-leirvik",
-   "free_slots": 15,
-   "free_hours": 7.5,
+   "free_slots": 16,
+   "free_hours": 8.0,
    "signal": "HØYT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -3120,8 +3034,8 @@
     },
     {
      "date": "2026-12-22",
-     "free_slots": 0,
-     "free_hours": 0.0
+     "free_slots": 1,
+     "free_hours": 0.5
     },
     {
      "date": "2026-12-23",
@@ -3276,29 +3190,29 @@
    ]
   },
   {
-   "name": "Hamar",
-   "region": "Innlandet",
-   "city": "Hamar",
-   "slug": "hamar",
+   "name": "Levanger",
+   "region": "Trøndelag",
+   "city": "Levanger",
+   "slug": "levanger",
    "free_slots": 12,
    "free_hours": 6.0,
    "signal": "HØYT",
-   "service_used": "Undersøkelse -fast pasient",
+   "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
      "date": "2026-12-21",
-     "free_slots": 0,
-     "free_hours": 0.0
+     "free_slots": 4,
+     "free_hours": 2.0
     },
     {
      "date": "2026-12-22",
-     "free_slots": 1,
-     "free_hours": 0.5
+     "free_slots": 3,
+     "free_hours": 1.5
     },
     {
      "date": "2026-12-23",
-     "free_slots": 3,
-     "free_hours": 1.5
+     "free_slots": 5,
+     "free_hours": 2.5
     },
     {
      "date": "2026-12-24",
@@ -3324,13 +3238,13 @@
     },
     {
      "date": "2026-12-28",
-     "free_slots": 4,
-     "free_hours": 2.0
+     "free_slots": 0,
+     "free_hours": 0.0
     },
     {
      "date": "2026-12-29",
-     "free_slots": 4,
-     "free_hours": 2.0
+     "free_slots": 0,
+     "free_hours": 0.0
     },
     {
      "date": "2026-12-30",
@@ -3362,29 +3276,29 @@
    ]
   },
   {
-   "name": "Levanger",
-   "region": "Trøndelag",
-   "city": "Levanger",
-   "slug": "levanger",
-   "free_slots": 12,
-   "free_hours": 6.0,
+   "name": "Lysaker",
+   "region": "Akershus",
+   "city": "Lysaker",
+   "slug": "lysaker",
+   "free_slots": 7,
+   "free_hours": 5.2,
    "signal": "HØYT",
-   "service_used": "Undersøkelse - ny pasient",
+   "service_used": "Undersøkelse -fast pasient",
    "daily": [
     {
      "date": "2026-12-21",
-     "free_slots": 4,
-     "free_hours": 2.0
+     "free_slots": 0,
+     "free_hours": 0.0
     },
     {
      "date": "2026-12-22",
-     "free_slots": 3,
+     "free_slots": 2,
      "free_hours": 1.5
     },
     {
      "date": "2026-12-23",
      "free_slots": 5,
-     "free_hours": 2.5
+     "free_hours": 3.8
     },
     {
      "date": "2026-12-24",
@@ -5172,6 +5086,92 @@
    "region": "Buskerud",
    "city": "Gol",
    "slug": "godtanna-gol",
+   "free_slots": 0,
+   "free_hours": 0.0,
+   "signal": "HØYT",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2026-12-21",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-22",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-23",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-24",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-27",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-28",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-29",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-30",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-31",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    }
+   ]
+  },
+  {
+   "name": "Hamar",
+   "region": "Innlandet",
+   "city": "Hamar",
+   "slug": "hamar",
    "free_slots": 0,
    "free_hours": 0.0,
    "signal": "HØYT",
