@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:02:26.381176+01:00",
+ "generated_at": "2026-12-20T23:32:01.696361+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -13,8 +13,8 @@
    "region": "Vestland",
    "city": "Ulset",
    "slug": "arken-asane",
-   "free_slots": 190,
-   "free_hours": 95.0,
+   "free_slots": 189,
+   "free_hours": 94.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -26,8 +26,8 @@
     },
     {
      "date": "2026-12-21",
-     "free_slots": 11,
-     "free_hours": 5.5
+     "free_slots": 10,
+     "free_hours": 5.0
     },
     {
      "date": "2026-12-22",
@@ -98,8 +98,8 @@
    "region": "Agder",
    "city": "Kristiansand",
    "slug": "kristiansand",
-   "free_slots": 183,
-   "free_hours": 91.5,
+   "free_slots": 182,
+   "free_hours": 91.0,
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -116,8 +116,8 @@
     },
     {
      "date": "2026-12-22",
-     "free_slots": 40,
-     "free_hours": 20.0
+     "free_slots": 39,
+     "free_hours": 19.5
     },
     {
      "date": "2026-12-23",
@@ -700,8 +700,8 @@
    "region": "Trøndelag",
    "city": "Trondheim",
    "slug": "leutenhaven",
-   "free_slots": 66,
-   "free_hours": 33.0,
+   "free_slots": 65,
+   "free_hours": 32.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -713,8 +713,8 @@
     },
     {
      "date": "2026-12-21",
-     "free_slots": 6,
-     "free_hours": 3.0
+     "free_slots": 5,
+     "free_hours": 2.5
     },
     {
      "date": "2026-12-22",
@@ -4050,6 +4050,92 @@
    ]
   },
   {
+   "name": "Drammen",
+   "region": "Buskerud",
+   "city": "Drammen",
+   "slug": "drammen",
+   "free_slots": 7,
+   "free_hours": 3.5,
+   "signal": "HØYT",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2026-12-20",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-21",
+     "free_slots": 2,
+     "free_hours": 1.0
+    },
+    {
+     "date": "2026-12-22",
+     "free_slots": 5,
+     "free_hours": 2.5
+    },
+    {
+     "date": "2026-12-23",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-24",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-27",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-28",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-29",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-30",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-31",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    }
+   ]
+  },
+  {
    "name": "Stord Heiane",
    "region": "Vestland",
    "city": "Stord",
@@ -4832,92 +4918,6 @@
    "free_hours": 0.0,
    "signal": "HØYT",
    "service_used": "Undersøkelse -fast pasient",
-   "daily": [
-    {
-     "date": "2026-12-20",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-21",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-22",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-23",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-24",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-25",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-27",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-28",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-29",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-30",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-31",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    }
-   ]
-  },
-  {
-   "name": "Drammen",
-   "region": "Buskerud",
-   "city": "Drammen",
-   "slug": "drammen",
-   "free_slots": 0,
-   "free_hours": 0.0,
-   "signal": "HØYT",
-   "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
      "date": "2026-12-20",
