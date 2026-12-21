@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:25:23.139926+01:00",
+ "generated_at": "2026-12-21T18:56:47.017702+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -13,8 +13,8 @@
    "region": "Vestland",
    "city": "Ulset",
    "slug": "arken-asane",
-   "free_slots": 169,
-   "free_hours": 84.5,
+   "free_slots": 167,
+   "free_hours": 83.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -56,8 +56,8 @@
     },
     {
      "date": "2026-12-28",
-     "free_slots": 28,
-     "free_hours": 14.0
+     "free_slots": 26,
+     "free_hours": 13.0
     },
     {
      "date": "2026-12-29",
@@ -1560,8 +1560,8 @@
    "region": "Oslo",
    "city": "Oslo",
    "slug": "bryn",
-   "free_slots": 31,
-   "free_hours": 15.5,
+   "free_slots": 32,
+   "free_hours": 16.0,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -1572,8 +1572,8 @@
     },
     {
      "date": "2026-12-22",
-     "free_slots": 7,
-     "free_hours": 3.5
+     "free_slots": 8,
+     "free_hours": 4.0
     },
     {
      "date": "2026-12-23",
@@ -3968,8 +3968,8 @@
    "region": "Østfold",
    "city": "Knapstad",
    "slug": "knapstad",
-   "free_slots": 4,
-   "free_hours": 2.0,
+   "free_slots": 3,
+   "free_hours": 1.5,
    "signal": "HØYT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -4012,8 +4012,8 @@
     },
     {
      "date": "2026-12-28",
-     "free_slots": 4,
-     "free_hours": 2.0
+     "free_slots": 3,
+     "free_hours": 1.5
     },
     {
      "date": "2026-12-29",
