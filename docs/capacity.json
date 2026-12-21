@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:00:18.549050+01:00",
+ "generated_at": "2026-12-21T23:30:22.107121+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -528,8 +528,8 @@
    "region": "Trøndelag",
    "city": "Trondheim",
    "slug": "leutenhaven",
-   "free_slots": 62,
-   "free_hours": 31.0,
+   "free_slots": 61,
+   "free_hours": 30.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -540,8 +540,8 @@
     },
     {
      "date": "2026-12-22",
-     "free_slots": 11,
-     "free_hours": 5.5
+     "free_slots": 10,
+     "free_hours": 5.0
     },
     {
      "date": "2026-12-23",
@@ -1560,8 +1560,8 @@
    "region": "Oslo",
    "city": "Oslo",
    "slug": "bryn",
-   "free_slots": 31,
-   "free_hours": 15.5,
+   "free_slots": 29,
+   "free_hours": 14.5,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -1572,8 +1572,8 @@
     },
     {
      "date": "2026-12-22",
-     "free_slots": 7,
-     "free_hours": 3.5
+     "free_slots": 5,
+     "free_hours": 2.5
     },
     {
      "date": "2026-12-23",
@@ -2936,8 +2936,8 @@
    "region": "Vestland",
    "city": "Stord",
    "slug": "stord-leirvik",
-   "free_slots": 11,
-   "free_hours": 5.5,
+   "free_slots": 10,
+   "free_hours": 5.0,
    "signal": "HØYT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -2990,8 +2990,8 @@
     },
     {
      "date": "2026-12-30",
-     "free_slots": 11,
-     "free_hours": 5.5
+     "free_slots": 10,
+     "free_hours": 5.0
     },
     {
      "date": "2026-12-31",
