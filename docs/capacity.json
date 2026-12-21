@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:28:23.912896+01:00",
+ "generated_at": "2026-12-21T20:58:49.911134+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -13,8 +13,8 @@
    "region": "Vestland",
    "city": "Ulset",
    "slug": "arken-asane",
-   "free_slots": 165,
-   "free_hours": 82.5,
+   "free_slots": 164,
+   "free_hours": 82.0,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -25,8 +25,8 @@
     },
     {
      "date": "2026-12-22",
-     "free_slots": 19,
-     "free_hours": 9.5
+     "free_slots": 18,
+     "free_hours": 9.0
     },
     {
      "date": "2026-12-23",
@@ -356,8 +356,8 @@
    "region": "Vestland",
    "city": "Kleppestø",
    "slug": "askoy",
-   "free_slots": 56,
-   "free_hours": 42.0,
+   "free_slots": 55,
+   "free_hours": 41.2,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -368,8 +368,8 @@
     },
     {
      "date": "2026-12-22",
-     "free_slots": 11,
-     "free_hours": 8.2
+     "free_slots": 10,
+     "free_hours": 7.5
     },
     {
      "date": "2026-12-23",
