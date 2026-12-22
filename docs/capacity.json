@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-22T02:39:05.786273+01:00",
+ "generated_at": "2026-12-22T03:10:57.258605+01:00",
  "days_analyzed": 14,
- "total_clinics": 73,
+ "total_clinics": 72,
  "summary": {
   "lavt_count": 9,
   "middels_count": 22,
-  "hoyt_count": 42
+  "hoyt_count": 41
  },
  "clinics": [
   {
@@ -3968,15 +3968,15 @@
    "region": "Buskerud",
    "city": "Drammen",
    "slug": "drammen",
-   "free_slots": 6,
-   "free_hours": 3.0,
+   "free_slots": 7,
+   "free_hours": 3.5,
    "signal": "HØYT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
      "date": "2026-12-22",
-     "free_slots": 0,
-     "free_hours": 0.0
+     "free_slots": 1,
+     "free_hours": 0.5
     },
     {
      "date": "2026-12-23",
@@ -5688,92 +5688,6 @@
    "region": "Rogaland",
    "city": "Jørpeland",
    "slug": "jorpeland",
-   "free_slots": 0,
-   "free_hours": 0.0,
-   "signal": "HØYT",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2026-12-22",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-23",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-24",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-25",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-27",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-28",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-29",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-30",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-31",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 0,
-     "free_hours": 0.0
-    }
-   ]
-  },
-  {
-   "name": "Moa",
-   "region": "Møre og Romsdal",
-   "city": "Ålesund",
-   "slug": "moa",
    "free_slots": 0,
    "free_hours": 0.0,
    "signal": "HØYT",
