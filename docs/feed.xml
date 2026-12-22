@@ -41,29 +41,29 @@
       <g:custom_label_0>Bergen</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
-      <g:expiration_date>2026-12-29T10:30:00+00:00</g:expiration_date>
-      <g:id>oris-aker-brygge-17003</g:id>
-      <g:title>Ledig time – Oris Dental Aker Brygge – 29. desember kl. 10:30</g:title>
-      <g:description>Book time hos Ingvild Drabløs (Tannlege) ved Oris Dental Aker Brygge. Første ledige time: 29. desember kl. 10:30. Varighet: 50 min.</g:description>
+      <g:expiration_date>2026-12-23T08:00:00+00:00</g:expiration_date>
+      <g:id>oris-aker-brygge-1234</g:id>
+      <g:title>Ledig time – Oris Dental Aker Brygge – 23. desember kl. 08:00</g:title>
+      <g:description>Book time hos Erik Hagen (Tannlege) ved Oris Dental Aker Brygge. Første ledige time: 23. desember kl. 08:00. Varighet: 30 min.</g:description>
       <g:link>https://orisdental.no/klinikker/aker-brygge</g:link>
-      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Ingvild-Drablos-dentist-Vitalia-1.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Eirik_-dentist_-Aker-Brygge_.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
       <g:price>1560.00 NOK</g:price>
-      <appointment_date>29. desember</appointment_date>
-      <appointment_time>10:30</appointment_time>
-      <appointment_weekday>Tirsdag</appointment_weekday>
-      <appointment_weekday_date>Tirsdag 29. desember</appointment_weekday_date>
-      <appointment_duration_minutes>50</appointment_duration_minutes>
-      <time_from_iso>2026-12-29T09:30:00Z</time_from_iso>
-      <clinician_name>Ingvild Drabløs</clinician_name>
+      <appointment_date>23. desember</appointment_date>
+      <appointment_time>08:00</appointment_time>
+      <appointment_weekday>Onsdag</appointment_weekday>
+      <appointment_weekday_date>Onsdag 23. desember</appointment_weekday_date>
+      <appointment_duration_minutes>30</appointment_duration_minutes>
+      <time_from_iso>2026-12-23T07:00:00Z</time_from_iso>
+      <clinician_name>Erik Hagen</clinician_name>
       <clinician_title>Tannlege</clinician_title>
-      <clinician_id>17003</clinician_id>
+      <clinician_id>1234</clinician_id>
       <clinic_name>Oris Dental Aker Brygge</clinic_name>
       <clinic_address>Grundingen 6</clinic_address>
       <clinic_city>Oslo</clinic_city>
@@ -79,7 +79,7 @@
       <g:custom_label_0>Oslo</g:custom_label_0>
       <g:custom_label_1>Oslo</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T08:00:00+00:00</g:expiration_date>
@@ -117,7 +117,7 @@
       <g:custom_label_0>Arendal</g:custom_label_0>
       <g:custom_label_1>Agder</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T09:30:00+00:00</g:expiration_date>
@@ -155,7 +155,7 @@
       <g:custom_label_0>UIset</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T08:00:00+00:00</g:expiration_date>
@@ -193,7 +193,7 @@
       <g:custom_label_0>Kleppestø</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T08:15:00+00:00</g:expiration_date>
@@ -231,7 +231,7 @@
       <g:custom_label_0>Bodø</g:custom_label_0>
       <g:custom_label_1>Nordland</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T09:00:00+00:00</g:expiration_date>
@@ -269,7 +269,7 @@
       <g:custom_label_0>Bergen</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T14:45:00+00:00</g:expiration_date>
@@ -307,7 +307,7 @@
       <g:custom_label_0>Ålesund</g:custom_label_0>
       <g:custom_label_1>Møre og Romsdal</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T08:00:00+00:00</g:expiration_date>
@@ -320,7 +320,7 @@
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
-      <g:price>1130.00 NOK</g:price>
+      <g:price>1310.00 NOK</g:price>
       <appointment_date>22. desember</appointment_date>
       <appointment_time>08:00</appointment_time>
       <appointment_weekday>Tirsdag</appointment_weekday>
@@ -345,7 +345,7 @@
       <g:custom_label_0>Oslo</g:custom_label_0>
       <g:custom_label_1>Oslo</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-23T09:15:00+00:00</g:expiration_date>
@@ -383,7 +383,7 @@
       <g:custom_label_0>Bryne</g:custom_label_0>
       <g:custom_label_1>Rogaland</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T15:15:00+00:00</g:expiration_date>
@@ -421,7 +421,83 @@
       <g:custom_label_0>Drammen</g:custom_label_0>
       <g:custom_label_1>Buskerud</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
+    </item>
+    <item>
+      <g:expiration_date>2027-01-04T11:00:00+00:00</g:expiration_date>
+      <g:id>oris-drammen-avd-landfalloya-10198</g:id>
+      <g:title>Ledig time – Oris Dental Drammen avd Landfalløya – 4. januar kl. 11:00</g:title>
+      <g:description>Book time hos Linn Christine Nygaard (Tannlege) ved Oris Dental Drammen avd Landfalløya. Første ledige time: 4. januar kl. 11:00. Varighet: 30 min.</g:description>
+      <g:link>https://orisdental.no/klinikker/drammen-avd-landfalloya</g:link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Linn-Christine-Nygaard-Tannlege-linnchristine%40msn-5.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Oris Dental</g:brand>
+      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
+      <g:price>1455.00 NOK</g:price>
+      <appointment_date>4. januar</appointment_date>
+      <appointment_time>11:00</appointment_time>
+      <appointment_weekday>Mandag</appointment_weekday>
+      <appointment_weekday_date>Mandag 4. januar</appointment_weekday_date>
+      <appointment_duration_minutes>30</appointment_duration_minutes>
+      <time_from_iso>2027-01-04T10:00:00Z</time_from_iso>
+      <clinician_name>Linn Christine Nygaard</clinician_name>
+      <clinician_title>Tannlege</clinician_title>
+      <clinician_id>10198</clinician_id>
+      <clinic_name>Oris Dental Drammen avd Landfalløya</clinic_name>
+      <clinic_address>Landfalløya 105</clinic_address>
+      <clinic_city>Drammen</clinic_city>
+      <clinic_zip/>
+      <clinic_phone>32 80 75 50</clinic_phone>
+      <clinic_region>Buskerud</clinic_region>
+      <latitude>59.750703</latitude>
+      <longitude>10.16148</longitude>
+      <geo_radius_value>5000</geo_radius_value>
+      <geo_radius_unit>km</geo_radius_unit>
+      <geo_coordinates>59.750703,10.16148</geo_coordinates>
+      <product_category>Generell tannlegebehandling, Tannundersøkelse, Hull i tennene (karies), Min tannhelsestatus, Tannpleie, Tannfylling, Rotfylling, Trekke tann, Bedøvelse hos tannlegen, Tannlegeskrekk (Odontofobi), Tannrens, Estetisk og funksjonell behandling, Tannrens med Airflow, Tannbleking hos tannlege, Tannkrone, Tannbro, Skallfasetter, Kompleks behandling, Tannkjøttbetennelse: periodontitt og gingivitt, Tannimplantat, Gebiss (tannprotese), Søvnapné, Bittskinne – hjelp ved tanngnissing, tannpressing og kjeveplager, Snorking og snorkeskinne, Tannbehandling med laser, Tannbehandling i narkose eller sedasjon, Bitt og tannstilling, Usynlig tannregulering</product_category>
+      <g:custom_label_0>Drammen</g:custom_label_0>
+      <g:custom_label_1>Buskerud</g:custom_label_1>
+      <g:custom_label_4>akutt</g:custom_label_4>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
+    </item>
+    <item>
+      <g:expiration_date>2027-01-04T10:45:00+00:00</g:expiration_date>
+      <g:id>oris-egersund-10966</g:id>
+      <g:title>Ledig time – Oris Dental Egersund – 4. januar kl. 10:45</g:title>
+      <g:description>Book time hos Johannes Wigand (Tannlege) ved Oris Dental Egersund. Første ledige time: 4. januar kl. 10:45. Varighet: 45 min.</g:description>
+      <g:link>https://orisdental.no/klinikker/egersund</g:link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Johannes-Wigand-Dentist-Egersund.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Oris Dental</g:brand>
+      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
+      <g:price>1380.00 NOK</g:price>
+      <appointment_date>4. januar</appointment_date>
+      <appointment_time>10:45</appointment_time>
+      <appointment_weekday>Mandag</appointment_weekday>
+      <appointment_weekday_date>Mandag 4. januar</appointment_weekday_date>
+      <appointment_duration_minutes>45</appointment_duration_minutes>
+      <time_from_iso>2027-01-04T09:45:00Z</time_from_iso>
+      <clinician_name>Johannes Wigand</clinician_name>
+      <clinician_title>Tannlege</clinician_title>
+      <clinician_id>10966</clinician_id>
+      <clinic_name>Oris Dental Egersund</clinic_name>
+      <clinic_address>Johan Feyers gate 12</clinic_address>
+      <clinic_city>Egersund</clinic_city>
+      <clinic_zip/>
+      <clinic_phone>51 49 15 55</clinic_phone>
+      <clinic_region>Rogaland</clinic_region>
+      <latitude>58.450646</latitude>
+      <longitude>6.000868</longitude>
+      <geo_radius_value>30000</geo_radius_value>
+      <geo_radius_unit>km</geo_radius_unit>
+      <geo_coordinates>58.450646,6.000868</geo_coordinates>
+      <product_category>Generell tannlegebehandling, Tannundersøkelse, Hull i tennene (karies), Min tannhelsestatus, Tannpleie, Tannfylling, Rotfylling, Trekke tann, Bedøvelse hos tannlegen, Tannlegeskrekk (Odontofobi), Tannrens, Estetisk og funksjonell behandling, Tannrens med Airflow, Tannbleking hos tannlege, Tannkrone, Tannbro, Skallfasetter, Kompleks behandling, Oralkirurgi, Tannkjøttbetennelse: periodontitt og gingivitt, Tannimplantat, Tilbaketrukket tannkjøtt (retraksjonskirurgi), Gebiss (tannprotese), Søvnapné, Snorking og snorkeskinne, Bittskinne – hjelp ved tanngnissing, tannpressing og kjeveplager, Tannbehandling i narkose eller sedasjon</product_category>
+      <g:custom_label_0>Egersund</g:custom_label_0>
+      <g:custom_label_1>Rogaland</g:custom_label_1>
+      <g:custom_label_4>akutt</g:custom_label_4>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-28T08:10:00+00:00</g:expiration_date>
@@ -459,7 +535,7 @@
       <g:custom_label_0>Nordfjordeid</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T13:00:00+00:00</g:expiration_date>
@@ -472,7 +548,7 @@
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
-      <g:price>1130.00 NOK</g:price>
+      <g:price>1310.00 NOK</g:price>
       <appointment_date>22. desember</appointment_date>
       <appointment_time>13:00</appointment_time>
       <appointment_weekday>Tirsdag</appointment_weekday>
@@ -497,7 +573,45 @@
       <g:custom_label_0>Oslo</g:custom_label_0>
       <g:custom_label_1>Oslo</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
+    </item>
+    <item>
+      <g:expiration_date>2027-01-04T08:15:00+00:00</g:expiration_date>
+      <g:id>oris-godtanna-gol-28561</g:id>
+      <g:title>Ledig time – Oris Dental Godtanna Gol – 4. januar kl. 08:15</g:title>
+      <g:description>Book time hos Vesal Pourhashem Choobi (Tannlege) ved Oris Dental Godtanna Gol. Første ledige time: 4. januar kl. 08:15. Varighet: 30 min.</g:description>
+      <g:link>https://orisdental.no/klinikker/godtannagol</g:link>
+      <g:image_link>https://marops-ops.github.io/oris-feed/fallback.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Oris Dental</g:brand>
+      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
+      <g:price>1780.00 NOK</g:price>
+      <appointment_date>4. januar</appointment_date>
+      <appointment_time>08:15</appointment_time>
+      <appointment_weekday>Mandag</appointment_weekday>
+      <appointment_weekday_date>Mandag 4. januar</appointment_weekday_date>
+      <appointment_duration_minutes>30</appointment_duration_minutes>
+      <time_from_iso>2027-01-04T07:15:00Z</time_from_iso>
+      <clinician_name>Vesal Pourhashem Choobi</clinician_name>
+      <clinician_title>Tannlege</clinician_title>
+      <clinician_id>28561</clinician_id>
+      <clinic_name>Oris Dental Godtanna Gol</clinic_name>
+      <clinic_address>Gamlevegen 35</clinic_address>
+      <clinic_city>Gol</clinic_city>
+      <clinic_zip/>
+      <clinic_phone>32 07 58 00</clinic_phone>
+      <clinic_region>Buskerud</clinic_region>
+      <latitude>60.701817</latitude>
+      <longitude>8.937172</longitude>
+      <geo_radius_value>40000</geo_radius_value>
+      <geo_radius_unit>km</geo_radius_unit>
+      <geo_coordinates>60.701817,8.937172</geo_coordinates>
+      <product_category>Generell tannlegebehandling, Tannundersøkelse, Hull i tennene (karies), Min tannhelsestatus, Tannpleie, Tannfylling, Rotfylling, Trekke tann, Bedøvelse hos tannlegen, Tannlegeskrekk (Odontofobi), Tannrens, Estetisk og funksjonell behandling, Tannrens med Airflow, Tannbleking hos tannlege, Tannkrone, Tannbro, Skallfasetter, Kompleks behandling, Tannkjøttbetennelse: periodontitt og gingivitt, Gebiss (tannprotese), Snorking og snorkeskinne, Bittskinne – hjelp ved tanngnissing, tannpressing og kjeveplager</product_category>
+      <g:custom_label_0>Gol</g:custom_label_0>
+      <g:custom_label_1>Buskerud</g:custom_label_1>
+      <g:custom_label_4/>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-28T08:00:00+00:00</g:expiration_date>
@@ -535,7 +649,7 @@
       <g:custom_label_0>Gressvik</g:custom_label_0>
       <g:custom_label_1>Østfold</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-23T10:30:00+00:00</g:expiration_date>
@@ -573,7 +687,7 @@
       <g:custom_label_0>Hamar</g:custom_label_0>
       <g:custom_label_1>Innlandet</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T09:00:00+00:00</g:expiration_date>
@@ -611,7 +725,7 @@
       <g:custom_label_0>Harstad</g:custom_label_0>
       <g:custom_label_1>Troms</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T09:45:00+00:00</g:expiration_date>
@@ -649,7 +763,7 @@
       <g:custom_label_0>Harstad</g:custom_label_0>
       <g:custom_label_1>Troms</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T13:15:00+00:00</g:expiration_date>
@@ -687,7 +801,7 @@
       <g:custom_label_0>Haugesund</g:custom_label_0>
       <g:custom_label_1>Rogaland</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-29T08:20:00+00:00</g:expiration_date>
@@ -725,7 +839,7 @@
       <g:custom_label_0>Stavanger</g:custom_label_0>
       <g:custom_label_1>Rogaland</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-23T10:30:00+00:00</g:expiration_date>
@@ -763,7 +877,7 @@
       <g:custom_label_0>Oslo</g:custom_label_0>
       <g:custom_label_1>Oslo</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T08:30:00+00:00</g:expiration_date>
@@ -801,7 +915,7 @@
       <g:custom_label_0>Vesterøy</g:custom_label_0>
       <g:custom_label_1>Østfold</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T14:30:00+00:00</g:expiration_date>
@@ -839,7 +953,7 @@
       <g:custom_label_0>Indre Arna</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-28T13:00:00+00:00</g:expiration_date>
@@ -852,7 +966,7 @@
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
-      <g:price>1130.00 NOK</g:price>
+      <g:price>1310.00 NOK</g:price>
       <appointment_date>28. desember</appointment_date>
       <appointment_time>13:00</appointment_time>
       <appointment_weekday>Mandag</appointment_weekday>
@@ -877,7 +991,7 @@
       <g:custom_label_0>Knapstad</g:custom_label_0>
       <g:custom_label_1>Østfold</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T08:15:00+00:00</g:expiration_date>
@@ -915,7 +1029,7 @@
       <g:custom_label_0>Kolsås</g:custom_label_0>
       <g:custom_label_1>Akershus</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T08:20:00+00:00</g:expiration_date>
@@ -953,7 +1067,7 @@
       <g:custom_label_0>Kristiansand S</g:custom_label_0>
       <g:custom_label_1>Agder</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T08:15:00+00:00</g:expiration_date>
@@ -991,7 +1105,7 @@
       <g:custom_label_0>Trondheim</g:custom_label_0>
       <g:custom_label_1>Trøndelag</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-23T07:30:00+00:00</g:expiration_date>
@@ -999,12 +1113,12 @@
       <g:title>Ledig time – Oris Dental Levanger – 23. desember kl. 07:30</g:title>
       <g:description>Book time hos Kyrre Aas Hustad (Tannlege) ved Oris Dental Levanger. Første ledige time: 23. desember kl. 07:30. Varighet: 45 min.</g:description>
       <g:link>https://orisdental.no/klinikker/levanger</g:link>
-      <g:image_link>https://marops-ops.github.io/oris-feed/fallback.jpg</g:image_link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/kyrre-tannlege-levanger.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
-      <g:price>1130.00 NOK</g:price>
+      <g:price>1310.00 NOK</g:price>
       <appointment_date>23. desember</appointment_date>
       <appointment_time>07:30</appointment_time>
       <appointment_weekday>Onsdag</appointment_weekday>
@@ -1029,7 +1143,45 @@
       <g:custom_label_0>Levanger</g:custom_label_0>
       <g:custom_label_1>Trøndelag</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
+    </item>
+    <item>
+      <g:expiration_date>2027-01-04T08:30:00+00:00</g:expiration_date>
+      <g:id>oris-lillehammer-20366</g:id>
+      <g:title>Ledig time – Oris Dental Lillehammer – 4. januar kl. 08:30</g:title>
+      <g:description>Book time hos Kristin R. Skinnes (Tannlege) ved Oris Dental Lillehammer. Første ledige time: 4. januar kl. 08:30. Varighet: 30 min.</g:description>
+      <g:link>https://orisdental.no/klinikker/lillehammer</g:link>
+      <g:image_link>https://marops-ops.github.io/oris-feed/fallback.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Oris Dental</g:brand>
+      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
+      <g:price>1580.00 NOK</g:price>
+      <appointment_date>4. januar</appointment_date>
+      <appointment_time>08:30</appointment_time>
+      <appointment_weekday>Mandag</appointment_weekday>
+      <appointment_weekday_date>Mandag 4. januar</appointment_weekday_date>
+      <appointment_duration_minutes>30</appointment_duration_minutes>
+      <time_from_iso>2027-01-04T07:30:00Z</time_from_iso>
+      <clinician_name>Kristin R. Skinnes</clinician_name>
+      <clinician_title>Tannlege</clinician_title>
+      <clinician_id>20366</clinician_id>
+      <clinic_name>Oris Dental Lillehammer</clinic_name>
+      <clinic_address>Kirkegata 55</clinic_address>
+      <clinic_city>Lillehammer</clinic_city>
+      <clinic_zip/>
+      <clinic_phone>61 25 25 41</clinic_phone>
+      <clinic_region>Innlandet</clinic_region>
+      <latitude>61.114701</latitude>
+      <longitude>10.464343</longitude>
+      <geo_radius_value>30000</geo_radius_value>
+      <geo_radius_unit>km</geo_radius_unit>
+      <geo_coordinates>61.114701,10.464343</geo_coordinates>
+      <product_category>Generell tannlegebehandling, Tannundersøkelse, Hull i tennene (karies), Min tannhelsestatus, Tannpleie, Tannfylling, Rotfylling, Trekke tann, Bedøvelse hos tannlegen, Tannlegeskrekk (Odontofobi), Tannrens, Estetisk og funksjonell behandling, Tannrens med Airflow, Tannbleking hos tannlege, Tannkrone, Tannbro, Skallfasetter, Kompleks behandling, Oralkirurgi, Tannkjøttbetennelse: periodontitt og gingivitt, Tannimplantat, Gebiss (tannprotese)</product_category>
+      <g:custom_label_0>Lillehammer</g:custom_label_0>
+      <g:custom_label_1>Innlandet</g:custom_label_1>
+      <g:custom_label_4/>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T08:10:00+00:00</g:expiration_date>
@@ -1067,7 +1219,7 @@
       <g:custom_label_0>Trondheim</g:custom_label_0>
       <g:custom_label_1>Trøndelag</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T10:30:00+00:00</g:expiration_date>
@@ -1080,7 +1232,7 @@
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
-      <g:price>1130.00 NOK</g:price>
+      <g:price>1310.00 NOK</g:price>
       <appointment_date>22. desember</appointment_date>
       <appointment_time>10:30</appointment_time>
       <appointment_weekday>Tirsdag</appointment_weekday>
@@ -1105,7 +1257,45 @@
       <g:custom_label_0>Lysaker</g:custom_label_0>
       <g:custom_label_1>Akershus</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
+    </item>
+    <item>
+      <g:expiration_date>2027-01-04T09:00:00+00:00</g:expiration_date>
+      <g:id>oris-lokketangen-19538</g:id>
+      <g:title>Ledig time – Oris Dental Løkketangen – 4. januar kl. 09:00</g:title>
+      <g:description>Book time hos Henriette Næss Liisberg (Tannlege) ved Oris Dental Løkketangen. Første ledige time: 4. januar kl. 09:00. Varighet: 45 min.</g:description>
+      <g:link>https://orisdental.no/klinikker/lokketangen</g:link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Henriette-Naess-Liisberg-tannlege.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Oris Dental</g:brand>
+      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
+      <g:price>1350.00 NOK</g:price>
+      <appointment_date>4. januar</appointment_date>
+      <appointment_time>09:00</appointment_time>
+      <appointment_weekday>Mandag</appointment_weekday>
+      <appointment_weekday_date>Mandag 4. januar</appointment_weekday_date>
+      <appointment_duration_minutes>45</appointment_duration_minutes>
+      <time_from_iso>2027-01-04T08:00:00Z</time_from_iso>
+      <clinician_name>Henriette Næss Liisberg</clinician_name>
+      <clinician_title>Tannlege</clinician_title>
+      <clinician_id>19538</clinician_id>
+      <clinic_name>Oris Dental Løkketangen</clinic_name>
+      <clinic_address>Løkketangen 12A</clinic_address>
+      <clinic_city>Sandvika</clinic_city>
+      <clinic_zip/>
+      <clinic_phone>67 52 16 00</clinic_phone>
+      <clinic_region>Akershus</clinic_region>
+      <latitude>59.89232</latitude>
+      <longitude>10.521427</longitude>
+      <geo_radius_value>3000</geo_radius_value>
+      <geo_radius_unit>km</geo_radius_unit>
+      <geo_coordinates>59.89232,10.521427</geo_coordinates>
+      <product_category>Generell tannlegebehandling, Tannundersøkelse, Hull i tennene (karies), Min tannhelsestatus, Tannpleie, Tannfylling, Rotfylling, Trekke tann, Bedøvelse hos tannlegen, Tannlegeskrekk (Odontofobi), Tannrens, Estetisk og funksjonell behandling, Tannrens med Airflow, Tannbleking hos tannlege, Tannkrone, Tannbro, Skallfasetter, Kompleks behandling, Oralkirurgi, Tannkjøttbetennelse: periodontitt og gingivitt, Tannimplantat, Gebiss (tannprotese), Tannbehandling i narkose eller sedasjon, Bitt og tannstilling, Usynlig tannregulering</product_category>
+      <g:custom_label_0>Sandvika</g:custom_label_0>
+      <g:custom_label_1>Akershus</g:custom_label_1>
+      <g:custom_label_4/>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T14:00:00+00:00</g:expiration_date>
@@ -1143,7 +1333,7 @@
       <g:custom_label_0>Stavanger</g:custom_label_0>
       <g:custom_label_1>Rogaland</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-23T13:00:00+00:00</g:expiration_date>
@@ -1181,7 +1371,7 @@
       <g:custom_label_0>Hafrsfjord</g:custom_label_0>
       <g:custom_label_1>Rogaland</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T09:00:00+00:00</g:expiration_date>
@@ -1219,7 +1409,83 @@
       <g:custom_label_0>Mo i Rana</g:custom_label_0>
       <g:custom_label_1>Nordland</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
+    </item>
+    <item>
+      <g:expiration_date>2027-01-04T10:00:00+00:00</g:expiration_date>
+      <g:id>oris-moss-spesialistklinikk-28759</g:id>
+      <g:title>Ledig time – Oris Dental Moss Spesialistklinikk – 4. januar kl. 10:00</g:title>
+      <g:description>Book time hos Anette Moen Barnholt (Tannlege) ved Oris Dental Moss Spesialistklinikk. Første ledige time: 4. januar kl. 10:00. Varighet: 30 min.</g:description>
+      <g:link>https://orisdental.no/klinikker/moss-spesialistklinikk</g:link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Anette-Moen-Barnholt-dentist.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Oris Dental</g:brand>
+      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
+      <g:price>1490.00 NOK</g:price>
+      <appointment_date>4. januar</appointment_date>
+      <appointment_time>10:00</appointment_time>
+      <appointment_weekday>Mandag</appointment_weekday>
+      <appointment_weekday_date>Mandag 4. januar</appointment_weekday_date>
+      <appointment_duration_minutes>30</appointment_duration_minutes>
+      <time_from_iso>2027-01-04T09:00:00Z</time_from_iso>
+      <clinician_name>Anette Moen Barnholt</clinician_name>
+      <clinician_title>Tannlege</clinician_title>
+      <clinician_id>28759</clinician_id>
+      <clinic_name>Oris Dental Moss Spesialistklinikk</clinic_name>
+      <clinic_address>Dronningens gate 19</clinic_address>
+      <clinic_city>Moss</clinic_city>
+      <clinic_zip/>
+      <clinic_phone>69 24 19 50</clinic_phone>
+      <clinic_region>Østfold</clinic_region>
+      <latitude>59.435592</latitude>
+      <longitude>10.662398</longitude>
+      <geo_radius_value>15000</geo_radius_value>
+      <geo_radius_unit>km</geo_radius_unit>
+      <geo_coordinates>59.435592,10.662398</geo_coordinates>
+      <product_category>Generell tannlegebehandling, Min tannhelsestatus</product_category>
+      <g:custom_label_0>Moss</g:custom_label_0>
+      <g:custom_label_1>Østfold</g:custom_label_1>
+      <g:custom_label_4/>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
+    </item>
+    <item>
+      <g:expiration_date>2027-01-04T13:15:00+00:00</g:expiration_date>
+      <g:id>oris-maloy-4433</g:id>
+      <g:title>Ledig time – Oris Dental Måløy – 4. januar kl. 13:15</g:title>
+      <g:description>Book time hos Kristina Enoksson (Tannlege) ved Oris Dental Måløy. Første ledige time: 4. januar kl. 13:15. Varighet: 45 min.</g:description>
+      <g:link>https://orisdental.no/klinikker/maaloy</g:link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/DSC09006-kopi-2web.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Oris Dental</g:brand>
+      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
+      <g:price>1990.00 NOK</g:price>
+      <appointment_date>4. januar</appointment_date>
+      <appointment_time>13:15</appointment_time>
+      <appointment_weekday>Mandag</appointment_weekday>
+      <appointment_weekday_date>Mandag 4. januar</appointment_weekday_date>
+      <appointment_duration_minutes>45</appointment_duration_minutes>
+      <time_from_iso>2027-01-04T12:15:00Z</time_from_iso>
+      <clinician_name>Kristina Enoksson</clinician_name>
+      <clinician_title>Tannlege</clinician_title>
+      <clinician_id>4433</clinician_id>
+      <clinic_name>Oris Dental Måløy</clinic_name>
+      <clinic_address>Gate 1 107</clinic_address>
+      <clinic_city>Måløy</clinic_city>
+      <clinic_zip/>
+      <clinic_phone>57 85 18 77</clinic_phone>
+      <clinic_region>Vestland</clinic_region>
+      <latitude>61.935126</latitude>
+      <longitude>5.113292</longitude>
+      <geo_radius_value>40000</geo_radius_value>
+      <geo_radius_unit>km</geo_radius_unit>
+      <geo_coordinates>61.935126,5.113292</geo_coordinates>
+      <product_category>Generell tannlegebehandling, Tannundersøkelse, Hull i tennene (karies), Min tannhelsestatus, Tannpleie, Tannfylling, Rotfylling, Trekke tann, Bedøvelse hos tannlegen, Tannrens, Estetisk og funksjonell behandling, Tannkrone, Tannbro, Kompleks behandling, Tannkjøttbetennelse: periodontitt og gingivitt, Gebiss (tannprotese)</product_category>
+      <g:custom_label_0>Måløy</g:custom_label_0>
+      <g:custom_label_1>Vestland</g:custom_label_1>
+      <g:custom_label_4/>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T09:30:00+00:00</g:expiration_date>
@@ -1257,7 +1523,45 @@
       <g:custom_label_0>Narvik</g:custom_label_0>
       <g:custom_label_1>Nordland</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
+    </item>
+    <item>
+      <g:expiration_date>2027-01-04T14:20:00+00:00</g:expiration_date>
+      <g:id>oris-nerstranda-37674</g:id>
+      <g:title>Ledig time – Oris Dental Nerstranda – 4. januar kl. 14:20</g:title>
+      <g:description>Book time hos Kristian Kjørstad (Tannlege) ved Oris Dental Nerstranda. Første ledige time: 4. januar kl. 14:20. Varighet: 40 min.</g:description>
+      <g:link>https://orisdental.no/klinikker/nerstranda</g:link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Kristian-Kjorstad.-Tannlege.-kkjoerstad%40gmail-7_size_down.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Oris Dental</g:brand>
+      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
+      <g:price>1450.00 NOK</g:price>
+      <appointment_date>4. januar</appointment_date>
+      <appointment_time>14:20</appointment_time>
+      <appointment_weekday>Mandag</appointment_weekday>
+      <appointment_weekday_date>Mandag 4. januar</appointment_weekday_date>
+      <appointment_duration_minutes>40</appointment_duration_minutes>
+      <time_from_iso>2027-01-04T13:20:00Z</time_from_iso>
+      <clinician_name>Kristian Kjørstad</clinician_name>
+      <clinician_title>Tannlege</clinician_title>
+      <clinician_id>37674</clinician_id>
+      <clinic_name>Oris Dental Nerstranda</clinic_name>
+      <clinic_address>Nerstranda 9</clinic_address>
+      <clinic_city>Tromsø</clinic_city>
+      <clinic_zip/>
+      <clinic_phone>77 75 30 30</clinic_phone>
+      <clinic_region>Troms</clinic_region>
+      <latitude>69.647349</latitude>
+      <longitude>18.951535</longitude>
+      <geo_radius_value>5000</geo_radius_value>
+      <geo_radius_unit>km</geo_radius_unit>
+      <geo_coordinates>69.647349,18.951535</geo_coordinates>
+      <product_category>Generell tannlegebehandling, Tannundersøkelse, Hull i tennene (karies), Min tannhelsestatus, Tannpleie, Tannfylling, Rotfylling, Trekke tann, Bedøvelse hos tannlegen, Tannrens, Estetisk og funksjonell behandling, Tannrens med Airflow, Tannbleking hos tannlege, Tannkrone, Tannbro, Skallfasetter, Kompleks behandling, Oralkirurgi, Tannkjøttbetennelse: periodontitt og gingivitt, Tannimplantat, Gebiss (tannprotese), Søvnapné, Snorking og snorkeskinne, Bittskinne – hjelp ved tanngnissing, tannpressing og kjeveplager, Bitt og tannstilling, Tannregulering, Usynlig tannregulering</product_category>
+      <g:custom_label_0>Tromsø</g:custom_label_0>
+      <g:custom_label_1>Troms</g:custom_label_1>
+      <g:custom_label_4>akutt</g:custom_label_4>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-23T09:45:00+00:00</g:expiration_date>
@@ -1295,7 +1599,7 @@
       <g:custom_label_0>Nesttun</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-28T09:30:00+00:00</g:expiration_date>
@@ -1308,7 +1612,7 @@
       <g:condition>new</g:condition>
       <g:brand>Oris Dental</g:brand>
       <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
-      <g:price>1130.00 NOK</g:price>
+      <g:price>1310.00 NOK</g:price>
       <appointment_date>28. desember</appointment_date>
       <appointment_time>09:30</appointment_time>
       <appointment_weekday>Mandag</appointment_weekday>
@@ -1333,7 +1637,7 @@
       <g:custom_label_0>Hagan</g:custom_label_0>
       <g:custom_label_1>Akershus</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T09:40:00+00:00</g:expiration_date>
@@ -1371,7 +1675,45 @@
       <g:custom_label_0>Orkanger</g:custom_label_0>
       <g:custom_label_1>Trøndelag</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
+    </item>
+    <item>
+      <g:expiration_date>2027-01-04T11:30:00+00:00</g:expiration_date>
+      <g:id>oris-raufoss-17141</g:id>
+      <g:title>Ledig time – Oris Dental Raufoss – 4. januar kl. 11:30</g:title>
+      <g:description>Book time hos Kari S. Eide (Tannlege) ved Oris Dental Raufoss. Første ledige time: 4. januar kl. 11:30. Varighet: 30 min.</g:description>
+      <g:link>https://orisdental.no/klinikker/raufoss</g:link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Kari-Eide-%E2%80%93-tannlege.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Oris Dental</g:brand>
+      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
+      <g:price>1440.00 NOK</g:price>
+      <appointment_date>4. januar</appointment_date>
+      <appointment_time>11:30</appointment_time>
+      <appointment_weekday>Mandag</appointment_weekday>
+      <appointment_weekday_date>Mandag 4. januar</appointment_weekday_date>
+      <appointment_duration_minutes>30</appointment_duration_minutes>
+      <time_from_iso>2027-01-04T10:30:00Z</time_from_iso>
+      <clinician_name>Kari S. Eide</clinician_name>
+      <clinician_title>Tannlege</clinician_title>
+      <clinician_id>17141</clinician_id>
+      <clinic_name>Oris Dental Raufoss</clinic_name>
+      <clinic_address>Sagvollveien 1</clinic_address>
+      <clinic_city>Raufoss</clinic_city>
+      <clinic_zip/>
+      <clinic_phone>61 15 97 00</clinic_phone>
+      <clinic_region>Innlandet</clinic_region>
+      <latitude>60.722422</latitude>
+      <longitude>10.611924</longitude>
+      <geo_radius_value>15000</geo_radius_value>
+      <geo_radius_unit>km</geo_radius_unit>
+      <geo_coordinates>60.722422,10.611924</geo_coordinates>
+      <product_category>Generell tannlegebehandling, Tannundersøkelse, Hull i tennene (karies), Min tannhelsestatus, Tannpleie, Tannfylling, Rotfylling, Trekke tann, Bedøvelse hos tannlegen, Tannrens, Estetisk og funksjonell behandling, Tannrens med Airflow, Tannbleking hos tannlege, Tannkrone, Tannbro, Skallfasetter, Kompleks behandling, Oralkirurgi, Tannkjøttbetennelse: periodontitt og gingivitt, Tannimplantat, Gebiss (tannprotese), Søvnapné, Snorking og snorkeskinne, Bittskinne – hjelp ved tanngnissing, tannpressing og kjeveplager, Bitt og tannstilling, Usynlig tannregulering</product_category>
+      <g:custom_label_0>Raufoss</g:custom_label_0>
+      <g:custom_label_1>Innlandet</g:custom_label_1>
+      <g:custom_label_4/>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T08:50:00+00:00</g:expiration_date>
@@ -1405,11 +1747,11 @@
       <geo_radius_value>4000</geo_radius_value>
       <geo_radius_unit>km</geo_radius_unit>
       <geo_coordinates>59.962464,10.906364</geo_coordinates>
-      <product_category/>
+      <product_category>Generell tannlegebehandling, Tannundersøkelse, Hull i tennene (karies), Min tannhelsestatus, Tannpleie, Tannfylling, Rotfylling, Trekke tann, Bedøvelse hos tannlegen, Tannrens, Estetisk og funksjonell behandling, Tannrens med Airflow, Tannbleking hos tannlege, Tannkrone, Tannbro, Skallfasetter, Kompleks behandling, Oralkirurgi, Tannkjøttbetennelse: periodontitt og gingivitt, Tannimplantat, Gebiss (tannprotese), Snorking og snorkeskinne, Bittskinne – hjelp ved tanngnissing, tannpressing og kjeveplager, Bitt og tannstilling, Usynlig tannregulering</product_category>
       <g:custom_label_0>Oslo</g:custom_label_0>
       <g:custom_label_1>Oslo</g:custom_label_1>
-      <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <g:custom_label_4>akutt</g:custom_label_4>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T08:30:00+00:00</g:expiration_date>
@@ -1447,7 +1789,7 @@
       <g:custom_label_0>Oslo</g:custom_label_0>
       <g:custom_label_1>Oslo</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T15:00:00+00:00</g:expiration_date>
@@ -1485,7 +1827,45 @@
       <g:custom_label_0>Trondheim</g:custom_label_0>
       <g:custom_label_1>Trøndelag</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
+    </item>
+    <item>
+      <g:expiration_date>2027-01-04T08:40:00+00:00</g:expiration_date>
+      <g:id>oris-sandnes-39929</g:id>
+      <g:title>Ledig time – Oris Dental Sandnes – 4. januar kl. 08:40</g:title>
+      <g:description>Book time hos Richard Cornelius Roth (Tannlege) ved Oris Dental Sandnes. Første ledige time: 4. januar kl. 08:40. Varighet: 45 min.</g:description>
+      <g:link>https://orisdental.no/klinikker/sandnes</g:link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/RS6944_Richard-Cornelius-Roth_Tannlege_143-Sandnes_web.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Oris Dental</g:brand>
+      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
+      <g:price>1690.00 NOK</g:price>
+      <appointment_date>4. januar</appointment_date>
+      <appointment_time>08:40</appointment_time>
+      <appointment_weekday>Mandag</appointment_weekday>
+      <appointment_weekday_date>Mandag 4. januar</appointment_weekday_date>
+      <appointment_duration_minutes>45</appointment_duration_minutes>
+      <time_from_iso>2027-01-04T07:40:00Z</time_from_iso>
+      <clinician_name>Richard Cornelius Roth</clinician_name>
+      <clinician_title>Tannlege</clinician_title>
+      <clinician_id>39929</clinician_id>
+      <clinic_name>Oris Dental Sandnes</clinic_name>
+      <clinic_address>Langgata 3 (Øglændkvartalet)</clinic_address>
+      <clinic_city>Sandnes</clinic_city>
+      <clinic_zip/>
+      <clinic_phone>51 66 17 30</clinic_phone>
+      <clinic_region>Rogaland</clinic_region>
+      <latitude>58.851322</latitude>
+      <longitude>5.739029</longitude>
+      <geo_radius_value>5000</geo_radius_value>
+      <geo_radius_unit>km</geo_radius_unit>
+      <geo_coordinates>58.851322,5.739029</geo_coordinates>
+      <product_category>Generell tannlegebehandling, Tannundersøkelse, Hull i tennene (karies), Min tannhelsestatus, Tannpleie, Tannfylling, Rotfylling, Trekke tann, Bedøvelse hos tannlegen, Tannrens, Estetisk og funksjonell behandling, Tannrens med Airflow, Tannbleking hos tannlege, Tannkrone, Tannbro, Skallfasetter, Kompleks behandling, Oralkirurgi, Tannkjøttbetennelse: periodontitt og gingivitt, Gebiss (tannprotese), Snorking og snorkeskinne, Bittskinne – hjelp ved tanngnissing, tannpressing og kjeveplager, Bitt og tannstilling, Tannregulering, Usynlig tannregulering</product_category>
+      <g:custom_label_0>Sandnes</g:custom_label_0>
+      <g:custom_label_1>Rogaland</g:custom_label_1>
+      <g:custom_label_4/>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T10:00:00+00:00</g:expiration_date>
@@ -1523,7 +1903,7 @@
       <g:custom_label_0>Sarpsborg</g:custom_label_0>
       <g:custom_label_1>Østfold</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T10:10:00+00:00</g:expiration_date>
@@ -1561,7 +1941,45 @@
       <g:custom_label_0>Trondheim</g:custom_label_0>
       <g:custom_label_1>Trøndelag</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
+    </item>
+    <item>
+      <g:expiration_date>2027-01-04T13:30:00+00:00</g:expiration_date>
+      <g:id>oris-ski-12294</g:id>
+      <g:title>Ledig time – Oris Dental Ski – 4. januar kl. 13:30</g:title>
+      <g:description>Book time hos Møyfrid Langen Enstad (Tannlege) ved Oris Dental Ski. Første ledige time: 4. januar kl. 13:30. Varighet: 45 min.</g:description>
+      <g:link>https://orisdental.no/klinikker/ski</g:link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Moyfrid-Langen-Enstad-dentist.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Oris Dental</g:brand>
+      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
+      <g:price>1650.00 NOK</g:price>
+      <appointment_date>4. januar</appointment_date>
+      <appointment_time>13:30</appointment_time>
+      <appointment_weekday>Mandag</appointment_weekday>
+      <appointment_weekday_date>Mandag 4. januar</appointment_weekday_date>
+      <appointment_duration_minutes>45</appointment_duration_minutes>
+      <time_from_iso>2027-01-04T12:30:00Z</time_from_iso>
+      <clinician_name>Møyfrid Langen Enstad</clinician_name>
+      <clinician_title>Tannlege</clinician_title>
+      <clinician_id>12294</clinician_id>
+      <clinic_name>Oris Dental Ski</clinic_name>
+      <clinic_address>Sentrumveien 4</clinic_address>
+      <clinic_city>Ski</clinic_city>
+      <clinic_zip/>
+      <clinic_phone>64 87 41 20</clinic_phone>
+      <clinic_region>Akershus</clinic_region>
+      <latitude>59.718834</latitude>
+      <longitude>10.838774</longitude>
+      <geo_radius_value>5000</geo_radius_value>
+      <geo_radius_unit>km</geo_radius_unit>
+      <geo_coordinates>59.718834,10.838774</geo_coordinates>
+      <product_category>Generell tannlegebehandling, Tannundersøkelse, Hull i tennene (karies), Min tannhelsestatus, Tannpleie, Tannfylling, Rotfylling, Trekke tann, Bedøvelse hos tannlegen, Tannrens, Estetisk og funksjonell behandling, Tannrens med Airflow, Tannbleking hos tannlege, Tannkrone, Tannbro, Skallfasetter, Kompleks behandling, Gebiss (tannprotese)</product_category>
+      <g:custom_label_0>Ski</g:custom_label_0>
+      <g:custom_label_1>Akershus</g:custom_label_1>
+      <g:custom_label_4/>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-28T09:30:00+00:00</g:expiration_date>
@@ -1599,7 +2017,7 @@
       <g:custom_label_0>Oslo</g:custom_label_0>
       <g:custom_label_1>Oslo</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T09:30:00+00:00</g:expiration_date>
@@ -1637,7 +2055,45 @@
       <g:custom_label_0>Slemmestad</g:custom_label_0>
       <g:custom_label_1>Akershus</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
+    </item>
+    <item>
+      <g:expiration_date>2027-01-04T09:30:00+00:00</g:expiration_date>
+      <g:id>oris-sortland-12310</g:id>
+      <g:title>Ledig time – Oris Dental Sortland – 4. januar kl. 09:30</g:title>
+      <g:description>Book time hos Hannah Olsen (Tannlege) ved Oris Dental Sortland. Første ledige time: 4. januar kl. 09:30. Varighet: 60 min.</g:description>
+      <g:link>https://orisdental.no/klinikker/sortland</g:link>
+      <g:image_link>https://marops-ops.github.io/oris-feed/fallback.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Oris Dental</g:brand>
+      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
+      <g:price>1840.00 NOK</g:price>
+      <appointment_date>4. januar</appointment_date>
+      <appointment_time>09:30</appointment_time>
+      <appointment_weekday>Mandag</appointment_weekday>
+      <appointment_weekday_date>Mandag 4. januar</appointment_weekday_date>
+      <appointment_duration_minutes>60</appointment_duration_minutes>
+      <time_from_iso>2027-01-04T08:30:00Z</time_from_iso>
+      <clinician_name>Hannah Olsen</clinician_name>
+      <clinician_title>Tannlege</clinician_title>
+      <clinician_id>12310</clinician_id>
+      <clinic_name>Oris Dental Sortland</clinic_name>
+      <clinic_address>Torggata 19</clinic_address>
+      <clinic_city>Sortland</clinic_city>
+      <clinic_zip/>
+      <clinic_phone>76 12 64 02</clinic_phone>
+      <clinic_region>Nordland</clinic_region>
+      <latitude>68.692008</latitude>
+      <longitude>15.412812</longitude>
+      <geo_radius_value>30000</geo_radius_value>
+      <geo_radius_unit>km</geo_radius_unit>
+      <geo_coordinates>68.692008,15.412812</geo_coordinates>
+      <product_category>Generell tannlegebehandling, Tannundersøkelse, Min tannhelsestatus, Tannfylling, Rotfylling, Bedøvelse hos tannlegen, Tannlegeskrekk (Odontofobi), Tannrens, Estetisk og funksjonell behandling, Tannrens med Airflow, Tannbleking hos tannlege, Tannkrone, Tannbro, Kompleks behandling, Oralkirurgi, Tannkjøttbetennelse: periodontitt og gingivitt, Tannimplantat</product_category>
+      <g:custom_label_0>Sortland</g:custom_label_0>
+      <g:custom_label_1>Nordland</g:custom_label_1>
+      <g:custom_label_4/>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T08:15:00+00:00</g:expiration_date>
@@ -1675,7 +2131,7 @@
       <g:custom_label_0>Arendal</g:custom_label_0>
       <g:custom_label_1>Agder</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T09:00:00+00:00</g:expiration_date>
@@ -1713,7 +2169,7 @@
       <g:custom_label_0>Stord</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-30T08:00:00+00:00</g:expiration_date>
@@ -1751,7 +2207,7 @@
       <g:custom_label_0>Stord</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T10:45:00+00:00</g:expiration_date>
@@ -1789,7 +2245,45 @@
       <g:custom_label_0>Søgne</g:custom_label_0>
       <g:custom_label_1>Agder</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
+    </item>
+    <item>
+      <g:expiration_date>2027-01-04T13:30:00+00:00</g:expiration_date>
+      <g:id>oris-tarnplassen-7488</g:id>
+      <g:title>Ledig time – Oris Dental Tårnplassen – 4. januar kl. 13:30</g:title>
+      <g:description>Book time hos Vibeke Nøst Henriksen (Tannlege) ved Oris Dental Tårnplassen. Første ledige time: 4. januar kl. 13:30. Varighet: 45 min.</g:description>
+      <g:link>https://orisdental.no/klinikker/tarnplassen</g:link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Vibeke-Nost-Henriksen-tannlege-vibekenh%40yahoo.no-11.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Oris Dental</g:brand>
+      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
+      <g:price>1785.00 NOK</g:price>
+      <appointment_date>4. januar</appointment_date>
+      <appointment_time>13:30</appointment_time>
+      <appointment_weekday>Mandag</appointment_weekday>
+      <appointment_weekday_date>Mandag 4. januar</appointment_weekday_date>
+      <appointment_duration_minutes>45</appointment_duration_minutes>
+      <time_from_iso>2027-01-04T12:30:00Z</time_from_iso>
+      <clinician_name>Vibeke Nøst Henriksen</clinician_name>
+      <clinician_title>Tannlege</clinician_title>
+      <clinician_id>7488</clinician_id>
+      <clinic_name>Oris Dental Tårnplassen</clinic_name>
+      <clinic_address>Valkendorfsgaten 5</clinic_address>
+      <clinic_city>Bergen</clinic_city>
+      <clinic_zip/>
+      <clinic_phone>55 23 61 50</clinic_phone>
+      <clinic_region>Vestland</clinic_region>
+      <latitude>60.394134</latitude>
+      <longitude>5.321012</longitude>
+      <geo_radius_value>5000</geo_radius_value>
+      <geo_radius_unit>km</geo_radius_unit>
+      <geo_coordinates>60.394134,5.321012</geo_coordinates>
+      <product_category>Generell tannlegebehandling, Tannundersøkelse, Hull i tennene (karies), Min tannhelsestatus, Tannpleie, Tannfylling, Rotfylling, Bedøvelse hos tannlegen, Tannrens, Estetisk og funksjonell behandling, Tannrens med Airflow, Tannbleking hos tannlege, Tannbro, Skallfasetter, Kompleks behandling, Oralkirurgi, Tannkjøttbetennelse: periodontitt og gingivitt, Tannimplantat, Tilbaketrukket tannkjøtt (retraksjonskirurgi), Gebiss (tannprotese)</product_category>
+      <g:custom_label_0>Bergen</g:custom_label_0>
+      <g:custom_label_1>Vestland</g:custom_label_1>
+      <g:custom_label_4/>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T12:30:00+00:00</g:expiration_date>
@@ -1827,7 +2321,45 @@
       <g:custom_label_0>Tønsberg</g:custom_label_0>
       <g:custom_label_1>Vestfold</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
+    </item>
+    <item>
+      <g:expiration_date>2027-01-04T11:30:00+00:00</g:expiration_date>
+      <g:id>oris-vestkanten-1</g:id>
+      <g:title>Ledig time – Oris Dental Vestkanten – 4. januar kl. 11:30</g:title>
+      <g:description>Book time hos Gunnar Moland (Tannlege) ved Oris Dental Vestkanten. Første ledige time: 4. januar kl. 11:30. Varighet: 30 min.</g:description>
+      <g:link>https://orisdental.no/klinikker/vestkanten</g:link>
+      <g:image_link>https://odnowwwproduction.blob.core.windows.net/app/uploads/Gunnar-Moland-tannlege-gunnar.moland%40orisdental-4.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Oris Dental</g:brand>
+      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
+      <g:price>1720.00 NOK</g:price>
+      <appointment_date>4. januar</appointment_date>
+      <appointment_time>11:30</appointment_time>
+      <appointment_weekday>Mandag</appointment_weekday>
+      <appointment_weekday_date>Mandag 4. januar</appointment_weekday_date>
+      <appointment_duration_minutes>30</appointment_duration_minutes>
+      <time_from_iso>2027-01-04T10:30:00Z</time_from_iso>
+      <clinician_name>Gunnar Moland</clinician_name>
+      <clinician_title>Tannlege</clinician_title>
+      <clinician_id>1</clinician_id>
+      <clinic_name>Oris Dental Vestkanten</clinic_name>
+      <clinic_address>Lyderhornsveien 353</clinic_address>
+      <clinic_city>Loddefjord</clinic_city>
+      <clinic_zip/>
+      <clinic_phone>55 50 10 00</clinic_phone>
+      <clinic_region>Vestland</clinic_region>
+      <latitude>60.36323</latitude>
+      <longitude>5.235344</longitude>
+      <geo_radius_value>5000</geo_radius_value>
+      <geo_radius_unit>km</geo_radius_unit>
+      <geo_coordinates>60.36323,5.235344</geo_coordinates>
+      <product_category>Generell tannlegebehandling, Tannundersøkelse, Hull i tennene (karies), Min tannhelsestatus, Tannpleie, Tannfylling, Rotfylling, Trekke tann, Bedøvelse hos tannlegen, Tannrens, Estetisk og funksjonell behandling, Tannrens med Airflow, Tannbleking hos tannlege, Tannkrone, Tannbro, Skallfasetter, Kompleks behandling, Tannkjøttbetennelse: periodontitt og gingivitt, Gebiss (tannprotese), Snorking og snorkeskinne, Bittskinne – hjelp ved tanngnissing, tannpressing og kjeveplager</product_category>
+      <g:custom_label_0>Loddefjord</g:custom_label_0>
+      <g:custom_label_1>Vestland</g:custom_label_1>
+      <g:custom_label_4>akutt</g:custom_label_4>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T13:45:00+00:00</g:expiration_date>
@@ -1865,7 +2397,7 @@
       <g:custom_label_0>Kristiansand</g:custom_label_0>
       <g:custom_label_1>Agder</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T09:45:00+00:00</g:expiration_date>
@@ -1903,7 +2435,45 @@
       <g:custom_label_0>​1339Vøyenenga</g:custom_label_0>
       <g:custom_label_1>Akershus</g:custom_label_1>
       <g:custom_label_4>akutt</g:custom_label_4>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
+    </item>
+    <item>
+      <g:expiration_date>2027-01-04T09:15:00+00:00</g:expiration_date>
+      <g:id>oris-al-11167</g:id>
+      <g:title>Ledig time – Oris Dental Ål – 4. januar kl. 09:15</g:title>
+      <g:description>Book time hos Khafia Shahid (Tannlege) ved Oris Dental Ål. Første ledige time: 4. januar kl. 09:15. Varighet: 45 min.</g:description>
+      <g:link>https://orisdental.no/klinikker/al</g:link>
+      <g:image_link>https://marops-ops.github.io/oris-feed/fallback.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Oris Dental</g:brand>
+      <g:google_product_category>Health &amp;amp; Beauty</g:google_product_category>
+      <g:price>1820.00 NOK</g:price>
+      <appointment_date>4. januar</appointment_date>
+      <appointment_time>09:15</appointment_time>
+      <appointment_weekday>Mandag</appointment_weekday>
+      <appointment_weekday_date>Mandag 4. januar</appointment_weekday_date>
+      <appointment_duration_minutes>45</appointment_duration_minutes>
+      <time_from_iso>2027-01-04T08:15:00Z</time_from_iso>
+      <clinician_name>Khafia Shahid</clinician_name>
+      <clinician_title>Tannlege</clinician_title>
+      <clinician_id>11167</clinician_id>
+      <clinic_name>Oris Dental Ål</clinic_name>
+      <clinic_address>Myren 20B</clinic_address>
+      <clinic_city>Ål</clinic_city>
+      <clinic_zip/>
+      <clinic_phone>32 08 10 64</clinic_phone>
+      <clinic_region>Buskerud</clinic_region>
+      <latitude>60.630983</latitude>
+      <longitude>8.563742</longitude>
+      <geo_radius_value>40000</geo_radius_value>
+      <geo_radius_unit>km</geo_radius_unit>
+      <geo_coordinates>60.630983,8.563742</geo_coordinates>
+      <product_category/>
+      <g:custom_label_0>Ål</g:custom_label_0>
+      <g:custom_label_1>Buskerud</g:custom_label_1>
+      <g:custom_label_4/>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
     <item>
       <g:expiration_date>2026-12-22T14:15:00+00:00</g:expiration_date>
@@ -1941,7 +2511,7 @@
       <g:custom_label_0>Indre Arna</g:custom_label_0>
       <g:custom_label_1>Vestland</g:custom_label_1>
       <g:custom_label_4/>
-      <feed_generated_at>2026-12-22T01:03:54+0100</feed_generated_at>
+      <feed_generated_at>2026-12-22T01:35:23+0100</feed_generated_at>
     </item>
   </channel>
 </rss>
