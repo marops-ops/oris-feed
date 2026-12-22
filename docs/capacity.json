@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:35:16.836424+01:00",
+ "generated_at": "2026-12-22T17:06:18.040626+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -270,8 +270,8 @@
    "region": "Trøndelag",
    "city": "Orkanger",
    "slug": "orkanger",
-   "free_slots": 81,
-   "free_hours": 40.5,
+   "free_slots": 80,
+   "free_hours": 40.0,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -282,8 +282,8 @@
     },
     {
      "date": "2026-12-23",
-     "free_slots": 22,
-     "free_hours": 11.0
+     "free_slots": 21,
+     "free_hours": 10.5
     },
     {
      "date": "2026-12-24",
@@ -1302,8 +1302,8 @@
    "region": "Vestland",
    "city": "Bergen",
    "slug": "strandgaten",
-   "free_slots": 21,
-   "free_hours": 15.8,
+   "free_slots": 20,
+   "free_hours": 15.0,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -1314,8 +1314,8 @@
     },
     {
      "date": "2026-12-23",
-     "free_slots": 1,
-     "free_hours": 0.8
+     "free_slots": 0,
+     "free_hours": 0.0
     },
     {
      "date": "2026-12-24",
