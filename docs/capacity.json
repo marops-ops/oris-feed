@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:07:07.859363+01:00",
+ "generated_at": "2026-12-22T18:37:59.278759+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -13,8 +13,8 @@
    "region": "Vestland",
    "city": "Ulset",
    "slug": "arken-asane",
-   "free_slots": 151,
-   "free_hours": 75.5,
+   "free_slots": 149,
+   "free_hours": 74.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -25,8 +25,8 @@
     },
     {
      "date": "2026-12-23",
-     "free_slots": 16,
-     "free_hours": 8.0
+     "free_slots": 14,
+     "free_hours": 7.0
     },
     {
      "date": "2026-12-24",
@@ -180,6 +180,92 @@
    ]
   },
   {
+   "name": "Orkanger",
+   "region": "Trøndelag",
+   "city": "Orkanger",
+   "slug": "orkanger",
+   "free_slots": 99,
+   "free_hours": 49.5,
+   "signal": "LAVT",
+   "service_used": "Undersøkelse -fast pasient",
+   "daily": [
+    {
+     "date": "2026-12-22",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-23",
+     "free_slots": 25,
+     "free_hours": 12.5
+    },
+    {
+     "date": "2026-12-24",
+     "free_slots": 6,
+     "free_hours": 3.0
+    },
+    {
+     "date": "2026-12-25",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-27",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-28",
+     "free_slots": 17,
+     "free_hours": 8.5
+    },
+    {
+     "date": "2026-12-29",
+     "free_slots": 23,
+     "free_hours": 11.5
+    },
+    {
+     "date": "2026-12-30",
+     "free_slots": 18,
+     "free_hours": 9.0
+    },
+    {
+     "date": "2026-12-31",
+     "free_slots": 6,
+     "free_hours": 3.0
+    },
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 4,
+     "free_hours": 2.0
+    }
+   ]
+  },
+  {
    "name": "Madla",
    "region": "Rogaland",
    "city": "Hafrsfjord",
@@ -262,92 +348,6 @@
      "date": "2027-01-04",
      "free_slots": 9,
      "free_hours": 4.5
-    }
-   ]
-  },
-  {
-   "name": "Orkanger",
-   "region": "Trøndelag",
-   "city": "Orkanger",
-   "slug": "orkanger",
-   "free_slots": 80,
-   "free_hours": 40.0,
-   "signal": "LAVT",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2026-12-22",
-     "free_slots": 1,
-     "free_hours": 0.5
-    },
-    {
-     "date": "2026-12-23",
-     "free_slots": 21,
-     "free_hours": 10.5
-    },
-    {
-     "date": "2026-12-24",
-     "free_slots": 4,
-     "free_hours": 2.0
-    },
-    {
-     "date": "2026-12-25",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-27",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-28",
-     "free_slots": 15,
-     "free_hours": 7.5
-    },
-    {
-     "date": "2026-12-29",
-     "free_slots": 20,
-     "free_hours": 10.0
-    },
-    {
-     "date": "2026-12-30",
-     "free_slots": 15,
-     "free_hours": 7.5
-    },
-    {
-     "date": "2026-12-31",
-     "free_slots": 4,
-     "free_hours": 2.0
-    },
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 0,
-     "free_hours": 0.0
     }
    ]
   },
@@ -1130,8 +1130,8 @@
    "region": "Oslo",
    "city": "Oslo",
    "slug": "bryn",
-   "free_slots": 35,
-   "free_hours": 17.5,
+   "free_slots": 34,
+   "free_hours": 17.0,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -1142,8 +1142,8 @@
     },
     {
      "date": "2026-12-23",
-     "free_slots": 1,
-     "free_hours": 0.5
+     "free_slots": 0,
+     "free_hours": 0.0
     },
     {
      "date": "2026-12-24",
