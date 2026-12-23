@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T05:36:33.276492+01:00",
+ "generated_at": "2026-12-23T06:07:45.113007+01:00",
  "days_analyzed": 14,
- "total_clinics": 74,
+ "total_clinics": 75,
  "summary": {
   "lavt_count": 10,
   "middels_count": 19,
-  "hoyt_count": 45
+  "hoyt_count": 46
  },
  "clinics": [
   {
@@ -4734,6 +4734,92 @@
      "date": "2027-01-05",
      "free_slots": 0,
      "free_hours": 0.0
+    }
+   ]
+  },
+  {
+   "name": "Nerstranda",
+   "region": "Troms",
+   "city": "Tromsø",
+   "slug": "nerstranda",
+   "free_slots": 2,
+   "free_hours": 1.3,
+   "signal": "HØYT",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2026-12-23",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-24",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-27",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-28",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-29",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-30",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-31",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 1,
+     "free_hours": 0.7
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 1,
+     "free_hours": 0.7
     }
    ]
   },
