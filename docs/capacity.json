@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:29:14.998894+01:00",
+ "generated_at": "2026-12-24T00:58:57.757751+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -1732,8 +1732,8 @@
    "region": "Oslo",
    "city": "Oslo",
    "slug": "rommen",
-   "free_slots": 21,
-   "free_hours": 14.0,
+   "free_slots": 20,
+   "free_hours": 13.3,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -1766,8 +1766,8 @@
     },
     {
      "date": "2026-12-29",
-     "free_slots": 6,
-     "free_hours": 4.0
+     "free_slots": 5,
+     "free_hours": 3.3
     },
     {
      "date": "2026-12-30",
