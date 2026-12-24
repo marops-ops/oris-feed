@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:30:18.762281+01:00",
+ "generated_at": "2026-12-24T02:01:02.651893+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -1384,92 +1384,6 @@
    ]
   },
   {
-   "name": "Løkkeveien",
-   "region": "Rogaland",
-   "city": "Stavanger",
-   "slug": "lokkeveien",
-   "free_slots": 28,
-   "free_hours": 18.7,
-   "signal": "MIDDELS",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2026-12-24",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-25",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-27",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-28",
-     "free_slots": 10,
-     "free_hours": 6.7
-    },
-    {
-     "date": "2026-12-29",
-     "free_slots": 5,
-     "free_hours": 3.3
-    },
-    {
-     "date": "2026-12-30",
-     "free_slots": 4,
-     "free_hours": 2.7
-    },
-    {
-     "date": "2026-12-31",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 4,
-     "free_hours": 2.7
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 3,
-     "free_hours": 2.0
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 2,
-     "free_hours": 1.3
-    }
-   ]
-  },
-  {
    "name": "Tønsberg",
    "region": "Vestfold",
    "city": "Tønsberg",
@@ -1552,6 +1466,92 @@
      "date": "2027-01-06",
      "free_slots": 2,
      "free_hours": 1.3
+    }
+   ]
+  },
+  {
+   "name": "Løkkeveien",
+   "region": "Rogaland",
+   "city": "Stavanger",
+   "slug": "lokkeveien",
+   "free_slots": 25,
+   "free_hours": 16.7,
+   "signal": "MIDDELS",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2026-12-24",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-27",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-28",
+     "free_slots": 10,
+     "free_hours": 6.7
+    },
+    {
+     "date": "2026-12-29",
+     "free_slots": 5,
+     "free_hours": 3.3
+    },
+    {
+     "date": "2026-12-30",
+     "free_slots": 4,
+     "free_hours": 2.7
+    },
+    {
+     "date": "2026-12-31",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 3,
+     "free_hours": 2.0
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 2,
+     "free_hours": 1.3
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 1,
+     "free_hours": 0.7
     }
    ]
   },
