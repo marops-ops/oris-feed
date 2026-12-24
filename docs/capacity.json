@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:43:13.731085+01:00",
+ "generated_at": "2026-12-24T17:14:16.666576+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -98,8 +98,8 @@
    "region": "Agder",
    "city": "Kristiansand",
    "slug": "kristiansand",
-   "free_slots": 88,
-   "free_hours": 58.7,
+   "free_slots": 84,
+   "free_hours": 56.0,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -127,13 +127,13 @@
     },
     {
      "date": "2026-12-28",
-     "free_slots": 11,
-     "free_hours": 7.3
+     "free_slots": 10,
+     "free_hours": 6.7
     },
     {
      "date": "2026-12-29",
-     "free_slots": 17,
-     "free_hours": 11.3
+     "free_slots": 14,
+     "free_hours": 9.3
     },
     {
      "date": "2026-12-30",
