@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T03:35:04.941104+01:00",
+ "generated_at": "2026-12-24T04:06:43.614553+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -1130,8 +1130,8 @@
    "region": "Nordland",
    "city": "Bodø",
    "slug": "bodo",
-   "free_slots": 28,
-   "free_hours": 21.0,
+   "free_slots": 29,
+   "free_hours": 21.8,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -1196,8 +1196,8 @@
     },
     {
      "date": "2027-01-04",
-     "free_slots": 5,
-     "free_hours": 3.8
+     "free_slots": 6,
+     "free_hours": 4.5
     },
     {
      "date": "2027-01-05",
