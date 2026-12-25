@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:28:30.617117+01:00",
+ "generated_at": "2026-12-25T23:58:59.241995+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -90,6 +90,92 @@
      "date": "2027-01-07",
      "free_slots": 20,
      "free_hours": 10.0
+    }
+   ]
+  },
+  {
+   "name": "Kristiansand",
+   "region": "Agder",
+   "city": "Kristiansand",
+   "slug": "kristiansand",
+   "free_slots": 91,
+   "free_hours": 60.7,
+   "signal": "LAVT",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2026-12-25",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-27",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-28",
+     "free_slots": 10,
+     "free_hours": 6.7
+    },
+    {
+     "date": "2026-12-29",
+     "free_slots": 14,
+     "free_hours": 9.3
+    },
+    {
+     "date": "2026-12-30",
+     "free_slots": 13,
+     "free_hours": 8.7
+    },
+    {
+     "date": "2026-12-31",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 15,
+     "free_hours": 10.0
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 13,
+     "free_hours": 8.7
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 12,
+     "free_hours": 8.0
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 14,
+     "free_hours": 9.3
     }
    ]
   },
@@ -262,92 +348,6 @@
      "date": "2027-01-07",
      "free_slots": 21,
      "free_hours": 10.5
-    }
-   ]
-  },
-  {
-   "name": "Kristiansand",
-   "region": "Agder",
-   "city": "Kristiansand",
-   "slug": "kristiansand",
-   "free_slots": 80,
-   "free_hours": 53.3,
-   "signal": "LAVT",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2026-12-25",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-27",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-28",
-     "free_slots": 10,
-     "free_hours": 6.7
-    },
-    {
-     "date": "2026-12-29",
-     "free_slots": 14,
-     "free_hours": 9.3
-    },
-    {
-     "date": "2026-12-30",
-     "free_slots": 13,
-     "free_hours": 8.7
-    },
-    {
-     "date": "2026-12-31",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 12,
-     "free_hours": 8.0
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 10,
-     "free_hours": 6.7
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 9,
-     "free_hours": 6.0
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 12,
-     "free_hours": 8.0
     }
    ]
   },
@@ -3792,92 +3792,6 @@
    ]
   },
   {
-   "name": "Fredrikstad",
-   "region": "Østfold",
-   "city": "Kråkerøy",
-   "slug": "fredrikstad",
-   "free_slots": 9,
-   "free_hours": 4.5,
-   "signal": "HØYT",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2026-12-25",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-27",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-28",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-29",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-30",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-31",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 8,
-     "free_hours": 4.0
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 1,
-     "free_hours": 0.5
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 0,
-     "free_hours": 0.0
-    }
-   ]
-  },
-  {
    "name": "Tårnplassen",
    "region": "Vestland",
    "city": "Bergen",
@@ -3960,6 +3874,92 @@
      "date": "2027-01-07",
      "free_slots": 3,
      "free_hours": 2.2
+    }
+   ]
+  },
+  {
+   "name": "Fredrikstad",
+   "region": "Østfold",
+   "city": "Kråkerøy",
+   "slug": "fredrikstad",
+   "free_slots": 8,
+   "free_hours": 4.0,
+   "signal": "HØYT",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2026-12-25",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-27",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-28",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-29",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-30",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-31",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 8,
+     "free_hours": 4.0
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 0,
+     "free_hours": 0.0
     }
    ]
   },
