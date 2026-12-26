@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T23:50:28.607207+01:00",
+ "generated_at": "2026-12-27T00:20:32.173328+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -13,17 +13,11 @@
    "region": "Agder",
    "city": "Kristiansand",
    "slug": "kristiansand",
-   "free_slots": 164,
-   "free_hours": 109.3,
+   "free_slots": 163,
+   "free_hours": 108.7,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -37,8 +31,8 @@
     },
     {
      "date": "2026-12-29",
-     "free_slots": 30,
-     "free_hours": 20.0
+     "free_slots": 29,
+     "free_hours": 19.3
     },
     {
      "date": "2026-12-30",
@@ -91,6 +85,12 @@
      "date": "2027-01-08",
      "free_slots": 13,
      "free_hours": 8.7
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -104,12 +104,6 @@
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -177,6 +171,12 @@
      "date": "2027-01-08",
      "free_slots": 15,
      "free_hours": 7.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -185,17 +185,11 @@
    "region": "Trøndelag",
    "city": "Trondheim",
    "slug": "leutenhaven",
-   "free_slots": 132,
-   "free_hours": 66.0,
+   "free_slots": 131,
+   "free_hours": 65.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -241,8 +235,8 @@
     },
     {
      "date": "2027-01-04",
-     "free_slots": 25,
-     "free_hours": 12.5
+     "free_slots": 24,
+     "free_hours": 12.0
     },
     {
      "date": "2027-01-05",
@@ -263,6 +257,12 @@
      "date": "2027-01-08",
      "free_slots": 18,
      "free_hours": 9.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -276,12 +276,6 @@
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -349,6 +343,12 @@
      "date": "2027-01-08",
      "free_slots": 22,
      "free_hours": 11.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -362,12 +362,6 @@
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -435,6 +429,12 @@
      "date": "2027-01-08",
      "free_slots": 16,
      "free_hours": 8.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -448,12 +448,6 @@
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -521,6 +515,12 @@
      "date": "2027-01-08",
      "free_slots": 6,
      "free_hours": 4.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -534,12 +534,6 @@
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -607,6 +601,12 @@
      "date": "2027-01-08",
      "free_slots": 11,
      "free_hours": 5.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -620,12 +620,6 @@
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -693,6 +687,12 @@
      "date": "2027-01-08",
      "free_slots": 21,
      "free_hours": 10.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -706,12 +706,6 @@
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -779,6 +773,12 @@
      "date": "2027-01-08",
      "free_slots": 13,
      "free_hours": 6.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -792,12 +792,6 @@
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -865,6 +859,12 @@
      "date": "2027-01-08",
      "free_slots": 6,
      "free_hours": 3.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -878,12 +878,6 @@
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -951,6 +945,12 @@
      "date": "2027-01-08",
      "free_slots": 7,
      "free_hours": 3.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -964,12 +964,6 @@
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -1037,6 +1031,12 @@
      "date": "2027-01-08",
      "free_slots": 2,
      "free_hours": 1.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -1050,12 +1050,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -1123,6 +1117,12 @@
      "date": "2027-01-08",
      "free_slots": 5,
      "free_hours": 3.8
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -1136,12 +1136,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -1209,6 +1203,12 @@
      "date": "2027-01-08",
      "free_slots": 4,
      "free_hours": 3.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -1222,12 +1222,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -1295,6 +1289,12 @@
      "date": "2027-01-08",
      "free_slots": 7,
      "free_hours": 4.7
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -1308,12 +1308,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -1381,6 +1375,12 @@
      "date": "2027-01-08",
      "free_slots": 14,
      "free_hours": 7.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -1394,12 +1394,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -1467,6 +1461,12 @@
      "date": "2027-01-08",
      "free_slots": 7,
      "free_hours": 3.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -1480,12 +1480,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -1553,6 +1547,12 @@
      "date": "2027-01-08",
      "free_slots": 5,
      "free_hours": 3.3
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -1566,12 +1566,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -1639,6 +1633,12 @@
      "date": "2027-01-08",
      "free_slots": 2,
      "free_hours": 1.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -1652,12 +1652,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -1725,6 +1719,12 @@
      "date": "2027-01-08",
      "free_slots": 8,
      "free_hours": 6.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -1738,12 +1738,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -1811,6 +1805,12 @@
      "date": "2027-01-08",
      "free_slots": 4,
      "free_hours": 3.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -1824,12 +1824,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -1897,6 +1891,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -1910,12 +1910,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -1983,6 +1977,12 @@
      "date": "2027-01-08",
      "free_slots": 11,
      "free_hours": 5.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -1996,12 +1996,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -2069,6 +2063,12 @@
      "date": "2027-01-08",
      "free_slots": 9,
      "free_hours": 4.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -2082,12 +2082,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -2155,6 +2149,12 @@
      "date": "2027-01-08",
      "free_slots": 2,
      "free_hours": 1.3
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -2168,12 +2168,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -2241,6 +2235,12 @@
      "date": "2027-01-08",
      "free_slots": 1,
      "free_hours": 0.8
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -2254,12 +2254,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -2327,6 +2321,12 @@
      "date": "2027-01-08",
      "free_slots": 2,
      "free_hours": 1.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -2340,12 +2340,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -2413,92 +2407,12 @@
      "date": "2027-01-08",
      "free_slots": 11,
      "free_hours": 5.5
-    }
-   ]
-  },
-  {
-   "name": "Sirkus Shopping",
-   "region": "Trøndelag",
-   "city": "Trondheim",
-   "slug": "sirkus-shopping",
-   "free_slots": 29,
-   "free_hours": 14.5,
-   "signal": "MIDDELS",
-   "service_used": "Undersøkelse -fast pasient",
-   "daily": [
+    },
     {
-     "date": "2026-12-26",
+     "date": "2027-01-09",
      "free_slots": 0,
      "free_hours": 0.0,
      "closed": true
-    },
-    {
-     "date": "2026-12-27",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-28",
-     "free_slots": 6,
-     "free_hours": 3.0
-    },
-    {
-     "date": "2026-12-29",
-     "free_slots": 4,
-     "free_hours": 2.0
-    },
-    {
-     "date": "2026-12-30",
-     "free_slots": 4,
-     "free_hours": 2.0
-    },
-    {
-     "date": "2026-12-31",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 2,
-     "free_hours": 1.0
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 1,
-     "free_hours": 0.5
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 2,
-     "free_hours": 1.0
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 5,
-     "free_hours": 2.5
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 5,
-     "free_hours": 2.5
     }
    ]
   },
@@ -2512,12 +2426,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -2585,6 +2493,98 @@
      "date": "2027-01-08",
      "free_slots": 6,
      "free_hours": 3.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    }
+   ]
+  },
+  {
+   "name": "Sirkus Shopping",
+   "region": "Trøndelag",
+   "city": "Trondheim",
+   "slug": "sirkus-shopping",
+   "free_slots": 28,
+   "free_hours": 14.0,
+   "signal": "MIDDELS",
+   "service_used": "Undersøkelse -fast pasient",
+   "daily": [
+    {
+     "date": "2026-12-27",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-28",
+     "free_slots": 5,
+     "free_hours": 2.5
+    },
+    {
+     "date": "2026-12-29",
+     "free_slots": 4,
+     "free_hours": 2.0
+    },
+    {
+     "date": "2026-12-30",
+     "free_slots": 4,
+     "free_hours": 2.0
+    },
+    {
+     "date": "2026-12-31",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 2,
+     "free_hours": 1.0
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 1,
+     "free_hours": 0.5
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 2,
+     "free_hours": 1.0
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 5,
+     "free_hours": 2.5
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 5,
+     "free_hours": 2.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -2598,12 +2598,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -2671,6 +2665,12 @@
      "date": "2027-01-08",
      "free_slots": 5,
      "free_hours": 2.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -2684,12 +2684,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -2757,6 +2751,12 @@
      "date": "2027-01-08",
      "free_slots": 1,
      "free_hours": 0.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -2770,12 +2770,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -2843,6 +2837,12 @@
      "date": "2027-01-08",
      "free_slots": 3,
      "free_hours": 2.2
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -2856,12 +2856,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -2929,6 +2923,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -2942,12 +2942,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -3015,6 +3009,12 @@
      "date": "2027-01-08",
      "free_slots": 1,
      "free_hours": 0.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -3028,12 +3028,6 @@
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -3101,6 +3095,12 @@
      "date": "2027-01-08",
      "free_slots": 11,
      "free_hours": 5.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -3114,12 +3114,6 @@
    "signal": "HØYT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -3187,6 +3181,12 @@
      "date": "2027-01-08",
      "free_slots": 3,
      "free_hours": 2.2
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -3200,12 +3200,6 @@
    "signal": "HØYT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -3273,6 +3267,12 @@
      "date": "2027-01-08",
      "free_slots": 5,
      "free_hours": 2.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -3286,12 +3286,6 @@
    "signal": "HØYT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -3359,6 +3353,12 @@
      "date": "2027-01-08",
      "free_slots": 1,
      "free_hours": 0.7
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -3373,12 +3373,6 @@
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -3445,6 +3439,12 @@
      "date": "2027-01-08",
      "free_slots": 4,
      "free_hours": 3.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -3459,12 +3459,6 @@
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -3531,6 +3525,12 @@
      "date": "2027-01-08",
      "free_slots": 3,
      "free_hours": 2.2
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -3545,12 +3545,6 @@
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -3617,6 +3611,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -3631,12 +3631,6 @@
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -3703,6 +3697,12 @@
      "date": "2027-01-08",
      "free_slots": 5,
      "free_hours": 2.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -3717,12 +3717,6 @@
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -3789,6 +3783,12 @@
      "date": "2027-01-08",
      "free_slots": 4,
      "free_hours": 2.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -3803,12 +3803,6 @@
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -3875,6 +3869,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -3889,12 +3889,6 @@
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -3961,6 +3955,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -3974,12 +3974,6 @@
    "signal": "HØYT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -4047,6 +4041,12 @@
      "date": "2027-01-08",
      "free_slots": 3,
      "free_hours": 1.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -4060,12 +4060,6 @@
    "signal": "HØYT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -4133,6 +4127,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -4146,12 +4146,6 @@
    "signal": "HØYT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -4219,6 +4213,12 @@
      "date": "2027-01-08",
      "free_slots": 2,
      "free_hours": 1.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -4232,12 +4232,6 @@
    "signal": "HØYT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -4305,6 +4299,12 @@
      "date": "2027-01-08",
      "free_slots": 2,
      "free_hours": 1.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -4318,12 +4318,6 @@
    "signal": "HØYT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -4391,6 +4385,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -4405,12 +4405,6 @@
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -4477,6 +4471,12 @@
      "date": "2027-01-08",
      "free_slots": 1,
      "free_hours": 0.8
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -4491,12 +4491,6 @@
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -4563,6 +4557,12 @@
      "date": "2027-01-08",
      "free_slots": 2,
      "free_hours": 1.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -4577,12 +4577,6 @@
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -4649,6 +4643,12 @@
      "date": "2027-01-08",
      "free_slots": 2,
      "free_hours": 1.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -4662,12 +4662,6 @@
    "signal": "HØYT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -4735,6 +4729,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -4749,12 +4749,6 @@
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -4821,6 +4815,12 @@
      "date": "2027-01-08",
      "free_slots": 1,
      "free_hours": 1.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -4835,12 +4835,6 @@
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -4907,6 +4901,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -4921,12 +4921,6 @@
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -4993,6 +4987,12 @@
      "date": "2027-01-08",
      "free_slots": 2,
      "free_hours": 1.3
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -5007,12 +5007,6 @@
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -5079,6 +5073,12 @@
      "date": "2027-01-08",
      "free_slots": 3,
      "free_hours": 1.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -5093,12 +5093,6 @@
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -5165,6 +5159,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -5178,12 +5178,6 @@
    "signal": "HØYT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -5251,6 +5245,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -5264,12 +5264,6 @@
    "signal": "HØYT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -5337,6 +5331,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -5350,12 +5350,6 @@
    "signal": "HØYT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -5423,6 +5417,12 @@
      "date": "2027-01-08",
      "free_slots": 1,
      "free_hours": 0.7
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -5436,12 +5436,6 @@
    "signal": "HØYT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
     {
      "date": "2026-12-27",
      "free_slots": 0,
@@ -5509,6 +5503,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -5523,12 +5523,6 @@
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -5595,6 +5589,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -5609,12 +5609,6 @@
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -5681,6 +5675,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -5695,12 +5695,6 @@
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -5767,6 +5761,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -5781,12 +5781,6 @@
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -5853,6 +5847,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -5867,12 +5867,6 @@
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -5939,6 +5933,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -5953,12 +5953,6 @@
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -6025,6 +6019,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -6039,12 +6039,6 @@
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -6111,6 +6105,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -6125,12 +6125,6 @@
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -6197,6 +6191,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -6211,12 +6211,6 @@
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -6283,6 +6277,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -6297,12 +6297,6 @@
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -6369,6 +6363,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   },
@@ -6383,12 +6383,6 @@
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
      "date": "2026-12-27",
      "free_slots": 0,
      "free_hours": 0.0,
@@ -6455,6 +6449,12 @@
      "date": "2027-01-08",
      "free_slots": 0,
      "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
     }
    ]
   }
