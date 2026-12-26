@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T08:21:22.732800+01:00",
+ "generated_at": "2026-12-26T08:51:22.856913+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -99,15 +99,15 @@
    "region": "Vestland",
    "city": "Ulset",
    "slug": "arken-asane",
-   "free_slots": 159,
-   "free_hours": 79.5,
+   "free_slots": 158,
+   "free_hours": 79.0,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
      "date": "2026-12-26",
-     "free_slots": 4,
-     "free_hours": 2.0
+     "free_slots": 3,
+     "free_hours": 1.5
     },
     {
      "date": "2026-12-27",
@@ -610,92 +610,6 @@
    ]
   },
   {
-   "name": "Madla",
-   "region": "Rogaland",
-   "city": "Hafrsfjord",
-   "slug": "madla",
-   "free_slots": 99,
-   "free_hours": 49.5,
-   "signal": "LAVT",
-   "service_used": "Undersøkelse -fast pasient",
-   "daily": [
-    {
-     "date": "2026-12-26",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-27",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-28",
-     "free_slots": 8,
-     "free_hours": 4.0
-    },
-    {
-     "date": "2026-12-29",
-     "free_slots": 5,
-     "free_hours": 2.5
-    },
-    {
-     "date": "2026-12-30",
-     "free_slots": 26,
-     "free_hours": 13.0
-    },
-    {
-     "date": "2026-12-31",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 7,
-     "free_hours": 3.5
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 5,
-     "free_hours": 2.5
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 13,
-     "free_hours": 6.5
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 15,
-     "free_hours": 7.5
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 20,
-     "free_hours": 10.0
-    }
-   ]
-  },
-  {
    "name": "Bryn",
    "region": "Oslo",
    "city": "Oslo",
@@ -778,6 +692,92 @@
      "date": "2027-01-08",
      "free_slots": 13,
      "free_hours": 6.5
+    }
+   ]
+  },
+  {
+   "name": "Madla",
+   "region": "Rogaland",
+   "city": "Hafrsfjord",
+   "slug": "madla",
+   "free_slots": 72,
+   "free_hours": 36.0,
+   "signal": "LAVT",
+   "service_used": "Undersøkelse -fast pasient",
+   "daily": [
+    {
+     "date": "2026-12-26",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-27",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-28",
+     "free_slots": 3,
+     "free_hours": 1.5
+    },
+    {
+     "date": "2026-12-29",
+     "free_slots": 3,
+     "free_hours": 1.5
+    },
+    {
+     "date": "2026-12-30",
+     "free_slots": 16,
+     "free_hours": 8.0
+    },
+    {
+     "date": "2026-12-31",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 5,
+     "free_hours": 2.5
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 4,
+     "free_hours": 2.0
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 12,
+     "free_hours": 6.0
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 12,
+     "free_hours": 6.0
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 17,
+     "free_hours": 8.5
     }
    ]
   },
@@ -1474,8 +1474,8 @@
    "region": "Rogaland",
    "city": "Stavanger",
    "slug": "hinna-park",
-   "free_slots": 48,
-   "free_hours": 24.0,
+   "free_slots": 47,
+   "free_hours": 23.5,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -1498,8 +1498,8 @@
     },
     {
      "date": "2026-12-29",
-     "free_slots": 2,
-     "free_hours": 1.0
+     "free_slots": 1,
+     "free_hours": 0.5
     },
     {
      "date": "2026-12-30",
