@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:47:04.057151+01:00",
+ "generated_at": "2026-12-26T07:19:04.071513+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -1560,8 +1560,8 @@
    "region": "Vestfold",
    "city": "Tønsberg",
    "slug": "tonsberg",
-   "free_slots": 36,
-   "free_hours": 24.0,
+   "free_slots": 35,
+   "free_hours": 23.3,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -1579,8 +1579,8 @@
     },
     {
      "date": "2026-12-28",
-     "free_slots": 4,
-     "free_hours": 2.7
+     "free_slots": 3,
+     "free_hours": 2.0
     },
     {
      "date": "2026-12-29",
