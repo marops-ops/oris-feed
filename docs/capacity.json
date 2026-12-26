@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26T21:16:02.882678+01:00",
+ "generated_at": "2026-12-26T21:46:33.597222+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
-  "lavt_count": 13,
-  "middels_count": 23,
+  "lavt_count": 12,
+  "middels_count": 24,
   "hoyt_count": 39
  },
  "clinics": [
@@ -99,8 +99,8 @@
    "region": "Vestland",
    "city": "Ulset",
    "slug": "arken-asane",
-   "free_slots": 154,
-   "free_hours": 77.0,
+   "free_slots": 153,
+   "free_hours": 76.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -118,8 +118,8 @@
     },
     {
      "date": "2026-12-28",
-     "free_slots": 14,
-     "free_hours": 7.0
+     "free_slots": 13,
+     "free_hours": 6.5
     },
     {
      "date": "2026-12-29",
@@ -1045,9 +1045,9 @@
    "region": "Nordland",
    "city": "Bodø",
    "slug": "bodo",
-   "free_slots": 40,
-   "free_hours": 30.0,
-   "signal": "LAVT",
+   "free_slots": 39,
+   "free_hours": 29.2,
+   "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
@@ -1064,8 +1064,8 @@
     },
     {
      "date": "2026-12-28",
-     "free_slots": 1,
-     "free_hours": 0.8
+     "free_slots": 0,
+     "free_hours": 0.0
     },
     {
      "date": "2026-12-29",
@@ -1389,8 +1389,8 @@
    "region": "Østfold",
    "city": "Sarpsborg",
    "slug": "sarpsborg",
-   "free_slots": 49,
-   "free_hours": 24.5,
+   "free_slots": 48,
+   "free_hours": 24.0,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -1408,8 +1408,8 @@
     },
     {
      "date": "2026-12-28",
-     "free_slots": 8,
-     "free_hours": 4.0
+     "free_slots": 7,
+     "free_hours": 3.5
     },
     {
      "date": "2026-12-29",
