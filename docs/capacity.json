@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T07:00:48.243364+01:00",
+ "generated_at": "2026-12-27T07:31:09.224249+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
   "lavt_count": 12,
-  "middels_count": 23,
-  "hoyt_count": 40
+  "middels_count": 24,
+  "hoyt_count": 39
  },
  "clinics": [
   {
@@ -3018,6 +3018,92 @@
    ]
   },
   {
+   "name": "Drammen",
+   "region": "Buskerud",
+   "city": "Drammen",
+   "slug": "drammen",
+   "free_slots": 20,
+   "free_hours": 10.0,
+   "signal": "MIDDELS",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2026-12-27",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2026-12-28",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-29",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-30",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-31",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 2,
+     "free_hours": 1.0
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 7,
+     "free_hours": 3.5
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 11,
+     "free_hours": 5.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    }
+   ]
+  },
+  {
    "name": "Gressvik",
    "region": "Østfold",
    "city": "Gressvik",
@@ -3266,92 +3352,6 @@
      "date": "2027-01-08",
      "free_slots": 1,
      "free_hours": 0.7
-    },
-    {
-     "date": "2027-01-09",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    }
-   ]
-  },
-  {
-   "name": "Drammen",
-   "region": "Buskerud",
-   "city": "Drammen",
-   "slug": "drammen",
-   "free_slots": 15,
-   "free_hours": 7.5,
-   "signal": "HØYT",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2026-12-27",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2026-12-28",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-29",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-30",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-31",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 1,
-     "free_hours": 0.5
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 6,
-     "free_hours": 3.0
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 8,
-     "free_hours": 4.0
     },
     {
      "date": "2027-01-09",
