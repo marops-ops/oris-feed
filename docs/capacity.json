@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:29:36.684197+01:00",
+ "generated_at": "2026-12-27T19:01:04.295347+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -1130,8 +1130,8 @@
    "region": "Troms",
    "city": "Harstad",
    "slug": "harstad-torv",
-   "free_slots": 37,
-   "free_hours": 27.8,
+   "free_slots": 36,
+   "free_hours": 27.0,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -1143,8 +1143,8 @@
     },
     {
      "date": "2026-12-28",
-     "free_slots": 2,
-     "free_hours": 1.5
+     "free_slots": 1,
+     "free_hours": 0.8
     },
     {
      "date": "2026-12-29",
