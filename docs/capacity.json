@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T04:57:08.153024+01:00",
+ "generated_at": "2026-12-27T05:27:21.592213+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -99,8 +99,8 @@
    "region": "Vestland",
    "city": "Ulset",
    "slug": "arken-asane",
-   "free_slots": 165,
-   "free_hours": 82.5,
+   "free_slots": 164,
+   "free_hours": 82.0,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -112,8 +112,8 @@
     },
     {
      "date": "2026-12-28",
-     "free_slots": 13,
-     "free_hours": 6.5
+     "free_slots": 12,
+     "free_hours": 6.0
     },
     {
      "date": "2026-12-29",
