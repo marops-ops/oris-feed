@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:04:12.526179+01:00",
+ "generated_at": "2026-12-28T19:36:35.195154+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -85,6 +85,91 @@
      "free_slots": 0,
      "free_hours": 0.0,
      "closed": true
+    },
+    {
+     "date": "2027-01-10",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    }
+   ]
+  },
+  {
+   "name": "Arken Åsane",
+   "region": "Vestland",
+   "city": "Ulset",
+   "slug": "arken-asane",
+   "free_slots": 131,
+   "free_hours": 65.5,
+   "signal": "LAVT",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2026-12-28",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2026-12-29",
+     "free_slots": 22,
+     "free_hours": 11.0
+    },
+    {
+     "date": "2026-12-30",
+     "free_slots": 25,
+     "free_hours": 12.5
+    },
+    {
+     "date": "2026-12-31",
+     "free_slots": 5,
+     "free_hours": 2.5
+    },
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 11,
+     "free_hours": 5.5
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 10,
+     "free_hours": 5.0
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 14,
+     "free_hours": 7.0
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 18,
+     "free_hours": 9.0
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 14,
+     "free_hours": 7.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 12,
+     "free_hours": 6.0
     },
     {
      "date": "2027-01-10",
@@ -443,8 +528,8 @@
    "region": "Rogaland",
    "city": "Hafrsfjord",
    "slug": "madla",
-   "free_slots": 77,
-   "free_hours": 38.5,
+   "free_slots": 71,
+   "free_hours": 35.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -487,8 +572,8 @@
     },
     {
      "date": "2027-01-04",
-     "free_slots": 7,
-     "free_hours": 3.5
+     "free_slots": 5,
+     "free_hours": 2.5
     },
     {
      "date": "2027-01-05",
@@ -497,18 +582,18 @@
     },
     {
      "date": "2027-01-06",
-     "free_slots": 11,
-     "free_hours": 5.5
+     "free_slots": 10,
+     "free_hours": 5.0
     },
     {
      "date": "2027-01-07",
-     "free_slots": 13,
-     "free_hours": 6.5
+     "free_slots": 12,
+     "free_hours": 6.0
     },
     {
      "date": "2027-01-08",
-     "free_slots": 20,
-     "free_hours": 10.0
+     "free_slots": 18,
+     "free_hours": 9.0
     },
     {
      "date": "2027-01-09",
@@ -687,91 +772,6 @@
      "free_slots": 0,
      "free_hours": 0.0,
      "closed": true
-    },
-    {
-     "date": "2027-01-10",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    }
-   ]
-  },
-  {
-   "name": "Arken Åsane",
-   "region": "Vestland",
-   "city": "Ulset",
-   "slug": "arken-asane",
-   "free_slots": 62,
-   "free_hours": 31.0,
-   "signal": "LAVT",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2026-12-28",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2026-12-29",
-     "free_slots": 12,
-     "free_hours": 6.0
-    },
-    {
-     "date": "2026-12-30",
-     "free_slots": 12,
-     "free_hours": 6.0
-    },
-    {
-     "date": "2026-12-31",
-     "free_slots": 5,
-     "free_hours": 2.5
-    },
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 4,
-     "free_hours": 2.0
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 2,
-     "free_hours": 1.0
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 2,
-     "free_hours": 1.0
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 9,
-     "free_hours": 4.5
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 4,
-     "free_hours": 2.0
-    },
-    {
-     "date": "2027-01-09",
-     "free_slots": 12,
-     "free_hours": 6.0
     },
     {
      "date": "2027-01-10",
@@ -1044,8 +1044,8 @@
    "region": "Nordland",
    "city": "Bodø",
    "slug": "bodo",
-   "free_slots": 26,
-   "free_hours": 19.5,
+   "free_slots": 24,
+   "free_hours": 18.0,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -1098,13 +1098,13 @@
     },
     {
      "date": "2027-01-06",
-     "free_slots": 9,
-     "free_hours": 6.8
+     "free_slots": 8,
+     "free_hours": 6.0
     },
     {
      "date": "2027-01-07",
-     "free_slots": 4,
-     "free_hours": 3.0
+     "free_slots": 3,
+     "free_hours": 2.2
     },
     {
      "date": "2027-01-08",
@@ -4398,8 +4398,8 @@
    "region": "Vestland",
    "city": "Bergen",
    "slug": "broegelmannhuset",
-   "free_slots": 6,
-   "free_hours": 3.0,
+   "free_slots": 7,
+   "free_hours": 3.5,
    "signal": "HØYT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -4462,8 +4462,8 @@
     },
     {
      "date": "2027-01-08",
-     "free_slots": 3,
-     "free_hours": 1.5
+     "free_slots": 4,
+     "free_hours": 2.0
     },
     {
      "date": "2027-01-09",
