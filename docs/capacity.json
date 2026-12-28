@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:12:04.340750+01:00",
+ "generated_at": "2026-12-28T22:43:55.716336+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -4398,8 +4398,8 @@
    "region": "Vestland",
    "city": "Bergen",
    "slug": "broegelmannhuset",
-   "free_slots": 6,
-   "free_hours": 3.0,
+   "free_slots": 7,
+   "free_hours": 3.5,
    "signal": "HØYT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -4462,8 +4462,8 @@
     },
     {
      "date": "2027-01-08",
-     "free_slots": 3,
-     "free_hours": 1.5
+     "free_slots": 4,
+     "free_hours": 2.0
     },
     {
      "date": "2027-01-09",
