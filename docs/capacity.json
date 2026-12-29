@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T03:22:14.270189+01:00",
+ "generated_at": "2026-12-29T03:51:44.608849+01:00",
  "days_analyzed": 14,
  "total_clinics": 73,
  "summary": {
@@ -356,8 +356,8 @@
    "region": "Nordland",
    "city": "Mo i Rana",
    "slug": "mo-i-rana",
-   "free_slots": 119,
-   "free_hours": 59.5,
+   "free_slots": 118,
+   "free_hours": 59.0,
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -373,8 +373,8 @@
     },
     {
      "date": "2026-12-31",
-     "free_slots": 6,
-     "free_hours": 3.0
+     "free_slots": 5,
+     "free_hours": 2.5
     },
     {
      "date": "2027-01-01",
@@ -4140,8 +4140,8 @@
    "region": "Vestland",
    "city": "Bergen",
    "slug": "broegelmannhuset",
-   "free_slots": 8,
-   "free_hours": 4.0,
+   "free_slots": 11,
+   "free_hours": 5.5,
    "signal": "HØYT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -4179,8 +4179,8 @@
     },
     {
      "date": "2027-01-04",
-     "free_slots": 1,
-     "free_hours": 0.5
+     "free_slots": 2,
+     "free_hours": 1.0
     },
     {
      "date": "2027-01-05",
@@ -4194,13 +4194,13 @@
     },
     {
      "date": "2027-01-07",
-     "free_slots": 0,
-     "free_hours": 0.0
+     "free_slots": 1,
+     "free_hours": 0.5
     },
     {
      "date": "2027-01-08",
-     "free_slots": 3,
-     "free_hours": 1.5
+     "free_slots": 4,
+     "free_hours": 2.0
     },
     {
      "date": "2027-01-09",
