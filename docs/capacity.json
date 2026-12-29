@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T06:19:31.254350+01:00",
+ "generated_at": "2026-12-29T06:48:39.995855+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -528,8 +528,8 @@
    "region": "Rogaland",
    "city": "Hafrsfjord",
    "slug": "madla",
-   "free_slots": 84,
-   "free_hours": 42.0,
+   "free_slots": 83,
+   "free_hours": 41.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -540,8 +540,8 @@
     },
     {
      "date": "2026-12-30",
-     "free_slots": 14,
-     "free_hours": 7.0
+     "free_slots": 13,
+     "free_hours": 6.5
     },
     {
      "date": "2026-12-31",
