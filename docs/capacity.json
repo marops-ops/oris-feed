@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:56:51.387194+01:00",
+ "generated_at": "2026-12-29T17:27:34.581965+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -271,15 +271,15 @@
    "region": "Vestland",
    "city": "Ulset",
    "slug": "arken-asane",
-   "free_slots": 109,
-   "free_hours": 54.5,
+   "free_slots": 108,
+   "free_hours": 54.0,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
     {
      "date": "2026-12-29",
-     "free_slots": 1,
-     "free_hours": 0.5
+     "free_slots": 0,
+     "free_hours": 0.0
     },
     {
      "date": "2026-12-30",
@@ -356,8 +356,8 @@
    "region": "Nordland",
    "city": "Mo i Rana",
    "slug": "mo-i-rana",
-   "free_slots": 107,
-   "free_hours": 53.5,
+   "free_slots": 106,
+   "free_hours": 53.0,
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -368,8 +368,8 @@
     },
     {
      "date": "2026-12-30",
-     "free_slots": 5,
-     "free_hours": 2.5
+     "free_slots": 4,
+     "free_hours": 2.0
     },
     {
      "date": "2026-12-31",
@@ -2678,8 +2678,8 @@
    "region": "Trøndelag",
    "city": "Trondheim",
    "slug": "sirkus-shopping",
-   "free_slots": 25,
-   "free_hours": 12.5,
+   "free_slots": 24,
+   "free_hours": 12.0,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -2690,8 +2690,8 @@
     },
     {
      "date": "2026-12-30",
-     "free_slots": 3,
-     "free_hours": 1.5
+     "free_slots": 2,
+     "free_hours": 1.0
     },
     {
      "date": "2026-12-31",
