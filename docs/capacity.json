@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:17:04.012265+01:00",
+ "generated_at": "2026-12-30T22:46:28.604750+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -99,8 +99,8 @@
    "region": "Trøndelag",
    "city": "Trondheim",
    "slug": "lykkegarden-tidligere-trondheim-torg",
-   "free_slots": 123,
-   "free_hours": 61.5,
+   "free_slots": 122,
+   "free_hours": 61.0,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -133,8 +133,8 @@
     },
     {
      "date": "2027-01-04",
-     "free_slots": 4,
-     "free_hours": 2.0
+     "free_slots": 3,
+     "free_hours": 1.5
     },
     {
      "date": "2027-01-05",
@@ -185,8 +185,8 @@
    "region": "Vestland",
    "city": "Ulset",
    "slug": "arken-asane",
-   "free_slots": 113,
-   "free_hours": 56.5,
+   "free_slots": 114,
+   "free_hours": 57.0,
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -224,8 +224,8 @@
     },
     {
      "date": "2027-01-05",
-     "free_slots": 15,
-     "free_hours": 7.5
+     "free_slots": 16,
+     "free_hours": 8.0
     },
     {
      "date": "2027-01-06",
