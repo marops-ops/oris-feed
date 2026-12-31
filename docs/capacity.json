@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:37:47.026620+01:00",
+ "generated_at": "2026-12-31T22:07:07.724952+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -1990,8 +1990,8 @@
    "region": "Rogaland",
    "city": "Stavanger",
    "slug": "lokkeveien",
-   "free_slots": 44,
-   "free_hours": 22.0,
+   "free_slots": 43,
+   "free_hours": 21.5,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -2019,8 +2019,8 @@
     },
     {
      "date": "2027-01-04",
-     "free_slots": 7,
-     "free_hours": 3.5
+     "free_slots": 6,
+     "free_hours": 3.0
     },
     {
      "date": "2027-01-05",
