@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:26:43.323782+01:00",
+ "generated_at": "2026-12-31T12:55:25.834600+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -782,92 +782,6 @@
    ]
   },
   {
-   "name": "Mo i Rana",
-   "region": "Nordland",
-   "city": "Mo i Rana",
-   "slug": "mo-i-rana",
-   "free_slots": 71,
-   "free_hours": 35.5,
-   "signal": "LAVT",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2026-12-31",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 9,
-     "free_hours": 4.5
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 13,
-     "free_hours": 6.5
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 5,
-     "free_hours": 2.5
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 4,
-     "free_hours": 2.0
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 9,
-     "free_hours": 4.5
-    },
-    {
-     "date": "2027-01-09",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-10",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-11",
-     "free_slots": 9,
-     "free_hours": 4.5
-    },
-    {
-     "date": "2027-01-12",
-     "free_slots": 16,
-     "free_hours": 8.0
-    },
-    {
-     "date": "2027-01-13",
-     "free_slots": 6,
-     "free_hours": 3.0
-    }
-   ]
-  },
-  {
    "name": "Bodø",
    "region": "Nordland",
    "city": "Bodø",
@@ -1036,6 +950,92 @@
      "date": "2027-01-13",
      "free_slots": 4,
      "free_hours": 2.0
+    }
+   ]
+  },
+  {
+   "name": "Mo i Rana",
+   "region": "Nordland",
+   "city": "Mo i Rana",
+   "slug": "mo-i-rana",
+   "free_slots": 70,
+   "free_hours": 35.0,
+   "signal": "LAVT",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2026-12-31",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 8,
+     "free_hours": 4.0
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 13,
+     "free_hours": 6.5
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 5,
+     "free_hours": 2.5
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 4,
+     "free_hours": 2.0
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 9,
+     "free_hours": 4.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-10",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-11",
+     "free_slots": 9,
+     "free_hours": 4.5
+    },
+    {
+     "date": "2027-01-12",
+     "free_slots": 16,
+     "free_hours": 8.0
+    },
+    {
+     "date": "2027-01-13",
+     "free_slots": 6,
+     "free_hours": 3.0
     }
    ]
   },
@@ -4570,8 +4570,8 @@
    "region": "Agder",
    "city": "Søgne",
    "slug": "sogne",
-   "free_slots": 8,
-   "free_hours": 6.0,
+   "free_slots": 7,
+   "free_hours": 5.2,
    "signal": "HØYT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -4599,8 +4599,8 @@
     },
     {
      "date": "2027-01-04",
-     "free_slots": 3,
-     "free_hours": 2.2
+     "free_slots": 2,
+     "free_hours": 1.5
     },
     {
      "date": "2027-01-05",
