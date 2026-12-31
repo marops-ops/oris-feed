@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:09:01.901452+01:00",
+ "generated_at": "2026-12-31T21:37:47.026620+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -2506,8 +2506,8 @@
    "region": "Trøndelag",
    "city": "Trondheim",
    "slug": "sirkus-shopping",
-   "free_slots": 36,
-   "free_hours": 18.0,
+   "free_slots": 35,
+   "free_hours": 17.5,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -2577,8 +2577,8 @@
     },
     {
      "date": "2027-01-12",
-     "free_slots": 4,
-     "free_hours": 2.0
+     "free_slots": 3,
+     "free_hours": 1.5
     },
     {
      "date": "2027-01-13",
