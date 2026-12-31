@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:02:23.528483+01:00",
+ "generated_at": "2026-12-31T09:31:35.468578+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -8,92 +8,6 @@
   "hoyt_count": 35
  },
  "clinics": [
-  {
-   "name": "Leutenhaven",
-   "region": "Trøndelag",
-   "city": "Trondheim",
-   "slug": "leutenhaven",
-   "free_slots": 144,
-   "free_hours": 72.0,
-   "signal": "LAVT",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2026-12-31",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 24,
-     "free_hours": 12.0
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 14,
-     "free_hours": 7.0
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 12,
-     "free_hours": 6.0
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 17,
-     "free_hours": 8.5
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 22,
-     "free_hours": 11.0
-    },
-    {
-     "date": "2027-01-09",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-10",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-11",
-     "free_slots": 18,
-     "free_hours": 9.0
-    },
-    {
-     "date": "2027-01-12",
-     "free_slots": 23,
-     "free_hours": 11.5
-    },
-    {
-     "date": "2027-01-13",
-     "free_slots": 14,
-     "free_hours": 7.0
-    }
-   ]
-  },
   {
    "name": "Lykkegården",
    "region": "Trøndelag",
@@ -177,6 +91,92 @@
      "date": "2027-01-13",
      "free_slots": 23,
      "free_hours": 11.5
+    }
+   ]
+  },
+  {
+   "name": "Leutenhaven",
+   "region": "Trøndelag",
+   "city": "Trondheim",
+   "slug": "leutenhaven",
+   "free_slots": 142,
+   "free_hours": 71.0,
+   "signal": "LAVT",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2026-12-31",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 24,
+     "free_hours": 12.0
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 14,
+     "free_hours": 7.0
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 12,
+     "free_hours": 6.0
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 17,
+     "free_hours": 8.5
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 22,
+     "free_hours": 11.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-10",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-11",
+     "free_slots": 16,
+     "free_hours": 8.0
+    },
+    {
+     "date": "2027-01-12",
+     "free_slots": 23,
+     "free_hours": 11.5
+    },
+    {
+     "date": "2027-01-13",
+     "free_slots": 14,
+     "free_hours": 7.0
     }
    ]
   },
@@ -786,8 +786,8 @@
    "region": "Nordland",
    "city": "Mo i Rana",
    "slug": "mo-i-rana",
-   "free_slots": 72,
-   "free_hours": 36.0,
+   "free_slots": 73,
+   "free_hours": 36.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -820,8 +820,8 @@
     },
     {
      "date": "2027-01-05",
-     "free_slots": 12,
-     "free_hours": 6.0
+     "free_slots": 13,
+     "free_hours": 6.5
     },
     {
      "date": "2027-01-06",
@@ -4570,8 +4570,8 @@
    "region": "Agder",
    "city": "Søgne",
    "slug": "sogne",
-   "free_slots": 7,
-   "free_hours": 5.2,
+   "free_slots": 8,
+   "free_hours": 6.0,
    "signal": "HØYT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -4609,8 +4609,8 @@
     },
     {
      "date": "2027-01-06",
-     "free_slots": 1,
-     "free_hours": 0.8
+     "free_slots": 2,
+     "free_hours": 1.5
     },
     {
      "date": "2027-01-07",
