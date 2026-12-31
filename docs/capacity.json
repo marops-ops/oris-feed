@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:32:43.426275+01:00",
+ "generated_at": "2026-12-31T09:02:23.528483+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -8,92 +8,6 @@
   "hoyt_count": 35
  },
  "clinics": [
-  {
-   "name": "Lykkegården",
-   "region": "Trøndelag",
-   "city": "Trondheim",
-   "slug": "lykkegarden-tidligere-trondheim-torg",
-   "free_slots": 145,
-   "free_hours": 72.5,
-   "signal": "LAVT",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2026-12-31",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 3,
-     "free_hours": 1.5
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 17,
-     "free_hours": 8.5
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 17,
-     "free_hours": 8.5
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 25,
-     "free_hours": 12.5
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 14,
-     "free_hours": 7.0
-    },
-    {
-     "date": "2027-01-09",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-10",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-11",
-     "free_slots": 26,
-     "free_hours": 13.0
-    },
-    {
-     "date": "2027-01-12",
-     "free_slots": 20,
-     "free_hours": 10.0
-    },
-    {
-     "date": "2027-01-13",
-     "free_slots": 23,
-     "free_hours": 11.5
-    }
-   ]
-  },
   {
    "name": "Leutenhaven",
    "region": "Trøndelag",
@@ -177,6 +91,92 @@
      "date": "2027-01-13",
      "free_slots": 14,
      "free_hours": 7.0
+    }
+   ]
+  },
+  {
+   "name": "Lykkegården",
+   "region": "Trøndelag",
+   "city": "Trondheim",
+   "slug": "lykkegarden-tidligere-trondheim-torg",
+   "free_slots": 144,
+   "free_hours": 72.0,
+   "signal": "LAVT",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2026-12-31",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 3,
+     "free_hours": 1.5
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 16,
+     "free_hours": 8.0
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 17,
+     "free_hours": 8.5
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 25,
+     "free_hours": 12.5
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 14,
+     "free_hours": 7.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-10",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-11",
+     "free_slots": 26,
+     "free_hours": 13.0
+    },
+    {
+     "date": "2027-01-12",
+     "free_slots": 20,
+     "free_hours": 10.0
+    },
+    {
+     "date": "2027-01-13",
+     "free_slots": 23,
+     "free_hours": 11.5
     }
    ]
   },
@@ -2244,92 +2244,6 @@
    ]
   },
   {
-   "name": "Homansbyen",
-   "region": "Oslo",
-   "city": "Oslo",
-   "slug": "homansbyen",
-   "free_slots": 39,
-   "free_hours": 19.5,
-   "signal": "MIDDELS",
-   "service_used": "Undersøkelse -fast pasient",
-   "daily": [
-    {
-     "date": "2026-12-31",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 8,
-     "free_hours": 4.0
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 3,
-     "free_hours": 1.5
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 3,
-     "free_hours": 1.5
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 1,
-     "free_hours": 0.5
-    },
-    {
-     "date": "2027-01-09",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-10",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-11",
-     "free_slots": 8,
-     "free_hours": 4.0
-    },
-    {
-     "date": "2027-01-12",
-     "free_slots": 5,
-     "free_hours": 2.5
-    },
-    {
-     "date": "2027-01-13",
-     "free_slots": 11,
-     "free_hours": 5.5
-    }
-   ]
-  },
-  {
    "name": "Ryen",
    "region": "Oslo",
    "city": "Oslo",
@@ -2498,6 +2412,92 @@
      "date": "2027-01-13",
      "free_slots": 4,
      "free_hours": 2.7
+    }
+   ]
+  },
+  {
+   "name": "Homansbyen",
+   "region": "Oslo",
+   "city": "Oslo",
+   "slug": "homansbyen",
+   "free_slots": 37,
+   "free_hours": 18.5,
+   "signal": "MIDDELS",
+   "service_used": "Undersøkelse -fast pasient",
+   "daily": [
+    {
+     "date": "2026-12-31",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 8,
+     "free_hours": 4.0
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 3,
+     "free_hours": 1.5
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 3,
+     "free_hours": 1.5
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 1,
+     "free_hours": 0.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-10",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-11",
+     "free_slots": 8,
+     "free_hours": 4.0
+    },
+    {
+     "date": "2027-01-12",
+     "free_slots": 5,
+     "free_hours": 2.5
+    },
+    {
+     "date": "2027-01-13",
+     "free_slots": 9,
+     "free_hours": 4.5
     }
    ]
   },
