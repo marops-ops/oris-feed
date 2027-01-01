@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:07:31.038068+01:00",
+ "generated_at": "2027-01-01T11:36:00.093015+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -123,13 +123,13 @@
     },
     {
      "date": "2027-01-04",
-     "free_slots": 23,
-     "free_hours": 11.5
+     "free_slots": 22,
+     "free_hours": 11.0
     },
     {
      "date": "2027-01-05",
-     "free_slots": 15,
-     "free_hours": 7.5
+     "free_slots": 16,
+     "free_hours": 8.0
     },
     {
      "date": "2027-01-06",
@@ -270,8 +270,8 @@
    "region": "Trøndelag",
    "city": "Orkanger",
    "slug": "orkanger",
-   "free_slots": 129,
-   "free_hours": 64.5,
+   "free_slots": 132,
+   "free_hours": 66.0,
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -309,8 +309,8 @@
     },
     {
      "date": "2027-01-07",
-     "free_slots": 11,
-     "free_hours": 5.5
+     "free_slots": 14,
+     "free_hours": 7.0
     },
     {
      "date": "2027-01-08",
@@ -1560,8 +1560,8 @@
    "region": "Rogaland",
    "city": "Stavanger",
    "slug": "hinna-park",
-   "free_slots": 62,
-   "free_hours": 31.0,
+   "free_slots": 61,
+   "free_hours": 30.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -1584,8 +1584,8 @@
     },
     {
      "date": "2027-01-04",
-     "free_slots": 6,
-     "free_hours": 3.0
+     "free_slots": 5,
+     "free_hours": 2.5
     },
     {
      "date": "2027-01-05",
@@ -2506,8 +2506,8 @@
    "region": "Troms",
    "city": "Harstad",
    "slug": "harstadtannlegene",
-   "free_slots": 46,
-   "free_hours": 23.0,
+   "free_slots": 45,
+   "free_hours": 22.5,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -2530,8 +2530,8 @@
     },
     {
      "date": "2027-01-04",
-     "free_slots": 1,
-     "free_hours": 0.5
+     "free_slots": 0,
+     "free_hours": 0.0
     },
     {
      "date": "2027-01-05",
@@ -2592,8 +2592,8 @@
    "region": "Akershus",
    "city": "Hagan",
    "slug": "nittedal",
-   "free_slots": 45,
-   "free_hours": 22.5,
+   "free_slots": 44,
+   "free_hours": 22.0,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -2658,8 +2658,8 @@
     },
     {
      "date": "2027-01-12",
-     "free_slots": 5,
-     "free_hours": 2.5
+     "free_slots": 4,
+     "free_hours": 2.0
     },
     {
      "date": "2027-01-13",
@@ -2936,8 +2936,8 @@
    "region": "Akershus",
    "city": "Sandvika",
    "slug": "lokketangen",
-   "free_slots": 28,
-   "free_hours": 14.0,
+   "free_slots": 29,
+   "free_hours": 14.5,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -2980,8 +2980,8 @@
     },
     {
      "date": "2027-01-08",
-     "free_slots": 6,
-     "free_hours": 3.0
+     "free_slots": 7,
+     "free_hours": 3.5
     },
     {
      "date": "2027-01-09",
