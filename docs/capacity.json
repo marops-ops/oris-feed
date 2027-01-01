@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:52:27.038596+01:00",
+ "generated_at": "2027-01-01T17:20:11.083823+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -99,8 +99,8 @@
    "region": "Trøndelag",
    "city": "Trondheim",
    "slug": "leutenhaven",
-   "free_slots": 158,
-   "free_hours": 79.0,
+   "free_slots": 159,
+   "free_hours": 79.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -128,8 +128,8 @@
     },
     {
      "date": "2027-01-05",
-     "free_slots": 19,
-     "free_hours": 9.5
+     "free_slots": 20,
+     "free_hours": 10.0
     },
     {
      "date": "2027-01-06",
@@ -815,8 +815,8 @@
     },
     {
      "date": "2027-01-05",
-     "free_slots": 8,
-     "free_hours": 4.0
+     "free_slots": 9,
+     "free_hours": 4.5
     },
     {
      "date": "2027-01-06",
@@ -847,8 +847,8 @@
     },
     {
      "date": "2027-01-11",
-     "free_slots": 10,
-     "free_hours": 5.0
+     "free_slots": 9,
+     "free_hours": 4.5
     },
     {
      "date": "2027-01-12",
@@ -1044,8 +1044,8 @@
    "region": "Østfold",
    "city": "Sarpsborg",
    "slug": "sarpsborg",
-   "free_slots": 78,
-   "free_hours": 39.0,
+   "free_slots": 80,
+   "free_hours": 40.0,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -1073,8 +1073,8 @@
     },
     {
      "date": "2027-01-05",
-     "free_slots": 4,
-     "free_hours": 2.0
+     "free_slots": 6,
+     "free_hours": 3.0
     },
     {
      "date": "2027-01-06",
@@ -1298,6 +1298,92 @@
    ]
   },
   {
+   "name": "Askøy",
+   "region": "Vestland",
+   "city": "Kleppestø",
+   "slug": "askoy",
+   "free_slots": 49,
+   "free_hours": 36.8,
+   "signal": "LAVT",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 1,
+     "free_hours": 0.8
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 10,
+     "free_hours": 7.5
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 4,
+     "free_hours": 3.0
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 4,
+     "free_hours": 3.0
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 5,
+     "free_hours": 3.8
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-10",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-11",
+     "free_slots": 1,
+     "free_hours": 0.8
+    },
+    {
+     "date": "2027-01-12",
+     "free_slots": 8,
+     "free_hours": 6.0
+    },
+    {
+     "date": "2027-01-13",
+     "free_slots": 7,
+     "free_hours": 5.2
+    },
+    {
+     "date": "2027-01-14",
+     "free_slots": 9,
+     "free_hours": 6.8
+    }
+   ]
+  },
+  {
    "name": "Stoa Tannlegesenter",
    "region": "Agder",
    "city": "Arendal",
@@ -1380,92 +1466,6 @@
      "date": "2027-01-14",
      "free_slots": 16,
      "free_hours": 8.0
-    }
-   ]
-  },
-  {
-   "name": "Askøy",
-   "region": "Vestland",
-   "city": "Kleppestø",
-   "slug": "askoy",
-   "free_slots": 48,
-   "free_hours": 36.0,
-   "signal": "LAVT",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 1,
-     "free_hours": 0.8
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 9,
-     "free_hours": 6.8
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 4,
-     "free_hours": 3.0
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 4,
-     "free_hours": 3.0
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 5,
-     "free_hours": 3.8
-    },
-    {
-     "date": "2027-01-09",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-10",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-11",
-     "free_slots": 1,
-     "free_hours": 0.8
-    },
-    {
-     "date": "2027-01-12",
-     "free_slots": 8,
-     "free_hours": 6.0
-    },
-    {
-     "date": "2027-01-13",
-     "free_slots": 7,
-     "free_hours": 5.2
-    },
-    {
-     "date": "2027-01-14",
-     "free_slots": 9,
-     "free_hours": 6.8
     }
    ]
   },
@@ -2420,8 +2420,8 @@
    "region": "Trøndelag",
    "city": "Trondheim",
    "slug": "sirkus-shopping",
-   "free_slots": 51,
-   "free_hours": 25.5,
+   "free_slots": 50,
+   "free_hours": 25.0,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -2454,8 +2454,8 @@
     },
     {
      "date": "2027-01-06",
-     "free_slots": 3,
-     "free_hours": 1.5
+     "free_slots": 2,
+     "free_hours": 1.0
     },
     {
      "date": "2027-01-07",
@@ -5516,8 +5516,8 @@
    "region": "Vestland",
    "city": "Indre Arna",
    "slug": "indre-arna",
-   "free_slots": 4,
-   "free_hours": 2.0,
+   "free_slots": 5,
+   "free_hours": 2.5,
    "signal": "HØYT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -5550,8 +5550,8 @@
     },
     {
      "date": "2027-01-06",
-     "free_slots": 1,
-     "free_hours": 0.5
+     "free_slots": 2,
+     "free_hours": 1.0
     },
     {
      "date": "2027-01-07",
