@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:31:28.973972+01:00",
+ "generated_at": "2027-01-01T13:59:21.213784+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -810,8 +810,8 @@
     },
     {
      "date": "2027-01-04",
-     "free_slots": 2,
-     "free_hours": 1.0
+     "free_slots": 3,
+     "free_hours": 1.5
     },
     {
      "date": "2027-01-05",
@@ -825,8 +825,8 @@
     },
     {
      "date": "2027-01-07",
-     "free_slots": 8,
-     "free_hours": 4.0
+     "free_slots": 7,
+     "free_hours": 3.5
     },
     {
      "date": "2027-01-08",
@@ -1083,8 +1083,8 @@
     },
     {
      "date": "2027-01-07",
-     "free_slots": 10,
-     "free_hours": 5.0
+     "free_slots": 11,
+     "free_hours": 5.5
     },
     {
      "date": "2027-01-08",
@@ -1115,8 +1115,8 @@
     },
     {
      "date": "2027-01-13",
-     "free_slots": 14,
-     "free_hours": 7.0
+     "free_slots": 13,
+     "free_hours": 6.5
     },
     {
      "date": "2027-01-14",
@@ -1245,8 +1245,8 @@
     },
     {
      "date": "2027-01-05",
-     "free_slots": 7,
-     "free_hours": 3.5
+     "free_slots": 8,
+     "free_hours": 4.0
     },
     {
      "date": "2027-01-06",
@@ -1292,8 +1292,8 @@
     },
     {
      "date": "2027-01-14",
-     "free_slots": 12,
-     "free_hours": 6.0
+     "free_slots": 11,
+     "free_hours": 5.5
     }
    ]
   },
@@ -1556,6 +1556,92 @@
    ]
   },
   {
+   "name": "Hinna Park",
+   "region": "Rogaland",
+   "city": "Stavanger",
+   "slug": "hinna-park",
+   "free_slots": 62,
+   "free_hours": 31.0,
+   "signal": "LAVT",
+   "service_used": "Undersøkelse -fast pasient",
+   "daily": [
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 6,
+     "free_hours": 3.0
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 4,
+     "free_hours": 2.0
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 3,
+     "free_hours": 1.5
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 6,
+     "free_hours": 3.0
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 3,
+     "free_hours": 1.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-10",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-11",
+     "free_slots": 8,
+     "free_hours": 4.0
+    },
+    {
+     "date": "2027-01-12",
+     "free_slots": 7,
+     "free_hours": 3.5
+    },
+    {
+     "date": "2027-01-13",
+     "free_slots": 12,
+     "free_hours": 6.0
+    },
+    {
+     "date": "2027-01-14",
+     "free_slots": 13,
+     "free_hours": 6.5
+    }
+   ]
+  },
+  {
    "name": "Lysaker",
    "region": "Akershus",
    "city": "Lysaker",
@@ -1638,92 +1724,6 @@
      "date": "2027-01-14",
      "free_slots": 6,
      "free_hours": 4.5
-    }
-   ]
-  },
-  {
-   "name": "Hinna Park",
-   "region": "Rogaland",
-   "city": "Stavanger",
-   "slug": "hinna-park",
-   "free_slots": 61,
-   "free_hours": 30.5,
-   "signal": "LAVT",
-   "service_used": "Undersøkelse -fast pasient",
-   "daily": [
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 6,
-     "free_hours": 3.0
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 4,
-     "free_hours": 2.0
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 3,
-     "free_hours": 1.5
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 6,
-     "free_hours": 3.0
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 3,
-     "free_hours": 1.5
-    },
-    {
-     "date": "2027-01-09",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-10",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-11",
-     "free_slots": 8,
-     "free_hours": 4.0
-    },
-    {
-     "date": "2027-01-12",
-     "free_slots": 7,
-     "free_hours": 3.5
-    },
-    {
-     "date": "2027-01-13",
-     "free_slots": 12,
-     "free_hours": 6.0
-    },
-    {
-     "date": "2027-01-14",
-     "free_slots": 12,
-     "free_hours": 6.0
     }
    ]
   },
@@ -2506,8 +2506,8 @@
    "region": "Troms",
    "city": "Harstad",
    "slug": "harstadtannlegene",
-   "free_slots": 45,
-   "free_hours": 22.5,
+   "free_slots": 44,
+   "free_hours": 22.0,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -2567,8 +2567,8 @@
     },
     {
      "date": "2027-01-11",
-     "free_slots": 7,
-     "free_hours": 3.5
+     "free_slots": 6,
+     "free_hours": 3.0
     },
     {
      "date": "2027-01-12",
@@ -3104,6 +3104,92 @@
    ]
   },
   {
+   "name": "Nerstranda",
+   "region": "Troms",
+   "city": "Tromsø",
+   "slug": "nerstranda",
+   "free_slots": 20,
+   "free_hours": 13.3,
+   "signal": "MIDDELS",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 1,
+     "free_hours": 0.7
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 1,
+     "free_hours": 0.7
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 1,
+     "free_hours": 0.7
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 1,
+     "free_hours": 0.7
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-10",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-11",
+     "free_slots": 1,
+     "free_hours": 0.7
+    },
+    {
+     "date": "2027-01-12",
+     "free_slots": 5,
+     "free_hours": 3.3
+    },
+    {
+     "date": "2027-01-13",
+     "free_slots": 6,
+     "free_hours": 4.0
+    },
+    {
+     "date": "2027-01-14",
+     "free_slots": 4,
+     "free_hours": 2.7
+    }
+   ]
+  },
+  {
    "name": "Drammen",
    "region": "Buskerud",
    "city": "Drammen",
@@ -3272,92 +3358,6 @@
      "date": "2027-01-14",
      "free_slots": 5,
      "free_hours": 2.5
-    }
-   ]
-  },
-  {
-   "name": "Nerstranda",
-   "region": "Troms",
-   "city": "Tromsø",
-   "slug": "nerstranda",
-   "free_slots": 19,
-   "free_hours": 12.7,
-   "signal": "MIDDELS",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 1,
-     "free_hours": 0.7
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 1,
-     "free_hours": 0.7
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 1,
-     "free_hours": 0.7
-    },
-    {
-     "date": "2027-01-09",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-10",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-11",
-     "free_slots": 1,
-     "free_hours": 0.7
-    },
-    {
-     "date": "2027-01-12",
-     "free_slots": 5,
-     "free_hours": 3.3
-    },
-    {
-     "date": "2027-01-13",
-     "free_slots": 6,
-     "free_hours": 4.0
-    },
-    {
-     "date": "2027-01-14",
-     "free_slots": 4,
-     "free_hours": 2.7
     }
    ]
   },
@@ -4308,6 +4308,92 @@
    ]
   },
   {
+   "name": "Broegelmannhuset",
+   "region": "Vestland",
+   "city": "Bergen",
+   "slug": "broegelmannhuset",
+   "free_slots": 15,
+   "free_hours": 7.5,
+   "signal": "HØYT",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 5,
+     "free_hours": 2.5
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 4,
+     "free_hours": 2.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-10",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-11",
+     "free_slots": 4,
+     "free_hours": 2.0
+    },
+    {
+     "date": "2027-01-12",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-13",
+     "free_slots": 2,
+     "free_hours": 1.0
+    },
+    {
+     "date": "2027-01-14",
+     "free_slots": 0,
+     "free_hours": 0.0
+    }
+   ]
+  },
+  {
    "name": "Gressvik",
    "region": "Østfold",
    "city": "Gressvik",
@@ -4552,92 +4638,6 @@
      "date": "2027-01-12",
      "free_slots": 2,
      "free_hours": 1.0
-    },
-    {
-     "date": "2027-01-13",
-     "free_slots": 2,
-     "free_hours": 1.0
-    },
-    {
-     "date": "2027-01-14",
-     "free_slots": 0,
-     "free_hours": 0.0
-    }
-   ]
-  },
-  {
-   "name": "Broegelmannhuset",
-   "region": "Vestland",
-   "city": "Bergen",
-   "slug": "broegelmannhuset",
-   "free_slots": 14,
-   "free_hours": 7.0,
-   "signal": "HØYT",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 4,
-     "free_hours": 2.0
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 4,
-     "free_hours": 2.0
-    },
-    {
-     "date": "2027-01-09",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-10",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-11",
-     "free_slots": 4,
-     "free_hours": 2.0
-    },
-    {
-     "date": "2027-01-12",
-     "free_slots": 0,
-     "free_hours": 0.0
     },
     {
      "date": "2027-01-13",
