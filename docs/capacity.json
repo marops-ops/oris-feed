@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:40:29.767289+01:00",
+ "generated_at": "2027-01-01T10:09:17.260646+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -614,8 +614,8 @@
    "region": "Nordland",
    "city": "Bodø",
    "slug": "bodo",
-   "free_slots": 70,
-   "free_hours": 46.7,
+   "free_slots": 71,
+   "free_hours": 47.3,
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -643,8 +643,8 @@
     },
     {
      "date": "2027-01-05",
-     "free_slots": 4,
-     "free_hours": 2.7
+     "free_slots": 5,
+     "free_hours": 3.3
     },
     {
      "date": "2027-01-06",
@@ -1474,8 +1474,8 @@
    "region": "Vestfold",
    "city": "Tønsberg",
    "slug": "tonsberg",
-   "free_slots": 62,
-   "free_hours": 31.0,
+   "free_slots": 63,
+   "free_hours": 31.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -1498,8 +1498,8 @@
     },
     {
      "date": "2027-01-04",
-     "free_slots": 6,
-     "free_hours": 3.0
+     "free_slots": 7,
+     "free_hours": 3.5
     },
     {
      "date": "2027-01-05",
@@ -1814,6 +1814,92 @@
    ]
   },
   {
+   "name": "Slemmestad",
+   "region": "Akershus",
+   "city": "Slemmestad",
+   "slug": "slemmestad",
+   "free_slots": 53,
+   "free_hours": 26.5,
+   "signal": "MIDDELS",
+   "service_used": "Undersøkelse -fast pasient",
+   "daily": [
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 14,
+     "free_hours": 7.0
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 1,
+     "free_hours": 0.5
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 4,
+     "free_hours": 2.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-10",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-11",
+     "free_slots": 10,
+     "free_hours": 5.0
+    },
+    {
+     "date": "2027-01-12",
+     "free_slots": 9,
+     "free_hours": 4.5
+    },
+    {
+     "date": "2027-01-13",
+     "free_slots": 6,
+     "free_hours": 3.0
+    },
+    {
+     "date": "2027-01-14",
+     "free_slots": 9,
+     "free_hours": 4.5
+    }
+   ]
+  },
+  {
    "name": "Tårnplassen",
    "region": "Vestland",
    "city": "Bergen",
@@ -1896,92 +1982,6 @@
      "date": "2027-01-14",
      "free_slots": 5,
      "free_hours": 3.8
-    }
-   ]
-  },
-  {
-   "name": "Slemmestad",
-   "region": "Akershus",
-   "city": "Slemmestad",
-   "slug": "slemmestad",
-   "free_slots": 52,
-   "free_hours": 26.0,
-   "signal": "MIDDELS",
-   "service_used": "Undersøkelse -fast pasient",
-   "daily": [
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 13,
-     "free_hours": 6.5
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 1,
-     "free_hours": 0.5
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 4,
-     "free_hours": 2.0
-    },
-    {
-     "date": "2027-01-09",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-10",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-11",
-     "free_slots": 10,
-     "free_hours": 5.0
-    },
-    {
-     "date": "2027-01-12",
-     "free_slots": 9,
-     "free_hours": 4.5
-    },
-    {
-     "date": "2027-01-13",
-     "free_slots": 6,
-     "free_hours": 3.0
-    },
-    {
-     "date": "2027-01-14",
-     "free_slots": 9,
-     "free_hours": 4.5
     }
    ]
   },
@@ -2420,8 +2420,8 @@
    "region": "Akershus",
    "city": "Kolsås",
    "slug": "kolsas",
-   "free_slots": 47,
-   "free_hours": 23.5,
+   "free_slots": 48,
+   "free_hours": 24.0,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -2444,8 +2444,8 @@
     },
     {
      "date": "2027-01-04",
-     "free_slots": 1,
-     "free_hours": 0.5
+     "free_slots": 2,
+     "free_hours": 1.0
     },
     {
      "date": "2027-01-05",
@@ -4566,6 +4566,92 @@
    ]
   },
   {
+   "name": "Sanden",
+   "region": "Trøndelag",
+   "city": "Trondheim",
+   "slug": "sanden",
+   "free_slots": 14,
+   "free_hours": 7.0,
+   "signal": "HØYT",
+   "service_used": "Undersøkelse -fast pasient",
+   "daily": [
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 2,
+     "free_hours": 1.0
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 4,
+     "free_hours": 2.0
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 1,
+     "free_hours": 0.5
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 1,
+     "free_hours": 0.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-10",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-11",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-12",
+     "free_slots": 1,
+     "free_hours": 0.5
+    },
+    {
+     "date": "2027-01-13",
+     "free_slots": 2,
+     "free_hours": 1.0
+    },
+    {
+     "date": "2027-01-14",
+     "free_slots": 3,
+     "free_hours": 1.5
+    }
+   ]
+  },
+  {
    "name": "Gressvik",
    "region": "Østfold",
    "city": "Gressvik",
@@ -4648,92 +4734,6 @@
      "date": "2027-01-14",
      "free_slots": 1,
      "free_hours": 0.8
-    }
-   ]
-  },
-  {
-   "name": "Sanden",
-   "region": "Trøndelag",
-   "city": "Trondheim",
-   "slug": "sanden",
-   "free_slots": 12,
-   "free_hours": 6.0,
-   "signal": "HØYT",
-   "service_used": "Undersøkelse -fast pasient",
-   "daily": [
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 2,
-     "free_hours": 1.0
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 2,
-     "free_hours": 1.0
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 1,
-     "free_hours": 0.5
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 1,
-     "free_hours": 0.5
-    },
-    {
-     "date": "2027-01-09",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-10",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-11",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-12",
-     "free_slots": 1,
-     "free_hours": 0.5
-    },
-    {
-     "date": "2027-01-13",
-     "free_slots": 2,
-     "free_hours": 1.0
-    },
-    {
-     "date": "2027-01-14",
-     "free_slots": 3,
-     "free_hours": 1.5
     }
    ]
   },
@@ -5254,92 +5254,6 @@
    ]
   },
   {
-   "name": "Sortland",
-   "region": "Nordland",
-   "city": "Sortland",
-   "slug": "sortland",
-   "free_slots": 3,
-   "free_hours": 3.0,
-   "signal": "HØYT",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 1,
-     "free_hours": 1.0
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-09",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-10",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-11",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-12",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-13",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-14",
-     "free_slots": 2,
-     "free_hours": 2.0
-    }
-   ]
-  },
-  {
    "name": "Vågsbygd",
    "region": "Agder",
    "city": "Kristiansand",
@@ -5507,6 +5421,92 @@
     {
      "date": "2027-01-14",
      "free_slots": 2,
+     "free_hours": 1.0
+    }
+   ]
+  },
+  {
+   "name": "Sortland",
+   "region": "Nordland",
+   "city": "Sortland",
+   "slug": "sortland",
+   "free_slots": 2,
+   "free_hours": 2.0,
+   "signal": "HØYT",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 1,
+     "free_hours": 1.0
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-10",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-11",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-12",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-13",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-14",
+     "free_slots": 1,
      "free_hours": 1.0
     }
    ]
