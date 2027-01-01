@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:24:45.136019+01:00",
+ "generated_at": "2027-01-01T04:53:03.418637+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -99,8 +99,8 @@
    "region": "Trøndelag",
    "city": "Trondheim",
    "slug": "leutenhaven",
-   "free_slots": 157,
-   "free_hours": 78.5,
+   "free_slots": 159,
+   "free_hours": 79.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -128,8 +128,8 @@
     },
     {
      "date": "2027-01-05",
-     "free_slots": 13,
-     "free_hours": 6.5
+     "free_slots": 15,
+     "free_hours": 7.5
     },
     {
      "date": "2027-01-06",
