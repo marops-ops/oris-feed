@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T00:00:48.685008+01:00",
+ "generated_at": "2027-01-02T00:30:10.778370+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -5086,8 +5086,8 @@
    "region": "Rogaland",
    "city": "Egersund",
    "slug": "egersund",
-   "free_slots": 8,
-   "free_hours": 4.0,
+   "free_slots": 9,
+   "free_hours": 4.5,
    "signal": "HØYT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -5110,8 +5110,8 @@
     },
     {
      "date": "2027-01-05",
-     "free_slots": 0,
-     "free_hours": 0.0
+     "free_slots": 1,
+     "free_hours": 0.5
     },
     {
      "date": "2027-01-06",
