@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T14:28:48.138237+01:00",
+ "generated_at": "2027-01-01T14:57:52.491382+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -99,8 +99,8 @@
    "region": "Trøndelag",
    "city": "Trondheim",
    "slug": "leutenhaven",
-   "free_slots": 157,
-   "free_hours": 78.5,
+   "free_slots": 158,
+   "free_hours": 79.0,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -128,8 +128,8 @@
     },
     {
      "date": "2027-01-05",
-     "free_slots": 16,
-     "free_hours": 8.0
+     "free_slots": 17,
+     "free_hours": 8.5
     },
     {
      "date": "2027-01-06",
@@ -2506,8 +2506,8 @@
    "region": "Troms",
    "city": "Harstad",
    "slug": "harstadtannlegene",
-   "free_slots": 44,
-   "free_hours": 22.0,
+   "free_slots": 45,
+   "free_hours": 22.5,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -2540,8 +2540,8 @@
     },
     {
      "date": "2027-01-06",
-     "free_slots": 6,
-     "free_hours": 3.0
+     "free_slots": 7,
+     "free_hours": 3.5
     },
     {
      "date": "2027-01-07",
@@ -2916,13 +2916,13 @@
     },
     {
      "date": "2027-01-12",
-     "free_slots": 5,
-     "free_hours": 2.5
+     "free_slots": 7,
+     "free_hours": 3.5
     },
     {
      "date": "2027-01-13",
-     "free_slots": 4,
-     "free_hours": 2.0
+     "free_slots": 2,
+     "free_hours": 1.0
     },
     {
      "date": "2027-01-14",
@@ -3022,8 +3022,8 @@
    "region": "Oslo",
    "city": "Oslo",
    "slug": "skoyen",
-   "free_slots": 27,
-   "free_hours": 13.5,
+   "free_slots": 28,
+   "free_hours": 14.0,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -3046,8 +3046,8 @@
     },
     {
      "date": "2027-01-04",
-     "free_slots": 4,
-     "free_hours": 2.0
+     "free_slots": 5,
+     "free_hours": 2.5
     },
     {
      "date": "2027-01-05",
@@ -3358,6 +3358,92 @@
      "date": "2027-01-14",
      "free_slots": 5,
      "free_hours": 2.5
+    }
+   ]
+  },
+  {
+   "name": "Nesttun",
+   "region": "Vestland",
+   "city": "Nesttun",
+   "slug": "nesttun",
+   "free_slots": 17,
+   "free_hours": 12.8,
+   "signal": "MIDDELS",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2027-01-01",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 1,
+     "free_hours": 0.8
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 3,
+     "free_hours": 2.2
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 3,
+     "free_hours": 2.2
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 3,
+     "free_hours": 2.2
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 0,
+     "free_hours": 0.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-10",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-11",
+     "free_slots": 2,
+     "free_hours": 1.5
+    },
+    {
+     "date": "2027-01-12",
+     "free_slots": 2,
+     "free_hours": 1.5
+    },
+    {
+     "date": "2027-01-13",
+     "free_slots": 1,
+     "free_hours": 0.8
+    },
+    {
+     "date": "2027-01-14",
+     "free_slots": 2,
+     "free_hours": 1.5
     }
    ]
   },
@@ -3788,92 +3874,6 @@
      "date": "2027-01-14",
      "free_slots": 1,
      "free_hours": 0.8
-    }
-   ]
-  },
-  {
-   "name": "Nesttun",
-   "region": "Vestland",
-   "city": "Nesttun",
-   "slug": "nesttun",
-   "free_slots": 15,
-   "free_hours": 11.2,
-   "signal": "MIDDELS",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2027-01-01",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 1,
-     "free_hours": 0.8
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 3,
-     "free_hours": 2.2
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 1,
-     "free_hours": 0.8
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 3,
-     "free_hours": 2.2
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 0,
-     "free_hours": 0.0
-    },
-    {
-     "date": "2027-01-09",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-10",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-11",
-     "free_slots": 2,
-     "free_hours": 1.5
-    },
-    {
-     "date": "2027-01-12",
-     "free_slots": 2,
-     "free_hours": 1.5
-    },
-    {
-     "date": "2027-01-13",
-     "free_slots": 1,
-     "free_hours": 0.8
-    },
-    {
-     "date": "2027-01-14",
-     "free_slots": 2,
-     "free_hours": 1.5
     }
    ]
   },
