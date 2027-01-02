@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T07:13:19.401490+01:00",
+ "generated_at": "2027-01-02T07:41:30.177808+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -1126,92 +1126,6 @@
    ]
   },
   {
-   "name": "Sarpsborg",
-   "region": "Østfold",
-   "city": "Sarpsborg",
-   "slug": "sarpsborg",
-   "free_slots": 91,
-   "free_hours": 45.5,
-   "signal": "LAVT",
-   "service_used": "Undersøkelse - ny pasient",
-   "daily": [
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 10,
-     "free_hours": 5.0
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 6,
-     "free_hours": 3.0
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 9,
-     "free_hours": 4.5
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 11,
-     "free_hours": 5.5
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 4,
-     "free_hours": 2.0
-    },
-    {
-     "date": "2027-01-09",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-10",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-11",
-     "free_slots": 2,
-     "free_hours": 1.0
-    },
-    {
-     "date": "2027-01-12",
-     "free_slots": 8,
-     "free_hours": 4.0
-    },
-    {
-     "date": "2027-01-13",
-     "free_slots": 13,
-     "free_hours": 6.5
-    },
-    {
-     "date": "2027-01-14",
-     "free_slots": 16,
-     "free_hours": 8.0
-    },
-    {
-     "date": "2027-01-15",
-     "free_slots": 12,
-     "free_hours": 6.0
-    }
-   ]
-  },
-  {
    "name": "Lysaker",
    "region": "Akershus",
    "city": "Lysaker",
@@ -1904,8 +1818,8 @@
    "region": "Trøndelag",
    "city": "Trondheim",
    "slug": "sirkus-shopping",
-   "free_slots": 66,
-   "free_hours": 33.0,
+   "free_slots": 65,
+   "free_hours": 32.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -1928,8 +1842,8 @@
     },
     {
      "date": "2027-01-05",
-     "free_slots": 6,
-     "free_hours": 3.0
+     "free_slots": 5,
+     "free_hours": 2.5
     },
     {
      "date": "2027-01-06",
@@ -1982,6 +1896,92 @@
      "date": "2027-01-15",
      "free_slots": 14,
      "free_hours": 7.0
+    }
+   ]
+  },
+  {
+   "name": "Sarpsborg",
+   "region": "Østfold",
+   "city": "Sarpsborg",
+   "slug": "sarpsborg",
+   "free_slots": 60,
+   "free_hours": 30.0,
+   "signal": "LAVT",
+   "service_used": "Undersøkelse - ny pasient",
+   "daily": [
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 2,
+     "free_hours": 1.0
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 4,
+     "free_hours": 2.0
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 6,
+     "free_hours": 3.0
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 7,
+     "free_hours": 3.5
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 4,
+     "free_hours": 2.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-10",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-11",
+     "free_slots": 1,
+     "free_hours": 0.5
+    },
+    {
+     "date": "2027-01-12",
+     "free_slots": 4,
+     "free_hours": 2.0
+    },
+    {
+     "date": "2027-01-13",
+     "free_slots": 9,
+     "free_hours": 4.5
+    },
+    {
+     "date": "2027-01-14",
+     "free_slots": 11,
+     "free_hours": 5.5
+    },
+    {
+     "date": "2027-01-15",
+     "free_slots": 12,
+     "free_hours": 6.0
     }
    ]
   },
