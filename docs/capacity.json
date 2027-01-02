@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T04:22:08.487661+01:00",
+ "generated_at": "2027-01-02T04:50:56.247247+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -700,8 +700,8 @@
    "region": "Nordland",
    "city": "Mo i Rana",
    "slug": "mo-i-rana",
-   "free_slots": 102,
-   "free_hours": 51.0,
+   "free_slots": 101,
+   "free_hours": 50.5,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -739,8 +739,8 @@
     },
     {
      "date": "2027-01-08",
-     "free_slots": 9,
-     "free_hours": 4.5
+     "free_slots": 8,
+     "free_hours": 4.0
     },
     {
      "date": "2027-01-09",
