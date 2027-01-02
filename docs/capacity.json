@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:33:35.446974+01:00",
+ "generated_at": "2027-01-02T12:02:04.808690+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -99,8 +99,8 @@
    "region": "Vestland",
    "city": "Ulset",
    "slug": "arken-asane",
-   "free_slots": 178,
-   "free_hours": 89.0,
+   "free_slots": 180,
+   "free_hours": 90.0,
    "signal": "LAVT",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -123,8 +123,8 @@
     },
     {
      "date": "2027-01-05",
-     "free_slots": 21,
-     "free_hours": 10.5
+     "free_slots": 23,
+     "free_hours": 11.5
     },
     {
      "date": "2027-01-06",
@@ -614,8 +614,8 @@
    "region": "Nordland",
    "city": "Mo i Rana",
    "slug": "mo-i-rana",
-   "free_slots": 101,
-   "free_hours": 50.5,
+   "free_slots": 102,
+   "free_hours": 51.0,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -633,8 +633,8 @@
     },
     {
      "date": "2027-01-04",
-     "free_slots": 8,
-     "free_hours": 4.0
+     "free_slots": 9,
+     "free_hours": 4.5
     },
     {
      "date": "2027-01-05",
@@ -692,6 +692,92 @@
      "date": "2027-01-15",
      "free_slots": 20,
      "free_hours": 10.0
+    }
+   ]
+  },
+  {
+   "name": "Madla",
+   "region": "Rogaland",
+   "city": "Hafrsfjord",
+   "slug": "madla",
+   "free_slots": 95,
+   "free_hours": 47.5,
+   "signal": "LAVT",
+   "service_used": "Undersøkelse -fast pasient",
+   "daily": [
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 2,
+     "free_hours": 1.0
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 10,
+     "free_hours": 5.0
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 9,
+     "free_hours": 4.5
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 7,
+     "free_hours": 3.5
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 14,
+     "free_hours": 7.0
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-10",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-11",
+     "free_slots": 9,
+     "free_hours": 4.5
+    },
+    {
+     "date": "2027-01-12",
+     "free_slots": 14,
+     "free_hours": 7.0
+    },
+    {
+     "date": "2027-01-13",
+     "free_slots": 4,
+     "free_hours": 2.0
+    },
+    {
+     "date": "2027-01-14",
+     "free_slots": 13,
+     "free_hours": 6.5
+    },
+    {
+     "date": "2027-01-15",
+     "free_slots": 13,
+     "free_hours": 6.5
     }
    ]
   },
@@ -782,6 +868,92 @@
    ]
   },
   {
+   "name": "Aker Brygge",
+   "region": "Oslo",
+   "city": "Oslo",
+   "slug": "aker-brygge",
+   "free_slots": 92,
+   "free_hours": 46.0,
+   "signal": "LAVT",
+   "service_used": "Undersøkelse -fast pasient",
+   "daily": [
+    {
+     "date": "2027-01-02",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-03",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-04",
+     "free_slots": 5,
+     "free_hours": 2.5
+    },
+    {
+     "date": "2027-01-05",
+     "free_slots": 8,
+     "free_hours": 4.0
+    },
+    {
+     "date": "2027-01-06",
+     "free_slots": 6,
+     "free_hours": 3.0
+    },
+    {
+     "date": "2027-01-07",
+     "free_slots": 6,
+     "free_hours": 3.0
+    },
+    {
+     "date": "2027-01-08",
+     "free_slots": 7,
+     "free_hours": 3.5
+    },
+    {
+     "date": "2027-01-09",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-10",
+     "free_slots": 0,
+     "free_hours": 0.0,
+     "closed": true
+    },
+    {
+     "date": "2027-01-11",
+     "free_slots": 14,
+     "free_hours": 7.0
+    },
+    {
+     "date": "2027-01-12",
+     "free_slots": 4,
+     "free_hours": 2.0
+    },
+    {
+     "date": "2027-01-13",
+     "free_slots": 17,
+     "free_hours": 8.5
+    },
+    {
+     "date": "2027-01-14",
+     "free_slots": 11,
+     "free_hours": 5.5
+    },
+    {
+     "date": "2027-01-15",
+     "free_slots": 14,
+     "free_hours": 7.0
+    }
+   ]
+  },
+  {
    "name": "Bryne",
    "region": "Rogaland",
    "city": "Bryne",
@@ -864,92 +1036,6 @@
      "date": "2027-01-15",
      "free_slots": 8,
      "free_hours": 4.0
-    }
-   ]
-  },
-  {
-   "name": "Aker Brygge",
-   "region": "Oslo",
-   "city": "Oslo",
-   "slug": "aker-brygge",
-   "free_slots": 91,
-   "free_hours": 45.5,
-   "signal": "LAVT",
-   "service_used": "Undersøkelse -fast pasient",
-   "daily": [
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 5,
-     "free_hours": 2.5
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 8,
-     "free_hours": 4.0
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 6,
-     "free_hours": 3.0
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 6,
-     "free_hours": 3.0
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 7,
-     "free_hours": 3.5
-    },
-    {
-     "date": "2027-01-09",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-10",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-11",
-     "free_slots": 14,
-     "free_hours": 7.0
-    },
-    {
-     "date": "2027-01-12",
-     "free_slots": 4,
-     "free_hours": 2.0
-    },
-    {
-     "date": "2027-01-13",
-     "free_slots": 16,
-     "free_hours": 8.0
-    },
-    {
-     "date": "2027-01-14",
-     "free_slots": 11,
-     "free_hours": 5.5
-    },
-    {
-     "date": "2027-01-15",
-     "free_slots": 14,
-     "free_hours": 7.0
     }
    ]
   },
@@ -1375,92 +1461,6 @@
      "date": "2027-01-14",
      "free_slots": 13,
      "free_hours": 6.5
-    },
-    {
-     "date": "2027-01-15",
-     "free_slots": 9,
-     "free_hours": 4.5
-    }
-   ]
-  },
-  {
-   "name": "Madla",
-   "region": "Rogaland",
-   "city": "Hafrsfjord",
-   "slug": "madla",
-   "free_slots": 74,
-   "free_hours": 37.0,
-   "signal": "LAVT",
-   "service_used": "Undersøkelse -fast pasient",
-   "daily": [
-    {
-     "date": "2027-01-02",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-03",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-04",
-     "free_slots": 2,
-     "free_hours": 1.0
-    },
-    {
-     "date": "2027-01-05",
-     "free_slots": 4,
-     "free_hours": 2.0
-    },
-    {
-     "date": "2027-01-06",
-     "free_slots": 8,
-     "free_hours": 4.0
-    },
-    {
-     "date": "2027-01-07",
-     "free_slots": 5,
-     "free_hours": 2.5
-    },
-    {
-     "date": "2027-01-08",
-     "free_slots": 13,
-     "free_hours": 6.5
-    },
-    {
-     "date": "2027-01-09",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-10",
-     "free_slots": 0,
-     "free_hours": 0.0,
-     "closed": true
-    },
-    {
-     "date": "2027-01-11",
-     "free_slots": 9,
-     "free_hours": 4.5
-    },
-    {
-     "date": "2027-01-12",
-     "free_slots": 8,
-     "free_hours": 4.0
-    },
-    {
-     "date": "2027-01-13",
-     "free_slots": 4,
-     "free_hours": 2.0
-    },
-    {
-     "date": "2027-01-14",
-     "free_slots": 12,
-     "free_hours": 6.0
     },
     {
      "date": "2027-01-15",
@@ -2076,8 +2076,8 @@
    "region": "Oslo",
    "city": "Oslo",
    "slug": "ryen",
-   "free_slots": 56,
-   "free_hours": 28.0,
+   "free_slots": 57,
+   "free_hours": 28.5,
    "signal": "MIDDELS",
    "service_used": "Undersøkelse -fast pasient",
    "daily": [
@@ -2100,13 +2100,13 @@
     },
     {
      "date": "2027-01-05",
-     "free_slots": 1,
-     "free_hours": 0.5
+     "free_slots": 3,
+     "free_hours": 1.5
     },
     {
      "date": "2027-01-06",
-     "free_slots": 8,
-     "free_hours": 4.0
+     "free_slots": 7,
+     "free_hours": 3.5
     },
     {
      "date": "2027-01-07",
@@ -5287,8 +5287,8 @@
     },
     {
      "date": "2027-01-06",
-     "free_slots": 1,
-     "free_hours": 0.5
+     "free_slots": 2,
+     "free_hours": 1.0
     },
     {
      "date": "2027-01-07",
@@ -5297,8 +5297,8 @@
     },
     {
      "date": "2027-01-08",
-     "free_slots": 1,
-     "free_hours": 0.5
+     "free_slots": 0,
+     "free_hours": 0.0
     },
     {
      "date": "2027-01-09",
