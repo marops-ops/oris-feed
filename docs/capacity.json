@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T02:54:12.951368+01:00",
+ "generated_at": "2027-01-02T03:23:30.535549+01:00",
  "days_analyzed": 14,
  "total_clinics": 75,
  "summary": {
@@ -1302,8 +1302,8 @@
    "region": "Møre og Romsdal",
    "city": "Ålesund",
    "slug": "brosundet",
-   "free_slots": 56,
-   "free_hours": 42.0,
+   "free_slots": 57,
+   "free_hours": 42.8,
    "signal": "LAVT",
    "service_used": "Undersøkelse - ny pasient",
    "daily": [
@@ -1321,8 +1321,8 @@
     },
     {
      "date": "2027-01-04",
-     "free_slots": 1,
-     "free_hours": 0.8
+     "free_slots": 2,
+     "free_hours": 1.5
     },
     {
      "date": "2027-01-05",
